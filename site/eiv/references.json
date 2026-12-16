@@ -1,0 +1,174 @@
+{
+  "assu:general-sc": {
+    "page": 13,
+    "name": "Assumption 2"
+  },
+  "assu:simple-sc": {
+    "page": 8,
+    "name": "Assumption 1"
+  },
+  "cor:cft-eiv": {
+    "page": 71,
+    "name": "Corollary 32"
+  },
+  "cor:norm-of-sum-bound": {
+    "page": 107,
+    "name": "Corollary 40"
+  },
+  "eq:cft-valid-global": {
+    "page": 70,
+    "name": "Equation (44)"
+  },
+  "eq:cft-valid-local": {
+    "page": 70,
+    "name": "Equation (45)"
+  },
+  "eq:dof-scale": {
+    "page": 37,
+    "name": "Equation (27)"
+  },
+  "eq:intro-linearity": {
+    "page": 8,
+    "name": "Equation (6)"
+  },
+  "eq:intro-typicality": {
+    "page": 10,
+    "name": "Equation (8)"
+  },
+  "eq:krylov-typicality": {
+    "page": 13,
+    "name": "Equation (10)"
+  },
+  "eq:no-run-up": {
+    "page": 8,
+    "name": "Equation (5)"
+  },
+  "eq:placebo-near-tie": {
+    "page": 58,
+    "name": "Equation (40)"
+  },
+  "eq:sc-synthdid-model": {
+    "page": 6,
+    "name": "Equation (1)"
+  },
+  "eq:sc-weights": {
+    "page": 6,
+    "name": "Equation (2)"
+  },
+  "eq:strong-factor-parameters": {
+    "page": 8,
+    "name": "Equation (4)"
+  },
+  "lem:ard-krylov-tail": {
+    "page": 49,
+    "name": "Lemma 19"
+  },
+  "lem:oracle-pvalue-transfer": {
+    "page": 51,
+    "name": "Lemma 20"
+  },
+  "lem:qp-score": {
+    "page": 63,
+    "name": "Lemma 29"
+  },
+  "lem:stein-w1": {
+    "page": 60,
+    "name": "Lemma 25"
+  },
+  "lem:step2-l2": {
+    "page": 43,
+    "name": "Lemma 14"
+  },
+  "lemm:decoupling-quadratic": {
+    "page": 108,
+    "name": "Lemma 42"
+  },
+  "lemm:norm-of-sum-bound": {
+    "page": 106,
+    "name": "Lemma 39"
+  },
+  "lemm:weighted-inner-product-bound": {
+    "page": 107,
+    "name": "Lemma 41"
+  },
+  "prop:adh-permutation": {
+    "page": 58,
+    "name": "Proposition 23"
+  },
+  "prop:cft-feasible": {
+    "page": 79,
+    "name": "Proposition 35"
+  },
+  "prop:cwz-conformal": {
+    "page": 53,
+    "name": "Proposition 21"
+  },
+  "prop:cwz-ttest": {
+    "page": 56,
+    "name": "Proposition 22"
+  },
+  "prop:decoupling-krylov-relaxed": {
+    "page": 45,
+    "name": "Proposition 16"
+  },
+  "proposition:sc-strong-factors-bias": {
+    "page": 31,
+    "name": "Proposition 5"
+  },
+  "sec:decoupling-the-weights": {
+    "page": 36,
+    "name": "Appendix E"
+  },
+  "sec:inference-procedures": {
+    "page": 50,
+    "name": "Appendix F"
+  },
+  "sec:sc-deviation": {
+    "page": 9,
+    "name": "Section 3.1.1"
+  },
+  "sec:sc-general": {
+    "page": 12,
+    "name": "Section 3.3"
+  },
+  "sec:sc-setting": {
+    "page": 5,
+    "name": "Section 2.1"
+  },
+  "sec:sc-strong-factors-proof": {
+    "page": 35,
+    "name": "Appendix D.1"
+  },
+  "sec:setting": {
+    "page": 25,
+    "name": "Section 5.1.2"
+  },
+  "setting:sc": {
+    "page": 7,
+    "name": "Setting 1"
+  },
+  "theorem:rate-general": {
+    "page": 94,
+    "name": "Theorem 37"
+  },
+  "theorem:rate-simplified": {
+    "page": 25,
+    "name": "Theorem 3"
+  },
+  "theorem:summary-strong-factors": {
+    "page": 8,
+    "name": "Theorem 1"
+  },
+  "theorem:summary-typicality": {
+    "page": 13,
+    "name": "Theorem 1$'$"
+  },
+  "thm:decoupling-krylov": {
+    "page": 27,
+    "name": "Theorem 4"
+  },
+  "thm:qp-coupling": {
+    "page": 15,
+    "name": "Theorem 2"
+  }
+}

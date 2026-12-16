@@ -1,0 +1,21 @@
+{
+  "documents": {
+    "eiv-paper": {
+      "pages": 125,
+      "name": "eiv-paper",
+      "title": "EIV Paper",
+      "format": "svg",
+      "sourceFormat": "tex",
+      "renderer": "latex",
+      "documentFormat": "paged",
+      "targets": [
+        {
+          "texBase": "least-squares",
+          "pages": 125
+        }
+      ],
+      "sourceRevision": "7a87e65b0bc3aa9bb32d3ab9b4adf1dcfb2933e2",
+      "leanSections": "paper-lean-sections.json"
+    }
+  }
+}
