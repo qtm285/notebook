@@ -11,8 +11,8 @@
   "files": [
     {
       "path": "app.html",
-      "size": 1065,
-      "sha256": "5c2e959934fd512f2ce62047ee0f97f095446f1ef87fb2b4a892da0e36fede47"
+      "size": 1074,
+      "sha256": "c8fbdc6e6ac16703e4322c91639c3a8e77e562edeefe956442241bbc2ee66034"
     },
     {
       "path": "assets/classroom-CcSP5dGn.js",
@@ -680,5 +680,5 @@
       "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
     }
   ],
-  "rootSha256": "7c8031230800ba46d8587516e23e212d74a4cf9064b5ffa119b326b14d817cee"
+  "rootSha256": "f81065b8c11811f7c1793b81e1f40ced47e13f8f303a9264f6aa29ee15f5772b"
 }
