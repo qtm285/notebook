@@ -8,17 +8,17 @@
     {
       "path": "app.html",
       "size": 1202,
-      "sha256": "06a0d6bdbc822f89e7d4de48720102de8f53ac8ddefb2947604b926561b7226e"
+      "sha256": "a49025c6ad88233c4f2b6b1807c0c2331eee4062609d9c7b19e0e026c2f03d19"
     },
     {
-      "path": "assets/classroom-BzWR0i9J.js",
-      "size": 75967,
-      "sha256": "053bbe5308945ee434d16d31dea9bf9ac0aa071183af58670c0858f9fe20fba5"
+      "path": "assets/classroom-BQ3usHYw.js",
+      "size": 85845,
+      "sha256": "48b2efa02cb7b3bca4fb682c08a958c03b8cca8497c784370885b8209960a2d3"
     },
     {
-      "path": "assets/classroom-CSKOaU1x.css",
-      "size": 22750,
-      "sha256": "b18284b0a864423f62a6461e39cafa582953e022b908bcb82ffd8257782fbd2b"
+      "path": "assets/classroom-z8xJnbom.css",
+      "size": 24982,
+      "sha256": "366803c7ea775c01b84d6af17561221f42a0d94ef2377425da169d171cfea0a0"
     },
     {
       "path": "assets/KaTeX_AMS-Regular-BQhdFMY1.woff2",
@@ -321,9 +321,9 @@
       "sha256": "364826aef6048f43bb1248342403dd54d0f2c8d8911fab2530f05d21cc683540"
     },
     {
-      "path": "assets/PublishedBookPanel-B-JG737d.js",
+      "path": "assets/PublishedBookPanel-DMx1EDVz.js",
       "size": 4888,
-      "sha256": "510a826a94930e9ed1a82fb6ca41a2ae5e6b7ad63034d5eb5c83df5569abfad5"
+      "sha256": "7bf2bcb509a6dd898418815f5d3c498333857f20c8b3aeb8e78641089d109ae7"
     },
     {
       "path": "assets/sanitizeSvg-D2wDsDZD.js",
@@ -331,24 +331,24 @@
       "sha256": "3ae761234f938ffd30bce4202a142027d1e79727d38ab90a7cda1da6a0bdd660"
     },
     {
-      "path": "assets/tldraw-DJiZKbQw.js",
-      "size": 5366919,
-      "sha256": "42ac1a3c9db5475d1cf6f9b712bea514dadedc95a61c938c4d2b7e1b02158101"
+      "path": "assets/tldraw-BXZ4tAnC.css",
+      "size": 345871,
+      "sha256": "f6dd1d6d55460a9b5bcd8f4b5db33216c2d0122b3d493057ffd91e64ea64e569"
     },
     {
-      "path": "assets/tldraw-Djnf0NOs.css",
-      "size": 343530,
-      "sha256": "c97135690ca5402aaf88c773988cba0a15dcc521ccc5a612a1a8442409e2fc31"
+      "path": "assets/tldraw-y8mGvupo.js",
+      "size": 5382304,
+      "sha256": "2e5949473308d1f8b842ff426fce1b7ee318033923f730411fbce8268b5fa79f"
     },
     {
-      "path": "assets/TocTab-CjNRc4Wg.js",
+      "path": "assets/TocTab-B39MLD41.js",
       "size": 47781,
-      "sha256": "27e4cbdcfc5a660a75aa386ad362a663ab791272c2f52d842a92627f3d1f6d9c"
+      "sha256": "69ac5692bfcc3501de0f6a364345fb44e6c960851458ab7e7defb61614a07cfe"
     },
     {
-      "path": "assets/xterm-DhPXEQkw.js",
+      "path": "assets/xterm-nUkjSZjd.js",
       "size": 284488,
-      "sha256": "67c8f5a15af88528ce46fe652240e5d4e164046574ab34efe9516fa974a91133"
+      "sha256": "a8ac8fa074d0a4dd1e8271e9656cf65e290fdfbcefe81dc30d7e48ace8079c1d"
     },
     {
       "path": "deepgram-capture-worklet.js",
@@ -1146,5 +1146,5 @@
       "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
     }
   ],
-  "rootSha256": "8c7137dd8f430d40a72b791207147f2c50f49be898418c27e3a1255f6b61718b"
+  "rootSha256": "42683049b1fda4cc4aca570937a560d175f05f88fbe4023d5255739a864fc241"
 }
