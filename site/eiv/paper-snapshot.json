@@ -8,12 +8,12 @@
     {
       "path": "app.html",
       "size": 1202,
-      "sha256": "a49025c6ad88233c4f2b6b1807c0c2331eee4062609d9c7b19e0e026c2f03d19"
+      "sha256": "e6593a51bada8f55c1b6ce76d8873c665fd0aca72293058b92ea32cd90f630e0"
     },
     {
-      "path": "assets/classroom-BQ3usHYw.js",
-      "size": 85845,
-      "sha256": "48b2efa02cb7b3bca4fb682c08a958c03b8cca8497c784370885b8209960a2d3"
+      "path": "assets/classroom-BE_PLEUz.js",
+      "size": 84622,
+      "sha256": "717694802b47be8cb697f6ff8d4a06ac6e35def73a91f74ce10a1e5dc5d181a5"
     },
     {
       "path": "assets/classroom-z8xJnbom.css",
@@ -321,9 +321,9 @@
       "sha256": "364826aef6048f43bb1248342403dd54d0f2c8d8911fab2530f05d21cc683540"
     },
     {
-      "path": "assets/PublishedBookPanel-DMx1EDVz.js",
+      "path": "assets/PublishedBookPanel-CAoLjYPN.js",
       "size": 4888,
-      "sha256": "7bf2bcb509a6dd898418815f5d3c498333857f20c8b3aeb8e78641089d109ae7"
+      "sha256": "7ad7a94b224ed26d96c138fd0c0894402482228942ea0e7caf64439a30f61f7d"
     },
     {
       "path": "assets/sanitizeSvg-D2wDsDZD.js",
@@ -331,24 +331,24 @@
       "sha256": "3ae761234f938ffd30bce4202a142027d1e79727d38ab90a7cda1da6a0bdd660"
     },
     {
-      "path": "assets/tldraw-BXZ4tAnC.css",
-      "size": 345871,
-      "sha256": "f6dd1d6d55460a9b5bcd8f4b5db33216c2d0122b3d493057ffd91e64ea64e569"
+      "path": "assets/tldraw-DP7FiCfg.js",
+      "size": 5396840,
+      "sha256": "77e7cd6d4dfc37eacaa95576bb34f34afd0158df7b7a50a9e58fe0ac654389ee"
     },
     {
-      "path": "assets/tldraw-y8mGvupo.js",
-      "size": 5382304,
-      "sha256": "2e5949473308d1f8b842ff426fce1b7ee318033923f730411fbce8268b5fa79f"
+      "path": "assets/tldraw-OW4Fe8rp.css",
+      "size": 346681,
+      "sha256": "9ac12e421d5227c861b716757f34204e9ba68b5b3364d356bc0e09248ba7a109"
     },
     {
-      "path": "assets/TocTab-B39MLD41.js",
+      "path": "assets/TocTab-caUod_fZ.js",
       "size": 47781,
-      "sha256": "69ac5692bfcc3501de0f6a364345fb44e6c960851458ab7e7defb61614a07cfe"
+      "sha256": "2c6e50d613274e4fd2f03f6ff1e29789703a03b7e4f1c04cb946a9d4d910b5a9"
     },
     {
-      "path": "assets/xterm-nUkjSZjd.js",
+      "path": "assets/xterm-CAWZIA-N.js",
       "size": 284488,
-      "sha256": "a8ac8fa074d0a4dd1e8271e9656cf65e290fdfbcefe81dc30d7e48ace8079c1d"
+      "sha256": "66efa4c19d5b8136b00e7d105b5bb5426881ff947fb67550f738a6e73e62d77f"
     },
     {
       "path": "deepgram-capture-worklet.js",
@@ -1146,5 +1146,5 @@
       "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
     }
   ],
-  "rootSha256": "42683049b1fda4cc4aca570937a560d175f05f88fbe4023d5255739a864fc241"
+  "rootSha256": "8b9640003ee6665799beb3c7591286afd804f2a0698773ef78fcb0e35791e705"
 }
