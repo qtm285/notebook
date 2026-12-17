@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "author": "David A. Hirshberg",
+  "title": "Research Notebook",
+  "labels": [
+    {
+      "name": "The Balancing Act in Causal Inference"
+    },
+    {
+      "name": "Synthetic Control"
+    }
+  ],
+  "papers": [
+    {
+      "path": "main",
+      "title": "Part I: Weighting",
+      "series": "The Balancing Act in Causal Inference",
+      "labels": [
+        "The Balancing Act in Causal Inference"
+      ]
+    },
+    {
+      "path": "part2",
+      "title": "Part II: Matching and Selective Outcome Follow-Up",
+      "series": "The Balancing Act in Causal Inference",
+      "labels": [
+        "The Balancing Act in Causal Inference"
+      ]
+    },
+    {
+      "path": "eiv",
+      "title": "Inference for Synthetic Control: Separating Estimation from Identification",
+      "labels": [
+        "Synthetic Control"
+      ]
+    }
+  ]
+}

@@ -11,18 +11,23 @@
   "files": [
     {
       "path": "app.html",
-      "size": 1074,
-      "sha256": "c8fbdc6e6ac16703e4322c91639c3a8e77e562edeefe956442241bbc2ee66034"
+      "size": 1489,
+      "sha256": "0bcfcf5989d0114e175307096d76786aca85110baeda393e99ef0564dd2a0c96"
     },
     {
-      "path": "assets/classroom-CcSP5dGn.js",
-      "size": 5197080,
-      "sha256": "122ec4ae60485d337217dc7ebc2359705bc1f0cd877914048a603617f5d4e2df"
+      "path": "assets/classroom-BfW0_G9K.js",
+      "size": 88149,
+      "sha256": "1f1c74694b1965845463290196309ae569937c5f7419e2a33be5a4276f36e7b2"
     },
     {
-      "path": "assets/classroom-igDvFUwz.css",
-      "size": 366397,
-      "sha256": "4439e7966b1c525b9ef7ac9b8daeb73af133dfa555c221deea8f0920875ca422"
+      "path": "assets/classroom-IRZh9oe_.css",
+      "size": 23868,
+      "sha256": "1cb866f313edc71a0014f9d9defddf00ea4e2ee37286f0fddb05bbd0f9b6affb"
+    },
+    {
+      "path": "assets/index-bvUJzq80.js",
+      "size": 211552,
+      "sha256": "e644d2aae6e5eb62ea34735b9ed06972632810563d733f78867f45dd35f32e28"
     },
     {
       "path": "assets/KaTeX_AMS-Regular-BQhdFMY1.woff2",
@@ -321,23 +326,43 @@
     },
     {
       "path": "assets/linearizeDeckExport-DCwdIHyg.js",
-      "size": 21246,
-      "sha256": "fe27ffde142bf305972fc786c1a9b8c1ce706e2c8757259b9b52a4ae5c8d68c8"
+      "size": 21303,
+      "sha256": "364826aef6048f43bb1248342403dd54d0f2c8d8911fab2530f05d21cc683540"
     },
     {
-      "path": "assets/PublishedBookPanel-B3nFOqzm.js",
-      "size": 51477,
-      "sha256": "e63d8b2170cd3bda6aefa2eec3bcecf8498ecaa3549fa98a5b372002d2353836"
+      "path": "assets/PublishedBookPanel-Dr3ZtskL.js",
+      "size": 1694,
+      "sha256": "b5cd9b4365bd25701e3ed3b8b034dd0af3fe49dc61abe2d55c5fe8e5120d3bd9"
     },
     {
       "path": "assets/sanitizeSvg-D2wDsDZD.js",
-      "size": 7728,
-      "sha256": "222b316dd82bfc4ea507d12bc99c36f5af0c9e45f9801b46d5c15e617c6dd957"
+      "size": 7777,
+      "sha256": "3ae761234f938ffd30bce4202a142027d1e79727d38ab90a7cda1da6a0bdd660"
     },
     {
-      "path": "assets/xterm-BFzAymaG.js",
-      "size": 284449,
-      "sha256": "5b86bdd3f6debbc89b22f3ee5e2016900b6f697ee5ab8986799b646d02546720"
+      "path": "assets/themes-B8CweHVv.css",
+      "size": 6583,
+      "sha256": "5f2e7787c55c5138916f930c8697078370701bbb705a336d342b471eef12515f"
+    },
+    {
+      "path": "assets/time-short-CMzynPBI.js",
+      "size": 968,
+      "sha256": "1794840b9397284951b4f98179fa7d4a5b2472be5aa3058e3441e8f965b71999"
+    },
+    {
+      "path": "assets/tldraw-CQKLy9-0.css",
+      "size": 346661,
+      "sha256": "547b69fa310d7ecf249ead937623a3b82f534819a66f60d951a82e7bc7ce4896"
+    },
+    {
+      "path": "assets/tldraw-D7MudTzW.js",
+      "size": 5231776,
+      "sha256": "4752b3c34a9557f8771c0235a5b199134abfba8c7029766e856d31fe207c72dc"
+    },
+    {
+      "path": "assets/xterm-BTb5IwZX.js",
+      "size": 284487,
+      "sha256": "194c343cc3a07d10b5e490ee9189d5b271b1991db979b2b15f169bdb0dc16269"
     },
     {
       "path": "deepgram-capture-worklet.js",
@@ -348,6 +373,11 @@
       "path": "document-manifest.json",
       "size": 22273,
       "sha256": "4f9a7b74be67b1bedb875a91db5f05d1b685f011aa4c5d822125cb96e1243dd8"
+    },
+    {
+      "path": "icon-192.png",
+      "size": 3380,
+      "sha256": "b40affe137d1c6731ddf172a2dc21aa0b1bd2f6789b5264546c00366ae282d74"
     },
     {
       "path": "manifest.json",
@@ -680,5 +710,5 @@
       "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
     }
   ],
-  "rootSha256": "f81065b8c11811f7c1793b81e1f40ced47e13f8f303a9264f6aa29ee15f5772b"
+  "rootSha256": "40de22b22835bf3e31e75ba401bfc0b17909045a5d3cb7c09bd297f7c17c0d36"
 }

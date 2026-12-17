@@ -1,0 +1,2391 @@
+{
+  "version": 1,
+  "author": "David A. Hirshberg",
+  "title": "Research Notebook",
+  "labels": [
+    {
+      "name": "The Balancing Act in Causal Inference",
+      "description": "Part I: Weighting · Part II: Matching and Selective Outcome Follow-Up"
+    },
+    {
+      "name": "Synthetic Control",
+      "description": "Inference for Synthetic Control: Separating Estimation from Identification"
+    }
+  ],
+  "papers": [
+    {
+      "path": "eiv",
+      "title": "Inference for Synthetic Control: Separating Estimation from Identification",
+      "labels": [
+        "Synthetic Control"
+      ],
+      "lastEdit": 1797450388000,
+      "editions": [
+        {
+          "revision": "7a87e65b0bc3aa9bb32d3ab9b4adf1dcfb2933e2",
+          "publishedAt": "2026-12-16T17:22:18-05:00",
+          "href": "eiv/app.html",
+          "pdf": "eiv/least-squares.pdf",
+          "pages": 125,
+          "lastEdit": 1797450388000
+        }
+      ],
+      "edits": {
+        "totalPages": 125,
+        "commits": [
+          {
+            "timestamp": 1785174921000,
+            "changedPages": [
+              10,
+              11,
+              12,
+              31,
+              33,
+              34,
+              42,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57
+            ]
+          },
+          {
+            "timestamp": 1785178004000,
+            "changedPages": [
+              26,
+              31,
+              33,
+              34,
+              35,
+              55,
+              56,
+              57,
+              58
+            ]
+          },
+          {
+            "timestamp": 1785178065000,
+            "changedPages": [
+              34
+            ]
+          },
+          {
+            "timestamp": 1785178083000,
+            "changedPages": [
+              34
+            ]
+          },
+          {
+            "timestamp": 1785178316000,
+            "changedPages": [
+              34
+            ]
+          },
+          {
+            "timestamp": 1785178330000,
+            "changedPages": [
+              35
+            ]
+          },
+          {
+            "timestamp": 1785178349000,
+            "changedPages": [
+              35
+            ]
+          },
+          {
+            "timestamp": 1785178412000,
+            "changedPages": [
+              35
+            ]
+          },
+          {
+            "timestamp": 1785178449000,
+            "changedPages": [
+              35
+            ]
+          },
+          {
+            "timestamp": 1785178615000,
+            "changedPages": [
+              35
+            ]
+          },
+          {
+            "timestamp": 1785178728000,
+            "changedPages": [
+              35
+            ]
+          },
+          {
+            "timestamp": 1785178758000,
+            "changedPages": [
+              35
+            ]
+          },
+          {
+            "timestamp": 1785178844000,
+            "changedPages": [
+              34
+            ]
+          },
+          {
+            "timestamp": 1785178898000,
+            "changedPages": [
+              35
+            ]
+          },
+          {
+            "timestamp": 1785179041000,
+            "changedPages": [
+              34
+            ]
+          },
+          {
+            "timestamp": 1785179130000,
+            "changedPages": [
+              35
+            ]
+          },
+          {
+            "timestamp": 1785180829000,
+            "changedPages": [
+              34,
+              35,
+              47,
+              51,
+              52,
+              58
+            ]
+          },
+          {
+            "timestamp": 1785181686000,
+            "changedPages": [
+              47,
+              50,
+              51
+            ]
+          },
+          {
+            "timestamp": 1785182403000,
+            "changedPages": [
+              35
+            ]
+          },
+          {
+            "timestamp": 1785182561000,
+            "changedPages": [
+              52
+            ]
+          },
+          {
+            "timestamp": 1785182577000,
+            "changedPages": [
+              47
+            ]
+          },
+          {
+            "timestamp": 1785184052000,
+            "changedPages": [
+              34
+            ]
+          },
+          {
+            "timestamp": 1785185513000,
+            "changedPages": [
+              47,
+              52
+            ]
+          },
+          {
+            "timestamp": 1785185583000,
+            "changedPages": [
+              34,
+              51
+            ]
+          },
+          {
+            "timestamp": 1785563531000,
+            "changedPages": [
+              34,
+              47,
+              52,
+              53
+            ]
+          },
+          {
+            "timestamp": 1785563634000,
+            "changedPages": [
+              50
+            ]
+          },
+          {
+            "timestamp": 1785563657000,
+            "changedPages": [
+              58
+            ]
+          },
+          {
+            "timestamp": 1785563900000,
+            "changedPages": [
+              47,
+              48
+            ]
+          },
+          {
+            "timestamp": 1785572665000,
+            "changedPages": [
+              59,
+              60
+            ]
+          },
+          {
+            "timestamp": 1785572710000,
+            "changedPages": [
+              35
+            ]
+          },
+          {
+            "timestamp": 1785573256000,
+            "changedPages": [
+              50
+            ]
+          },
+          {
+            "timestamp": 1785573267000,
+            "changedPages": [
+              50
+            ]
+          },
+          {
+            "timestamp": 1785573281000,
+            "changedPages": [
+              50
+            ]
+          },
+          {
+            "timestamp": 1785573301000,
+            "changedPages": [
+              51
+            ]
+          },
+          {
+            "timestamp": 1785573329000,
+            "changedPages": [
+              51,
+              52
+            ]
+          },
+          {
+            "timestamp": 1785573343000,
+            "changedPages": [
+              53
+            ]
+          },
+          {
+            "timestamp": 1785573358000,
+            "changedPages": [
+              53,
+              54
+            ]
+          },
+          {
+            "timestamp": 1785573380000,
+            "changedPages": [
+              55
+            ]
+          },
+          {
+            "timestamp": 1785573392000,
+            "changedPages": [
+              35,
+              48
+            ]
+          },
+          {
+            "timestamp": 1785573435000,
+            "changedPages": [
+              53
+            ]
+          },
+          {
+            "timestamp": 1785578092000,
+            "changedPages": [
+              35
+            ]
+          },
+          {
+            "timestamp": 1785580110000,
+            "changedPages": [
+              35
+            ]
+          },
+          {
+            "timestamp": 1785846972000,
+            "changedPages": [
+              35
+            ]
+          },
+          {
+            "timestamp": 1785847139000,
+            "changedPages": [
+              35
+            ]
+          },
+          {
+            "timestamp": 1785847168000,
+            "changedPages": [
+              52
+            ]
+          },
+          {
+            "timestamp": 1787013761000,
+            "changedPages": [
+              48
+            ]
+          },
+          {
+            "timestamp": 1787013782000,
+            "changedPages": [
+              49
+            ]
+          },
+          {
+            "timestamp": 1787013811000,
+            "changedPages": [
+              49,
+              59
+            ]
+          },
+          {
+            "timestamp": 1787013828000,
+            "changedPages": [
+              59
+            ]
+          },
+          {
+            "timestamp": 1787014032000,
+            "changedPages": [
+              27,
+              59,
+              60,
+              61,
+              62
+            ]
+          },
+          {
+            "timestamp": 1787016507000,
+            "changedPages": [
+              60,
+              61,
+              62,
+              63
+            ]
+          },
+          {
+            "timestamp": 1787016641000,
+            "changedPages": [
+              60
+            ]
+          },
+          {
+            "timestamp": 1787017049000,
+            "changedPages": [
+              24
+            ]
+          },
+          {
+            "timestamp": 1787019239000,
+            "changedPages": [
+              33
+            ]
+          },
+          {
+            "timestamp": 1787019485000,
+            "changedPages": [
+              33
+            ]
+          },
+          {
+            "timestamp": 1787020086000,
+            "changedPages": [
+              59,
+              60
+            ]
+          },
+          {
+            "timestamp": 1787020218000,
+            "changedPages": [
+              60
+            ]
+          },
+          {
+            "timestamp": 1787020304000,
+            "changedPages": [
+              60
+            ]
+          },
+          {
+            "timestamp": 1787020341000,
+            "changedPages": [
+              59,
+              60
+            ]
+          },
+          {
+            "timestamp": 1787020523000,
+            "changedPages": [
+              63
+            ]
+          },
+          {
+            "timestamp": 1787021387000,
+            "changedPages": [
+              32
+            ]
+          },
+          {
+            "timestamp": 1787021399000,
+            "changedPages": [
+              62,
+              63
+            ]
+          },
+          {
+            "timestamp": 1787021420000,
+            "changedPages": [
+              50
+            ]
+          },
+          {
+            "timestamp": 1787021567000,
+            "changedPages": [
+              62
+            ]
+          },
+          {
+            "timestamp": 1792634111000,
+            "changedPages": [
+              6,
+              7,
+              8,
+              65,
+              66,
+              67
+            ]
+          },
+          {
+            "timestamp": 1792634341000,
+            "changedPages": [
+              7,
+              8,
+              65,
+              66
+            ]
+          },
+          {
+            "timestamp": 1793149395000,
+            "changedPages": [
+              61,
+              62,
+              63
+            ]
+          },
+          {
+            "timestamp": 1793149525000,
+            "changedPages": [
+              64,
+              65
+            ]
+          },
+          {
+            "timestamp": 1793149881000,
+            "changedPages": [
+              64
+            ]
+          },
+          {
+            "timestamp": 1793150613000,
+            "changedPages": [
+              9,
+              10,
+              11
+            ]
+          },
+          {
+            "timestamp": 1793150650000,
+            "changedPages": [
+              67
+            ]
+          },
+          {
+            "timestamp": 1793150660000,
+            "changedPages": [
+              6
+            ]
+          },
+          {
+            "timestamp": 1793151354000,
+            "changedPages": [
+              6
+            ]
+          },
+          {
+            "timestamp": 1793151371000,
+            "changedPages": [
+              10
+            ]
+          },
+          {
+            "timestamp": 1793151471000,
+            "changedPages": [
+              7
+            ]
+          },
+          {
+            "timestamp": 1793151510000,
+            "changedPages": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "timestamp": 1793151663000,
+            "changedPages": [
+              8
+            ]
+          },
+          {
+            "timestamp": 1793167964000,
+            "changedPages": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              31,
+              32,
+              38,
+              39,
+              42,
+              43,
+              44
+            ]
+          },
+          {
+            "timestamp": 1793168572000,
+            "changedPages": [
+              1,
+              4,
+              5,
+              6,
+              8,
+              10,
+              11,
+              12,
+              19,
+              42,
+              43,
+              51,
+              52
+            ]
+          },
+          {
+            "timestamp": 1793168684000,
+            "changedPages": [
+              8,
+              26,
+              31,
+              51
+            ]
+          },
+          {
+            "timestamp": 1793168930000,
+            "changedPages": [
+              16,
+              20,
+              65
+            ]
+          },
+          {
+            "timestamp": 1793169074000,
+            "changedPages": [
+              65
+            ]
+          },
+          {
+            "timestamp": 1793179443000,
+            "changedPages": [
+              48,
+              49,
+              50,
+              51,
+              52,
+              76
+            ]
+          },
+          {
+            "timestamp": 1793179743000,
+            "changedPages": [
+              48,
+              49
+            ]
+          },
+          {
+            "timestamp": 1793180215000,
+            "changedPages": [
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52
+            ]
+          },
+          {
+            "timestamp": 1793180667000,
+            "changedPages": [
+              52,
+              53,
+              87,
+              100
+            ]
+          },
+          {
+            "timestamp": 1793180688000,
+            "changedPages": [
+              93,
+              94,
+              104
+            ]
+          },
+          {
+            "timestamp": 1793180905000,
+            "changedPages": [
+              44,
+              47,
+              48,
+              50
+            ]
+          },
+          {
+            "timestamp": 1793180989000,
+            "changedPages": [
+              54,
+              55,
+              56
+            ]
+          },
+          {
+            "timestamp": 1793181293000,
+            "changedPages": [
+              58,
+              60
+            ]
+          },
+          {
+            "timestamp": 1793181351000,
+            "changedPages": [
+              47
+            ]
+          },
+          {
+            "timestamp": 1793181437000,
+            "changedPages": [
+              59
+            ]
+          },
+          {
+            "timestamp": 1793922937000,
+            "changedPages": [
+              103,
+              105,
+              106
+            ]
+          },
+          {
+            "timestamp": 1793922961000,
+            "changedPages": [
+              106
+            ]
+          },
+          {
+            "timestamp": 1793923036000,
+            "changedPages": [
+              108
+            ]
+          },
+          {
+            "timestamp": 1793923078000,
+            "changedPages": [
+              107
+            ]
+          },
+          {
+            "timestamp": 1793923168000,
+            "changedPages": [
+              107
+            ]
+          },
+          {
+            "timestamp": 1793923202000,
+            "changedPages": [
+              108
+            ]
+          },
+          {
+            "timestamp": 1793923213000,
+            "changedPages": [
+              109,
+              110
+            ]
+          },
+          {
+            "timestamp": 1793923226000,
+            "changedPages": [
+              108
+            ]
+          },
+          {
+            "timestamp": 1793923237000,
+            "changedPages": [
+              107
+            ]
+          },
+          {
+            "timestamp": 1793923259000,
+            "changedPages": [
+              111
+            ]
+          },
+          {
+            "timestamp": 1793923277000,
+            "changedPages": [
+              12
+            ]
+          },
+          {
+            "timestamp": 1793923340000,
+            "changedPages": [
+              107,
+              108
+            ]
+          },
+          {
+            "timestamp": 1793923432000,
+            "changedPages": [
+              107
+            ]
+          },
+          {
+            "timestamp": 1793923479000,
+            "changedPages": [
+              107,
+              108
+            ]
+          },
+          {
+            "timestamp": 1793952262000,
+            "changedPages": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              31,
+              32
+            ]
+          },
+          {
+            "timestamp": 1793953342000,
+            "changedPages": [
+              84
+            ]
+          },
+          {
+            "timestamp": 1793954061000,
+            "changedPages": [
+              1,
+              5,
+              15
+            ]
+          },
+          {
+            "timestamp": 1793954088000,
+            "changedPages": [
+              27,
+              32
+            ]
+          },
+          {
+            "timestamp": 1793954179000,
+            "changedPages": [
+              63,
+              69
+            ]
+          },
+          {
+            "timestamp": 1793954237000,
+            "changedPages": [
+              82,
+              84,
+              87,
+              99,
+              101
+            ]
+          },
+          {
+            "timestamp": 1795618714000,
+            "changedPages": [
+              3
+            ]
+          },
+          {
+            "timestamp": 1795618748000,
+            "changedPages": [
+              4
+            ]
+          },
+          {
+            "timestamp": 1795618759000,
+            "changedPages": [
+              4
+            ]
+          },
+          {
+            "timestamp": 1795618783000,
+            "changedPages": [
+              5,
+              6
+            ]
+          },
+          {
+            "timestamp": 1795618805000,
+            "changedPages": [
+              23
+            ]
+          },
+          {
+            "timestamp": 1795726397000,
+            "changedPages": [
+              44,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53
+            ]
+          },
+          {
+            "timestamp": 1795966536000,
+            "changedPages": [
+              1,
+              2,
+              3,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              15,
+              16,
+              22,
+              24,
+              31,
+              33,
+              34,
+              35,
+              41,
+              42,
+              43,
+              44,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56
+            ]
+          },
+          {
+            "timestamp": 1796074009000,
+            "changedPages": [
+              8
+            ]
+          },
+          {
+            "timestamp": 1796074046000,
+            "changedPages": [
+              10,
+              11
+            ]
+          },
+          {
+            "timestamp": 1796074057000,
+            "changedPages": [
+              11,
+              12
+            ]
+          },
+          {
+            "timestamp": 1796074077000,
+            "changedPages": [
+              12,
+              56
+            ]
+          },
+          {
+            "timestamp": 1796074099000,
+            "changedPages": [
+              56
+            ]
+          },
+          {
+            "timestamp": 1796074174000,
+            "changedPages": [
+              46,
+              47
+            ]
+          },
+          {
+            "timestamp": 1796074183000,
+            "changedPages": [
+              51
+            ]
+          },
+          {
+            "timestamp": 1796074309000,
+            "changedPages": [
+              49,
+              52,
+              54,
+              55,
+              56,
+              57
+            ]
+          },
+          {
+            "timestamp": 1796074337000,
+            "changedPages": [
+              46,
+              47,
+              57
+            ]
+          },
+          {
+            "timestamp": 1796074372000,
+            "changedPages": [
+              12
+            ]
+          },
+          {
+            "timestamp": 1796074395000,
+            "changedPages": [
+              8,
+              47
+            ]
+          },
+          {
+            "timestamp": 1796074457000,
+            "changedPages": [
+              12,
+              47
+            ]
+          },
+          {
+            "timestamp": 1796074762000,
+            "changedPages": [
+              10,
+              11
+            ]
+          },
+          {
+            "timestamp": 1796074784000,
+            "changedPages": [
+              11,
+              12,
+              47
+            ]
+          },
+          {
+            "timestamp": 1796074802000,
+            "changedPages": [
+              47
+            ]
+          },
+          {
+            "timestamp": 1796074818000,
+            "changedPages": [
+              47,
+              52
+            ]
+          },
+          {
+            "timestamp": 1796074837000,
+            "changedPages": [
+              52,
+              53,
+              54
+            ]
+          },
+          {
+            "timestamp": 1796074871000,
+            "changedPages": [
+              54,
+              55,
+              56
+            ]
+          },
+          {
+            "timestamp": 1796074882000,
+            "changedPages": [
+              56
+            ]
+          },
+          {
+            "timestamp": 1796074890000,
+            "changedPages": [
+              56,
+              57
+            ]
+          },
+          {
+            "timestamp": 1796074914000,
+            "changedPages": [
+              57,
+              58,
+              59
+            ]
+          },
+          {
+            "timestamp": 1796074937000,
+            "changedPages": [
+              47
+            ]
+          },
+          {
+            "timestamp": 1796074990000,
+            "changedPages": [
+              11
+            ]
+          },
+          {
+            "timestamp": 1796075001000,
+            "changedPages": [
+              12
+            ]
+          },
+          {
+            "timestamp": 1796075236000,
+            "changedPages": [
+              47
+            ]
+          },
+          {
+            "timestamp": 1796176214000,
+            "changedPages": [
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          {
+            "timestamp": 1796176231000,
+            "changedPages": [
+              12
+            ]
+          },
+          {
+            "timestamp": 1796176238000,
+            "changedPages": [
+              46,
+              47
+            ]
+          },
+          {
+            "timestamp": 1796176243000,
+            "changedPages": [
+              57
+            ]
+          },
+          {
+            "timestamp": 1796176408000,
+            "changedPages": [
+              7
+            ]
+          },
+          {
+            "timestamp": 1796176413000,
+            "changedPages": [
+              11
+            ]
+          },
+          {
+            "timestamp": 1796176420000,
+            "changedPages": [
+              12,
+              15,
+              16
+            ]
+          },
+          {
+            "timestamp": 1796176425000,
+            "changedPages": [
+              23
+            ]
+          },
+          {
+            "timestamp": 1796176432000,
+            "changedPages": [
+              47
+            ]
+          },
+          {
+            "timestamp": 1796177137000,
+            "changedPages": [
+              8,
+              10
+            ]
+          },
+          {
+            "timestamp": 1796177144000,
+            "changedPages": [
+              11
+            ]
+          },
+          {
+            "timestamp": 1796177150000,
+            "changedPages": [
+              13,
+              14,
+              15
+            ]
+          },
+          {
+            "timestamp": 1796177156000,
+            "changedPages": [
+              47,
+              59,
+              60
+            ]
+          },
+          {
+            "timestamp": 1796177184000,
+            "changedPages": [
+              11
+            ]
+          },
+          {
+            "timestamp": 1796177386000,
+            "changedPages": [
+              3
+            ]
+          },
+          {
+            "timestamp": 1796177396000,
+            "changedPages": [
+              6
+            ]
+          },
+          {
+            "timestamp": 1796177403000,
+            "changedPages": [
+              7,
+              10
+            ]
+          },
+          {
+            "timestamp": 1796177410000,
+            "changedPages": [
+              11,
+              12
+            ]
+          },
+          {
+            "timestamp": 1796177421000,
+            "changedPages": [
+              13,
+              15
+            ]
+          },
+          {
+            "timestamp": 1796177427000,
+            "changedPages": [
+              16
+            ]
+          },
+          {
+            "timestamp": 1796177434000,
+            "changedPages": [
+              19,
+              21,
+              22
+            ]
+          },
+          {
+            "timestamp": 1796177439000,
+            "changedPages": [
+              23
+            ]
+          },
+          {
+            "timestamp": 1796177710000,
+            "changedPages": [
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "timestamp": 1796177918000,
+            "changedPages": [
+              7
+            ]
+          },
+          {
+            "timestamp": 1796177923000,
+            "changedPages": [
+              8
+            ]
+          },
+          {
+            "timestamp": 1796177928000,
+            "changedPages": [
+              9,
+              10,
+              13,
+              14
+            ]
+          },
+          {
+            "timestamp": 1796177933000,
+            "changedPages": [
+              15
+            ]
+          },
+          {
+            "timestamp": 1796177937000,
+            "changedPages": [
+              16
+            ]
+          },
+          {
+            "timestamp": 1796178440000,
+            "changedPages": [
+              3
+            ]
+          },
+          {
+            "timestamp": 1796178444000,
+            "changedPages": [
+              9
+            ]
+          },
+          {
+            "timestamp": 1796178450000,
+            "changedPages": [
+              10,
+              12
+            ]
+          },
+          {
+            "timestamp": 1796178455000,
+            "changedPages": [
+              14
+            ]
+          },
+          {
+            "timestamp": 1796178460000,
+            "changedPages": [
+              20
+            ]
+          },
+          {
+            "timestamp": 1796178463000,
+            "changedPages": [
+              22,
+              56
+            ]
+          },
+          {
+            "timestamp": 1796207239000,
+            "changedPages": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "timestamp": 1796207243000,
+            "changedPages": [
+              6,
+              7
+            ]
+          },
+          {
+            "timestamp": 1796207251000,
+            "changedPages": [
+              8,
+              13,
+              16
+            ]
+          },
+          {
+            "timestamp": 1796207270000,
+            "changedPages": [
+              20,
+              21,
+              22
+            ]
+          },
+          {
+            "timestamp": 1796208829000,
+            "changedPages": [
+              3,
+              4
+            ]
+          },
+          {
+            "timestamp": 1796208835000,
+            "changedPages": [
+              13,
+              14,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75
+            ]
+          },
+          {
+            "timestamp": 1796208888000,
+            "changedPages": [
+              67
+            ]
+          },
+          {
+            "timestamp": 1796208918000,
+            "changedPages": [
+              68
+            ]
+          },
+          {
+            "timestamp": 1796209699000,
+            "changedPages": [
+              14
+            ]
+          },
+          {
+            "timestamp": 1796209704000,
+            "changedPages": [
+              60,
+              61,
+              62
+            ]
+          },
+          {
+            "timestamp": 1796209711000,
+            "changedPages": [
+              64,
+              67,
+              68
+            ]
+          },
+          {
+            "timestamp": 1796209715000,
+            "changedPages": [
+              69,
+              71
+            ]
+          },
+          {
+            "timestamp": 1796209749000,
+            "changedPages": [
+              73,
+              74,
+              75
+            ]
+          },
+          {
+            "timestamp": 1796266697000,
+            "changedPages": [
+              64,
+              71,
+              72,
+              74,
+              75,
+              76,
+              77
+            ]
+          },
+          {
+            "timestamp": 1796267423000,
+            "changedPages": [
+              69,
+              71,
+              72,
+              74,
+              75,
+              76
+            ]
+          },
+          {
+            "timestamp": 1796281650000,
+            "changedPages": [
+              77,
+              78,
+              79
+            ]
+          },
+          {
+            "timestamp": 1796282744000,
+            "changedPages": [
+              60,
+              62,
+              64,
+              65,
+              66,
+              69,
+              73,
+              76,
+              77,
+              78,
+              79
+            ]
+          },
+          {
+            "timestamp": 1796360126000,
+            "changedPages": [
+              81,
+              92
+            ]
+          },
+          {
+            "timestamp": 1796361220000,
+            "changedPages": [
+              47,
+              51,
+              52,
+              53,
+              79,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91,
+              96,
+              99
+            ]
+          },
+          {
+            "timestamp": 1796361230000,
+            "changedPages": [
+              100
+            ]
+          },
+          {
+            "timestamp": 1796369829000,
+            "changedPages": [
+              24
+            ]
+          },
+          {
+            "timestamp": 1796375737000,
+            "changedPages": [
+              14,
+              68,
+              69,
+              73,
+              74,
+              75,
+              76
+            ]
+          },
+          {
+            "timestamp": 1796376046000,
+            "changedPages": [
+              59,
+              77,
+              78,
+              79
+            ]
+          },
+          {
+            "timestamp": 1796386404000,
+            "changedPages": [
+              12,
+              13,
+              14,
+              51,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              71,
+              72,
+              73,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              101
+            ]
+          },
+          {
+            "timestamp": 1796386634000,
+            "changedPages": [
+              12,
+              14,
+              59,
+              67
+            ]
+          },
+          {
+            "timestamp": 1796390357000,
+            "changedPages": [
+              4,
+              56,
+              61,
+              62,
+              66
+            ]
+          },
+          {
+            "timestamp": 1796475191000,
+            "changedPages": [
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85
+            ]
+          },
+          {
+            "timestamp": 1796476757000,
+            "changedPages": [
+              66
+            ]
+          },
+          {
+            "timestamp": 1796476830000,
+            "changedPages": [
+              64
+            ]
+          },
+          {
+            "timestamp": 1796476882000,
+            "changedPages": [
+              50,
+              51
+            ]
+          },
+          {
+            "timestamp": 1796476894000,
+            "changedPages": [
+              56,
+              72,
+              74,
+              77
+            ]
+          },
+          {
+            "timestamp": 1796476903000,
+            "changedPages": [
+              57
+            ]
+          },
+          {
+            "timestamp": 1796476912000,
+            "changedPages": [
+              81,
+              82
+            ]
+          },
+          {
+            "timestamp": 1796476996000,
+            "changedPages": [
+              84
+            ]
+          },
+          {
+            "timestamp": 1796478206000,
+            "changedPages": [
+              56
+            ]
+          },
+          {
+            "timestamp": 1796478223000,
+            "changedPages": [
+              57,
+              79
+            ]
+          },
+          {
+            "timestamp": 1796478240000,
+            "changedPages": [
+              57
+            ]
+          },
+          {
+            "timestamp": 1796478281000,
+            "changedPages": [
+              50,
+              77,
+              78,
+              83,
+              96
+            ]
+          },
+          {
+            "timestamp": 1796478374000,
+            "changedPages": [
+              56,
+              79
+            ]
+          },
+          {
+            "timestamp": 1796608409000,
+            "changedPages": [
+              14,
+              60,
+              62,
+              63,
+              64,
+              65,
+              67,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              100,
+              104,
+              106,
+              110,
+              111,
+              112,
+              113,
+              116,
+              117
+            ]
+          },
+          {
+            "timestamp": 1796613266000,
+            "changedPages": [
+              95,
+              96
+            ]
+          },
+          {
+            "timestamp": 1796613328000,
+            "changedPages": [
+              82,
+              83,
+              87,
+              89,
+              92
+            ]
+          },
+          {
+            "timestamp": 1796673343000,
+            "changedPages": [
+              85,
+              90,
+              91,
+              92,
+              94
+            ]
+          },
+          {
+            "timestamp": 1796674137000,
+            "changedPages": [
+              96,
+              97,
+              98
+            ]
+          },
+          {
+            "timestamp": 1796781428000,
+            "changedPages": [
+              79,
+              80,
+              94,
+              95,
+              97,
+              98
+            ]
+          },
+          {
+            "timestamp": 1796781764000,
+            "changedPages": [
+              98,
+              99,
+              100
+            ]
+          },
+          {
+            "timestamp": 1797387554000,
+            "changedPages": [
+              3,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              74,
+              76
+            ]
+          },
+          {
+            "timestamp": 1797387636000,
+            "changedPages": [
+              14,
+              16,
+              17,
+              18,
+              19,
+              20,
+              22,
+              76
+            ]
+          },
+          {
+            "timestamp": 1797388170000,
+            "changedPages": [
+              16,
+              19,
+              22,
+              76
+            ]
+          },
+          {
+            "timestamp": 1797388520000,
+            "changedPages": [
+              16,
+              17,
+              19,
+              20,
+              22
+            ]
+          },
+          {
+            "timestamp": 1797410301000,
+            "changedPages": [
+              1
+            ]
+          },
+          {
+            "timestamp": 1797410363000,
+            "changedPages": [
+              19
+            ]
+          },
+          {
+            "timestamp": 1797410408000,
+            "changedPages": [
+              96,
+              101
+            ]
+          },
+          {
+            "timestamp": 1797444785000,
+            "changedPages": [
+              1
+            ]
+          },
+          {
+            "timestamp": 1797449518000,
+            "changedPages": [
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              95,
+              96,
+              97,
+              98,
+              114,
+              115,
+              116,
+              117,
+              118,
+              119,
+              120,
+              121,
+              122,
+              123,
+              124,
+              125
+            ]
+          },
+          {
+            "timestamp": 1797449567000,
+            "changedPages": [
+              21,
+              23
+            ]
+          },
+          {
+            "timestamp": 1797450402000,
+            "changedPages": [
+              88,
+              90
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "path": "part2",
+      "title": "Part II: Matching and Selective Outcome Follow-Up",
+      "series": "The Balancing Act in Causal Inference",
+      "labels": [
+        "The Balancing Act in Causal Inference"
+      ],
+      "lastEdit": 1797430439000,
+      "editions": [
+        {
+          "revision": "6a3650e94dd7784ebd952daf55330c72843cd92b",
+          "publishedAt": "2026-12-16T13:17:39-05:00",
+          "href": "part2/app.html",
+          "pdf": "part2/part2.pdf",
+          "pages": 61,
+          "lastEdit": 1797430439000
+        }
+      ],
+      "edits": null
+    },
+    {
+      "path": "main",
+      "title": "Part I: Weighting",
+      "series": "The Balancing Act in Causal Inference",
+      "labels": [
+        "The Balancing Act in Causal Inference"
+      ],
+      "lastEdit": 1797411331000,
+      "editions": [
+        {
+          "revision": "b66cacc083e7654568e79fc70536e40bfb5ba95d",
+          "publishedAt": "2026-12-16T13:17:39-05:00",
+          "href": "main/app.html",
+          "pdf": "main/main.pdf",
+          "pages": 48,
+          "lastEdit": 1797411331000
+        }
+      ],
+      "edits": {
+        "totalPages": 48,
+        "commits": [
+          {
+            "timestamp": 1797335516000,
+            "changedPages": [
+              3,
+              19,
+              20,
+              21,
+              23,
+              30,
+              31,
+              36
+            ]
+          },
+          {
+            "timestamp": 1797362082000,
+            "changedPages": [
+              3,
+              6,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              20,
+              30,
+              31,
+              32,
+              35,
+              36,
+              37,
+              38
+            ]
+          },
+          {
+            "timestamp": 1797362135000,
+            "changedPages": [
+              6
+            ]
+          },
+          {
+            "timestamp": 1797362571000,
+            "changedPages": [
+              1,
+              11,
+              12,
+              13,
+              14,
+              17,
+              18,
+              19,
+              25,
+              32,
+              33,
+              34,
+              35,
+              39
+            ]
+          },
+          {
+            "timestamp": 1797362617000,
+            "changedPages": [
+              20,
+              32
+            ]
+          },
+          {
+            "timestamp": 1797362863000,
+            "changedPages": [
+              13,
+              15,
+              17,
+              18,
+              33
+            ]
+          },
+          {
+            "timestamp": 1797362912000,
+            "changedPages": [
+              20
+            ]
+          },
+          {
+            "timestamp": 1797362967000,
+            "changedPages": [
+              17,
+              18
+            ]
+          },
+          {
+            "timestamp": 1797363102000,
+            "changedPages": [
+              13,
+              17,
+              18,
+              19
+            ]
+          },
+          {
+            "timestamp": 1797364850000,
+            "changedPages": [
+              1,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          },
+          {
+            "timestamp": 1797364947000,
+            "changedPages": [
+              8,
+              13,
+              14,
+              15,
+              16,
+              17,
+              19,
+              20
+            ]
+          },
+          {
+            "timestamp": 1797365070000,
+            "changedPages": [
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32
+            ]
+          },
+          {
+            "timestamp": 1797365276000,
+            "changedPages": [
+              33,
+              34,
+              35,
+              37,
+              38,
+              39
+            ]
+          },
+          {
+            "timestamp": 1797365323000,
+            "changedPages": [
+              39,
+              40,
+              41,
+              42,
+              45,
+              46
+            ]
+          },
+          {
+            "timestamp": 1797365394000,
+            "changedPages": [
+              30,
+              46
+            ]
+          },
+          {
+            "timestamp": 1797365553000,
+            "changedPages": [
+              14
+            ]
+          },
+          {
+            "timestamp": 1797365560000,
+            "changedPages": [
+              38
+            ]
+          },
+          {
+            "timestamp": 1797366988000,
+            "changedPages": [
+              17
+            ]
+          },
+          {
+            "timestamp": 1797366994000,
+            "changedPages": [
+              36
+            ]
+          },
+          {
+            "timestamp": 1797370886000,
+            "changedPages": [
+              1
+            ]
+          },
+          {
+            "timestamp": 1797370969000,
+            "changedPages": [
+              1
+            ]
+          },
+          {
+            "timestamp": 1797371127000,
+            "changedPages": [
+              7,
+              8
+            ]
+          },
+          {
+            "timestamp": 1797371133000,
+            "changedPages": [
+              24,
+              25
+            ]
+          },
+          {
+            "timestamp": 1797371246000,
+            "changedPages": [
+              7
+            ]
+          },
+          {
+            "timestamp": 1797371252000,
+            "changedPages": [
+              25
+            ]
+          },
+          {
+            "timestamp": 1797371462000,
+            "changedPages": [
+              7,
+              8
+            ]
+          },
+          {
+            "timestamp": 1797371664000,
+            "changedPages": [
+              25,
+              26,
+              27,
+              28
+            ]
+          },
+          {
+            "timestamp": 1797371852000,
+            "changedPages": [
+              42
+            ]
+          },
+          {
+            "timestamp": 1797375902000,
+            "changedPages": [
+              16
+            ]
+          },
+          {
+            "timestamp": 1797376043000,
+            "changedPages": [
+              16
+            ]
+          },
+          {
+            "timestamp": 1797376204000,
+            "changedPages": [
+              16
+            ]
+          },
+          {
+            "timestamp": 1797376343000,
+            "changedPages": [
+              16
+            ]
+          },
+          {
+            "timestamp": 1797381747000,
+            "changedPages": [
+              20
+            ]
+          },
+          {
+            "timestamp": 1797382383000,
+            "changedPages": [
+              1
+            ]
+          },
+          {
+            "timestamp": 1797382418000,
+            "changedPages": [
+              1
+            ]
+          },
+          {
+            "timestamp": 1797382575000,
+            "changedPages": [
+              1
+            ]
+          },
+          {
+            "timestamp": 1797409158000,
+            "changedPages": [
+              1
+            ]
+          },
+          {
+            "timestamp": 1797409164000,
+            "changedPages": [
+              3,
+              7,
+              8
+            ]
+          },
+          {
+            "timestamp": 1797409169000,
+            "changedPages": [
+              35
+            ]
+          },
+          {
+            "timestamp": 1797411338000,
+            "changedPages": [
+              17
+            ]
+          },
+          {
+            "timestamp": 1797411340000,
+            "changedPages": [
+              8
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
