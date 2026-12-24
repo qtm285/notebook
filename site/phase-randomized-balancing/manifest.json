@@ -1,0 +1,21 @@
+{
+  "documents": {
+    "phase-randomized-balancing": {
+      "pages": 29,
+      "name": "phase-randomized-balancing",
+      "title": "Phase-Randomized Balancing is Optimally Double-Robust",
+      "format": "svg",
+      "sourceFormat": "tex",
+      "renderer": "latex",
+      "documentFormat": "paged",
+      "targets": [
+        {
+          "texBase": "main",
+          "pages": 29
+        }
+      ],
+      "sourceRevision": "001ad189e40bb69dae86483322b42b8d3ec03f0a",
+      "leanSections": "paper-lean-sections.json"
+    }
+  }
+}

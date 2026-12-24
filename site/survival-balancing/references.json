@@ -1,0 +1,96 @@
+{
+  "app:hazard-estimation": {
+    "page": 28
+  },
+  "cor:bootstrap": {
+    "page": 7,
+    "name": "Corollary 5.3"
+  },
+  "eq:bellman-dr-discrete": {
+    "page": 10
+  },
+  "eq:bellman-imbalance-main": {
+    "page": 10
+  },
+  "eq:bellman-primal-qp": {
+    "page": 32
+  },
+  "eq:bellman-primal-visits": {
+    "page": 10
+  },
+  "eq:stacked-regressions": {
+    "page": 9
+  },
+  "lem:bellman-chevet": {
+    "page": 38,
+    "name": "Lemma B.10"
+  },
+  "lem:bellman-duality": {
+    "page": 32,
+    "name": "Lemma B.3"
+  },
+  "lem:bellman-hilbert": {
+    "page": 37,
+    "name": "Lemma B.9"
+  },
+  "lem:bellman-offset": {
+    "page": 33,
+    "name": "Lemma B.4"
+  },
+  "lem:bellman-ridge-deficit": {
+    "page": 35,
+    "name": "Lemma B.6"
+  },
+  "lem:bellman-sandwich": {
+    "page": 34,
+    "name": "Lemma B.5"
+  },
+  "lem:bellman-telescoping": {
+    "page": 30,
+    "name": "Lemma B.1"
+  },
+  "lem:block-fit": {
+    "page": 25,
+    "name": "Lemma A.2"
+  },
+  "lem:markov-projection": {
+    "page": 41,
+    "name": "Lemma B.12"
+  },
+  "lem:mixed-sobolev-properties": {
+    "page": 48,
+    "name": "Lemma D.1"
+  },
+  "prop:bellman-moment-ridge": {
+    "page": 69,
+    "name": "Proposition F.1"
+  },
+  "prop:bellman-visits": {
+    "page": 50,
+    "name": "Proposition D.3"
+  },
+  "sec:bellman-main": {
+    "page": 8
+  },
+  "sec:bellman-visits": {
+    "page": 11
+  },
+  "sec:estimator": {
+    "page": 6
+  },
+  "subsec:bellman-duality": {
+    "page": 31
+  },
+  "thm:bellman-balancing": {
+    "page": 36,
+    "name": "Lemma B.8"
+  },
+  "thm:bellman-visits-jumps": {
+    "page": 12,
+    "name": "Theorem 7.1"
+  },
+  "thm:survival": {
+    "page": 7,
+    "name": "Theorem 5.1"
+  }
+}

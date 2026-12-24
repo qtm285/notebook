@@ -1,0 +1,21 @@
+{
+  "documents": {
+    "overlap-for-causal-inference": {
+      "pages": 44,
+      "name": "overlap-for-causal-inference",
+      "title": "Do We Need Overlap for Causal Inference?",
+      "format": "svg",
+      "sourceFormat": "tex",
+      "renderer": "latex",
+      "documentFormat": "paged",
+      "targets": [
+        {
+          "texBase": "main",
+          "pages": 44
+        }
+      ],
+      "sourceRevision": "45d8aecc06bb487a5162b66fad554b2f3e4902c7",
+      "leanSections": "paper-lean-sections.json"
+    }
+  }
+}

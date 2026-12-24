@@ -1,0 +1,30 @@
+{
+  "cor:fixed-variance": {
+    "page": 22,
+    "name": "Corollary 6"
+  },
+  "cor:quadratic-comparison": {
+    "page": 23,
+    "name": "Corollary 7"
+  },
+  "eq:variance-proxy": {
+    "page": 6,
+    "name": "Equation (8)"
+  },
+  "lem:efron-stein": {
+    "page": 22,
+    "name": "Lemma 4"
+  },
+  "lem:gap": {
+    "page": 6,
+    "name": "Lemma 1"
+  },
+  "thm:concentration": {
+    "page": 7,
+    "name": "Theorem 2"
+  },
+  "thm:offset-rate": {
+    "page": 5,
+    "name": "Theorem 1"
+  }
+}

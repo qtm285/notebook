@@ -1,0 +1,20 @@
+{
+  "documents": {
+    "minimax-linear": {
+      "pages": 98,
+      "name": "minimax-linear",
+      "title": "Own-Observation Bias in Balancing Weights",
+      "format": "svg",
+      "sourceFormat": "tex",
+      "renderer": "latex",
+      "documentFormat": "paged",
+      "targets": [
+        {
+          "texBase": "own-observation",
+          "pages": 98
+        }
+      ],
+      "sourceRevision": "3b5d09c0214bddfe5a48505c15d50f99d0e43db2"
+    }
+  }
+}

@@ -1,0 +1,754 @@
+[
+  {
+    "file": "main-paper-lean/main-p6.html",
+    "width": 800,
+    "height": 348,
+    "page": 6,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "lem:expected"
+      },
+      {
+        "target": "main",
+        "label": "eq:variance"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p7.html",
+    "width": 800,
+    "height": 132,
+    "page": 7,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "eq:qp"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p8.html",
+    "width": 800,
+    "height": 3428,
+    "page": 8,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "ass:qp"
+      },
+      {
+        "target": "main",
+        "label": "thm:coupling"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.Reader.weightApproximation"
+      },
+      {
+        "target": "main",
+        "label": "lem:local"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.Reader.localObjective"
+      },
+      {
+        "target": "main",
+        "label": "lem:blocks"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.Reader.sparseBlocks"
+      },
+      {
+        "target": "main",
+        "label": "eq:sparse1"
+      },
+      {
+        "target": "main",
+        "label": "eq:sparse2"
+      },
+      {
+        "target": "main",
+        "label": "eq:sparse3"
+      },
+      {
+        "target": "main",
+        "label": "lem:couple"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.Reader.scoreCoupling"
+      },
+      {
+        "target": "main",
+        "label": "eq:scales"
+      },
+      {
+        "target": "main",
+        "label": "eq:weight-rate"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p9.html",
+    "width": 800,
+    "height": 252,
+    "page": 9,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "lem:bilin"
+      },
+      {
+        "target": "main",
+        "label": "prop:noise"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p10.html",
+    "width": 800,
+    "height": 276,
+    "page": 10,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "cor:plain"
+      },
+      {
+        "target": "main",
+        "label": "eq:exact"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p11.html",
+    "width": 800,
+    "height": 792,
+    "page": 11,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "prop:bias"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.Reader.identification"
+      },
+      {
+        "target": "main",
+        "label": "eq:target"
+      },
+      {
+        "target": "main",
+        "label": "eq:orthog"
+      },
+      {
+        "target": "main",
+        "label": "eq:shared"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p12.html",
+    "width": 800,
+    "height": 2364,
+    "page": 12,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "prop:correlated_example"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.Reader.slopeExamples"
+      },
+      {
+        "target": "main",
+        "label": "thm:joint"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.Reader.jointFit"
+      },
+      {
+        "target": "main",
+        "label": "ass:joint"
+      },
+      {
+        "target": "main",
+        "label": "lem:schur"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.Reader.curvature"
+      },
+      {
+        "target": "main",
+        "label": "eq:H"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p13.html",
+    "width": 800,
+    "height": 132,
+    "page": 13,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "eq:joint-rate"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p14.html",
+    "width": 800,
+    "height": 1048,
+    "page": 14,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "cor:joint"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.Reader.jointLimit"
+      },
+      {
+        "target": "main",
+        "label": "eq:profile-rate"
+      },
+      {
+        "target": "main",
+        "label": "eq:effective"
+      },
+      {
+        "target": "main",
+        "label": "eq:joint-couple"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p15.html",
+    "width": 800,
+    "height": 760,
+    "page": 15,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "cor:xs"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.Reader.twoStep"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p16.html",
+    "width": 800,
+    "height": 540,
+    "page": 16,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "thm:idio"
+      },
+      {
+        "target": "main",
+        "label": "eq:gram"
+      },
+      {
+        "target": "main",
+        "label": "cor:idio"
+      },
+      {
+        "target": "main",
+        "label": "eq:small"
+      },
+      {
+        "target": "main",
+        "label": "eq:cov"
+      },
+      {
+        "target": "main",
+        "label": "eq:local-slope"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p18.html",
+    "width": 800,
+    "height": 896,
+    "page": 18,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "eq:delete"
+      },
+      {
+        "target": "main",
+        "label": "prop:jk"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.Reader.fixedJackknife"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p19.html",
+    "width": 800,
+    "height": 824,
+    "page": 19,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "prop:refit"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.Reader.refitted"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p20.html",
+    "width": 800,
+    "height": 1724,
+    "page": 20,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "eq:weak"
+      },
+      {
+        "target": "main",
+        "label": "prop:placebo"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.Reader.placeboRanks"
+      },
+      {
+        "target": "main",
+        "label": "cor:placebo"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.Reader.placeboVariance"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p21.html",
+    "width": 800,
+    "height": 600,
+    "page": 21,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "prop:shift"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.Reader.timeShifts"
+      },
+      {
+        "target": "main",
+        "label": "eq:set"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p22.html",
+    "width": 800,
+    "height": 1440,
+    "page": 22,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "thm:cft"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.Reader.prediction"
+      },
+      {
+        "target": "main",
+        "label": "eq:schur"
+      },
+      {
+        "target": "main",
+        "label": "eq:plugin"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p37.html",
+    "width": 800,
+    "height": 336,
+    "page": 37,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "prop:stein"
+      },
+      {
+        "target": "main",
+        "label": "eq:differential"
+      },
+      {
+        "target": "main",
+        "label": "eq:steinmoment"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p41.html",
+    "width": 800,
+    "height": 192,
+    "page": 41,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "lem:innov"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p46.html",
+    "width": 800,
+    "height": 504,
+    "page": 46,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "prop:cells"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.Reader.signGroups"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-preamble.html",
+    "width": 800,
+    "height": 17600,
+    "page": null,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "lean:SDID.qp"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.Local"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.Fits"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.Fits.valid"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.row_coeff"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.feasible"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.joint"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.profile"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.poly"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.joint_control"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.upper"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.uniform01"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.rank_event"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.Reader.weightApproximationProof"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.Reader.sparseBlocksProof"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.Reader.localObjectiveProof"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.Reader.scoreCouplingProof"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.Reader.identificationProof"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.Reader.slopeExamplesProof"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.Reader.curvatureProof"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.Reader.jointFitProof"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.Reader.jointLimitProof"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.Reader.twoStepProof"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.Reader.fixedJackknifeProof"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.Reader.refittedProof"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.Reader.signGroupsProof"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.Reader.placeboRanksProof"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.Reader.placeboVarianceProof"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.Reader.timeShiftsProof"
+      },
+      {
+        "target": "main",
+        "label": "lean:SDID.Reader.predictionProof"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bool"
+      },
+      {
+        "target": "main",
+        "label": "lean:Fin"
+      },
+      {
+        "target": "main",
+        "label": "lean:id"
+      },
+      {
+        "target": "main",
+        "label": "lean:Nat"
+      },
+      {
+        "target": "main",
+        "label": "lean:AddGroup"
+      },
+      {
+        "target": "main",
+        "label": "lean:LinearEquiv.symm"
+      },
+      {
+        "target": "main",
+        "label": "lean:Submodule"
+      },
+      {
+        "target": "main",
+        "label": "lean:LinearMap.range"
+      },
+      {
+        "target": "main",
+        "label": "lean:Real.exp"
+      },
+      {
+        "target": "main",
+        "label": "lean:Convex"
+      },
+      {
+        "target": "main",
+        "label": "lean:InnerProductSpace"
+      },
+      {
+        "target": "main",
+        "label": "lean:Submodule.HasOrthogonalProjection"
+      },
+      {
+        "target": "main",
+        "label": "lean:Submodule.starProjection"
+      },
+      {
+        "target": "main",
+        "label": "lean:NormedAddCommGroup"
+      },
+      {
+        "target": "main",
+        "label": "lean:NormedSpace"
+      },
+      {
+        "target": "main",
+        "label": "lean:Real.sqrt"
+      },
+      {
+        "target": "main",
+        "label": "lean:Real"
+      },
+      {
+        "target": "main",
+        "label": "lean:Fintype.card"
+      },
+      {
+        "target": "main",
+        "label": "lean:Fintype"
+      },
+      {
+        "target": "main",
+        "label": "lean:Set"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.MeasurePreserving"
+      },
+      {
+        "target": "main",
+        "label": "lean:FiniteDimensional"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.TendstoInDistribution"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.Integrable"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.MemLp"
+      },
+      {
+        "target": "main",
+        "label": "lean:Measurable"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasurableSpace"
+      },
+      {
+        "target": "main",
+        "label": "lean:AEMeasurable"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.Measure"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.Measure.real"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.IsProbabilityMeasure"
+      },
+      {
+        "target": "main",
+        "label": "lean:Filter.atTop"
+      },
+      {
+        "target": "main",
+        "label": "lean:Filter.Tendsto"
+      },
+      {
+        "target": "main",
+        "label": "lean:IsMinOn"
+      },
+      {
+        "target": "main",
+        "label": "lean:Set.Icc"
+      },
+      {
+        "target": "main",
+        "label": "lean:ProbabilityTheory.cdf"
+      },
+      {
+        "target": "main",
+        "label": "lean:ProbabilityTheory.gaussianReal"
+      },
+      {
+        "target": "main",
+        "label": "lean:ProbabilityTheory.IdentDistrib"
+      },
+      {
+        "target": "main",
+        "label": "lean:ProbabilityTheory.iIndepFun"
+      },
+      {
+        "target": "main",
+        "label": "lean:ProbabilityTheory.IndepFun"
+      },
+      {
+        "target": "main",
+        "label": "lean:ProbabilityTheory.variance"
+      },
+      {
+        "target": "main",
+        "label": "lean:ContinuousLinearMap.comp"
+      }
+    ]
+  }
+]

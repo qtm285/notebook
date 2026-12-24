@@ -1,0 +1,21 @@
+{
+  "documents": {
+    "bandit-inference": {
+      "pages": 38,
+      "name": "bandit-inference",
+      "title": "Studentized Inference for Adaptive Experiments",
+      "format": "svg",
+      "sourceFormat": "tex",
+      "renderer": "latex",
+      "documentFormat": "paged",
+      "targets": [
+        {
+          "texBase": "main",
+          "pages": 38
+        }
+      ],
+      "sourceRevision": "7339600eb5171137cc17719a6b974358a627ae1e",
+      "leanSections": "paper-lean-sections.json"
+    }
+  }
+}

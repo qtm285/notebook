@@ -1,0 +1,21 @@
+{
+  "documents": {
+    "what-panels-are": {
+      "pages": 24,
+      "name": "what-panels-are",
+      "title": "What Panels Are",
+      "format": "svg",
+      "sourceFormat": "tex",
+      "renderer": "latex",
+      "documentFormat": "paged",
+      "targets": [
+        {
+          "texBase": "what-panels-are",
+          "pages": 24
+        }
+      ],
+      "sourceRevision": "9791fd340fcc7147b27a642b09520947097cc739",
+      "leanSections": "paper-lean-sections.json"
+    }
+  }
+}

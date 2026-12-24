@@ -1,0 +1,1355 @@
+[
+  {
+    "file": "part2-paper-lean/part2-p3.html",
+    "width": 800,
+    "height": 240,
+    "page": 3,
+    "target": "part2",
+    "entries": [
+      {
+        "target": "part2",
+        "label": "a:overlap"
+      }
+    ]
+  },
+  {
+    "file": "part2-paper-lean/part2-p5.html",
+    "width": 800,
+    "height": 168,
+    "page": 5,
+    "target": "part2",
+    "entries": [
+      {
+        "target": "part2",
+        "label": "def:nonparametric"
+      }
+    ]
+  },
+  {
+    "file": "part2-paper-lean/part2-p6.html",
+    "width": 800,
+    "height": 664,
+    "page": 6,
+    "target": "part2",
+    "entries": [
+      {
+        "target": "part2",
+        "label": "prop:matching-cost"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.MainStatements.integerVariance"
+      }
+    ]
+  },
+  {
+    "file": "part2-paper-lean/part2-p7.html",
+    "width": 800,
+    "height": 2516,
+    "page": 7,
+    "target": "part2",
+    "entries": [
+      {
+        "target": "part2",
+        "label": "prop:sparse-followup-floor"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.MainStatements.sparseFollowupFloor"
+      },
+      {
+        "target": "part2",
+        "label": "prop:rounding"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.MainStatements.feasibleRounding"
+      }
+    ]
+  },
+  {
+    "file": "part2-paper-lean/part2-p9.html",
+    "width": 800,
+    "height": 2456,
+    "page": 9,
+    "target": "part2",
+    "entries": [
+      {
+        "target": "part2",
+        "label": "eq:integer-sbw"
+      },
+      {
+        "target": "part2",
+        "label": "cor:integer-sbw"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.MainStatements.constrained"
+      }
+    ]
+  },
+  {
+    "file": "part2-paper-lean/part2-p10.html",
+    "width": 800,
+    "height": 5180,
+    "page": 10,
+    "target": "part2",
+    "entries": [
+      {
+        "target": "part2",
+        "label": "eq:weighted-l2-body"
+      },
+      {
+        "target": "part2",
+        "label": "eq:asymptotic-normality-rounded"
+      },
+      {
+        "target": "part2",
+        "label": "cor:integer-penalized"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.MainStatements.penalized"
+      },
+      {
+        "target": "part2",
+        "label": "prop:sparse-followup"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.MainStatements.sparseFollowup"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.MainStatements.sparseFollowupNormality"
+      }
+    ]
+  },
+  {
+    "file": "part2-paper-lean/part2-pnone.html",
+    "width": 800,
+    "height": 276,
+    "page": null,
+    "target": "part2",
+    "entries": [
+      {
+        "target": "part2",
+        "label": "prop:matching-achievable"
+      },
+      {
+        "target": "part2",
+        "label": "prop:integer-balancing-achievable"
+      },
+      {
+        "target": "part2",
+        "label": "eq:noise-ui"
+      },
+      {
+        "target": "part2",
+        "label": "eq:sparse-penalized"
+      }
+    ]
+  },
+  {
+    "file": "part2-paper-lean/part2-preamble.html",
+    "width": 800,
+    "height": 40772,
+    "page": null,
+    "target": "part2",
+    "entries": [
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.MainStatements.MatchingModel"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.MainStatements.AtFloor"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.MainStatements.normalizedWeights"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.MainStatements.squaredCost"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.MainStatements.imbalanceAt"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.MainStatements.withinBudget"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.MainStatements.feasible"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.MainStatements.fitsBudget"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.MainStatements.fitsPenalty"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.MainStatements.OptimalRules"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.MainStatements.MatchingNoise"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.ATT.signedWeight"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.ATT.observedMean"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.ATT.estimate"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.ATT.sampleTarget"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.ATT.scaledError"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.ATT.scaledNoise"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.ATT.weightAt"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.ATT.WeakBalance"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.ATT.w"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.ATT.Population"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.ATT.obsVar"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.ATT.refMark"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.ATT.Sample"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.ATT.row"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.ATT.count"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.ATT.mixed"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.ATT.mask"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.ATT.ratio"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.ATT.benchmark"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.ATT.Responses"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.ATT.residualRow"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.ATT.error"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.CLT.inProbability"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.CLT.Row"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.CLT.rowMax"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.CLT.Values"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.CLT.NormalLimit"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.treatedCount"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.sampleCost"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.OddsStudy"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.EntropyModel"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Discrepancy.entropyHeight"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Discrepancy.Star"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Discrepancy.Negligible"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.MatchingProgram.rawMass"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.MatchingProgram.designTail"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.MatchingProgram.DesignTails"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.MatchingProgram.weightedSquaredResidual"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.MatchingProgram.fitFraction"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.MatchingProgram.tag"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.MatchingProgram.tagged"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.MatchingProgram.selected"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.MatchingProgram.denseInflates"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.MatchingProgram.programError"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.MatchingProgram.programEstimate"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.MatchingProgram.programVhat"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.MatchingProgram.MatchingExpansion"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Minimax.treatmentNat"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Minimax.treated_binary"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Minimax.HasNet"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Minimax.rowControls"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Minimax.PadIndex"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Minimax.padded"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Minimax.observedLaw"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Minimax.oddsLaw"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Minimax.covariate"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Minimax.treated"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Minimax.PointwiseMeasurableClass"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Minimax.IIDSample"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Minimax.covariate_law"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.observed_treated_integral"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.observedPropensity"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.observed_propensity_condExp"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.observedOddsStudy"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.followupThreshold"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.followupCost"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.berhu"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.OddsStudy.penalizedObjective"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.OddsStudy.penalizedMinimizer"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.ObservedProgram"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.ObservedProgram.study"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.ObservedProgram.tests"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.StudyWeights"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.OddsStudy.N"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.OddsStudy.paidAt"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.OddsStudy.balanceAt"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.OddsStudy.imbalance"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.OddsStudy.feasible"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.SparseFollowup.armValue"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.SparseFollowup.Responses"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.SparseFollowup.residualRow"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.SparseFollowup.designRow"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.SparseFollowup.designTail"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.SparseFollowup.Noise"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.SparseFollowup.ruleWeights"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.SparseFollowup.count"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.SparseFollowup.signedAt"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.SparseFollowup.squaredAt"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.SparseFollowup.estimate"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.SparseFollowup.target"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.SparseFollowup.scaledError"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.SparseFollowup.varianceEstimate"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.SparseFollowup.fitRatio"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.SparseFollowup.sparseVariance"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.SparseFollowup.conditionalVariance"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.matchingReference"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.SparseFollowup.benchmark"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.SparseFollowup.observedCost"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.CovariateWeakRegular"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.SparseFollowup"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.SparseFollowup.Limits"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.uniformVarianceError"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.scaledImbalance"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.ControlRow"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.observedTests"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.OddsStudy.envelopeAtOdds"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.OddsStudy.benchmark"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.OddsStudy.weak"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.PopulationCost"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.RealPilot"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.rowN"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.rowX"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.treatmentTarget"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.Contact"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.Supports"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.Chord"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.bit"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.controls"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Discrepancy.stageConstant"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Minimax.control"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Minimax.ExpectedOracleLimits"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Minimax.BasedOnDesign"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Minimax.Design"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Minimax.controlOdds"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Minimax.studyDesign"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Minimax.sampleDesign"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.PublishedDischarged.partialColorConst"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.costBiconjugate"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.FiniteCost"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.Minorant"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.NearestChord"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Discrepancy.combinedConstant"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Discrepancy.auxConstant"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Discrepancy.tailConstant"
+      },
+      {
+        "target": "part2",
+        "label": "lean:Bool"
+      },
+      {
+        "target": "part2",
+        "label": "lean:Fin"
+      },
+      {
+        "target": "part2",
+        "label": "lean:id"
+      },
+      {
+        "target": "part2",
+        "label": "lean:Max.max"
+      },
+      {
+        "target": "part2",
+        "label": "lean:Min.min"
+      },
+      {
+        "target": "part2",
+        "label": "lean:Nat"
+      },
+      {
+        "target": "part2",
+        "label": "lean:Subtype.val"
+      },
+      {
+        "target": "part2",
+        "label": "lean:Int.fract"
+      },
+      {
+        "target": "part2",
+        "label": "lean:HasDerivAt"
+      },
+      {
+        "target": "part2",
+        "label": "lean:Real.sqrt"
+      },
+      {
+        "target": "part2",
+        "label": "lean:Real.log"
+      },
+      {
+        "target": "part2",
+        "label": "lean:ENNReal.ofReal"
+      },
+      {
+        "target": "part2",
+        "label": "lean:Real.toNNReal"
+      },
+      {
+        "target": "part2",
+        "label": "lean:Real"
+      },
+      {
+        "target": "part2",
+        "label": "lean:Finset.card"
+      },
+      {
+        "target": "part2",
+        "label": "lean:Finset"
+      },
+      {
+        "target": "part2",
+        "label": "lean:Finset.Nonempty"
+      },
+      {
+        "target": "part2",
+        "label": "lean:Finset.range"
+      },
+      {
+        "target": "part2",
+        "label": "lean:Finset.univ"
+      },
+      {
+        "target": "part2",
+        "label": "lean:Set"
+      },
+      {
+        "target": "part2",
+        "label": "lean:Set.Nonempty"
+      },
+      {
+        "target": "part2",
+        "label": "lean:Set.univ"
+      },
+      {
+        "target": "part2",
+        "label": "lean:Set.range"
+      },
+      {
+        "target": "part2",
+        "label": "lean:MeasureTheory.Measure.pi"
+      },
+      {
+        "target": "part2",
+        "label": "lean:MeasureTheory.TendstoInDistribution"
+      },
+      {
+        "target": "part2",
+        "label": "lean:MeasureTheory.Integrable"
+      },
+      {
+        "target": "part2",
+        "label": "lean:MeasureTheory.MemLp"
+      },
+      {
+        "target": "part2",
+        "label": "lean:MeasureTheory.IntegrableOn"
+      },
+      {
+        "target": "part2",
+        "label": "lean:Measurable"
+      },
+      {
+        "target": "part2",
+        "label": "lean:MeasurableSpace"
+      },
+      {
+        "target": "part2",
+        "label": "lean:AEMeasurable"
+      },
+      {
+        "target": "part2",
+        "label": "lean:MeasureTheory.Measure"
+      },
+      {
+        "target": "part2",
+        "label": "lean:MeasureTheory.Measure.real"
+      },
+      {
+        "target": "part2",
+        "label": "lean:MeasureTheory.IsFiniteMeasure"
+      },
+      {
+        "target": "part2",
+        "label": "lean:MeasureTheory.IsProbabilityMeasure"
+      },
+      {
+        "target": "part2",
+        "label": "lean:Filter.atTop"
+      },
+      {
+        "target": "part2",
+        "label": "lean:Filter.Tendsto"
+      },
+      {
+        "target": "part2",
+        "label": "lean:IsMinOn"
+      },
+      {
+        "target": "part2",
+        "label": "lean:Set.Icc"
+      },
+      {
+        "target": "part2",
+        "label": "lean:Set.Ioc"
+      },
+      {
+        "target": "part2",
+        "label": "lean:ProbabilityTheory.gaussianReal"
+      }
+    ]
+  },
+  {
+    "file": "part2-paper-lean/part2-supplement-p32.html",
+    "width": 800,
+    "height": 5456,
+    "page": 32,
+    "target": "part2-supplement",
+    "entries": [
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.SupportingTest"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.InCostHull"
+      },
+      {
+        "target": "part2-supplement",
+        "label": "prop:general-lower-bound"
+      },
+      {
+        "target": "part2-supplement",
+        "label": "lean:BalancingAct.MainStatements.convexEnvelopeLowerBound"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.RoundsTogether"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Discrepancy.distSq"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Discrepancy.J"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Discrepancy.EmpiricalCovers"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Discrepancy.popSq"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Discrepancy.localBall"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Discrepancy.signSup"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Discrepancy.rad"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Discrepancy.BBMMeasurable"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Discrepancy.differences"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Discrepancy.tower"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Discrepancy.sampleBudget"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Discrepancy.sampledRows"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.Discrepancy.UniformWeightedEvent"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.ColorsTogether"
+      },
+      {
+        "target": "part2-supplement",
+        "label": "lem:weighted-hdisc"
+      },
+      {
+        "target": "part2-supplement",
+        "label": "lean:BalancingAct.MainStatements.jointColoring"
+      }
+    ]
+  },
+  {
+    "file": "part2-paper-lean/part2-supplement-p34.html",
+    "width": 800,
+    "height": 2144,
+    "page": 34,
+    "target": "part2-supplement",
+    "entries": [
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.PopulationCost.chordAt"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.PopulationCost.row"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.DesignAttains"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.biconjugate_nearestChord"
+      },
+      {
+        "target": "part2-supplement",
+        "label": "thm:general-achievability"
+      },
+      {
+        "target": "part2-supplement",
+        "label": "lean:BalancingAct.MainStatements.roundedOracle"
+      }
+    ]
+  },
+  {
+    "file": "part2-paper-lean/part2-supplement-p36.html",
+    "width": 800,
+    "height": 2236,
+    "page": 36,
+    "target": "part2-supplement",
+    "entries": [
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.costWithVariance"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.ObservedProgram.cost"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.ObservedProgram.Limits"
+      },
+      {
+        "target": "part2-supplement",
+        "label": "thm:penalized-minimax"
+      },
+      {
+        "target": "part2-supplement",
+        "label": "lean:BalancingAct.MainStatements.optimalWeighting"
+      }
+    ]
+  },
+  {
+    "file": "part2-paper-lean/part2-supplement-p38.html",
+    "width": 800,
+    "height": 17976,
+    "page": 38,
+    "target": "part2-supplement",
+    "entries": [
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.ATT.treated"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.ATT.measurable_w"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.Chord.jump"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.PluginAttains"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.followupProbability"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.followupThreshold_spec"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.followup_contact_iff"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.contactChord"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.followupChord"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.localizedFollowupRow"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.hybridCost"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.hybridEnvelope"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.hybridSecant"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.hybridIndex"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.integerCost"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.integerEnvelope"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.localizedMultiplier"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.localizedMultiplier_mem"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.ObservedProgram.ExplicitLimits"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.followupRow"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.ATT.Sample.oddsStudy"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.GeneralRounding.sparseFollowupProbability"
+      },
+      {
+        "target": "part2-supplement",
+        "label": "cor:special-cases"
+      },
+      {
+        "target": "part2-supplement",
+        "label": "lean:BalancingAct.MainStatements.roundingCosts"
+      },
+      {
+        "target": "part2-supplement",
+        "label": "lean:BalancingAct.MainStatements.sparseChords"
+      },
+      {
+        "target": "part2-supplement",
+        "label": "lean:BalancingAct.MainStatements.sparseUniform"
+      },
+      {
+        "target": "part2-supplement",
+        "label": "lean:BalancingAct.MainStatements.sparseNormality"
+      },
+      {
+        "target": "part2-supplement",
+        "label": "lean:BalancingAct.MainStatements.sparseMultiplier"
+      },
+      {
+        "target": "part2-supplement",
+        "label": "lean:BalancingAct.MainStatements.sparsePlugin"
+      },
+      {
+        "target": "part2-supplement",
+        "label": "lean:BalancingAct.MainStatements.integerChords"
+      },
+      {
+        "target": "part2-supplement",
+        "label": "lean:BalancingAct.MainStatements.integerVarianceComponent"
+      },
+      {
+        "target": "part2-supplement",
+        "label": "lean:BalancingAct.MainStatements.integerAttainment"
+      },
+      {
+        "target": "part2-supplement",
+        "label": "lean:BalancingAct.MainStatements.hybridChords"
+      },
+      {
+        "target": "part2-supplement",
+        "label": "lean:BalancingAct.MainStatements.hybridNearestChords"
+      },
+      {
+        "target": "part2-supplement",
+        "label": "lean:BalancingAct.MainStatements.hybridLower"
+      },
+      {
+        "target": "part2-supplement",
+        "label": "lean:BalancingAct.MainStatements.hybridAttainment"
+      }
+    ]
+  },
+  {
+    "file": "part2-paper-lean/part2-supplement-p47.html",
+    "width": 800,
+    "height": 6972,
+    "page": 47,
+    "target": "part2-supplement",
+    "entries": [
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.MainStatements.LinearInference"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.CLT.mass"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.CLT.Fit"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.CLT.size"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.CLT.wval"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.CLT.outcome"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.CLT.target"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.CLT.aug"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.CLT.ipw"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.CLT.noiseTerm"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.CLT.augBias"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.CLT.ipwBias"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.CLT.weightScale"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.CLT.Vhat"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.CLT.fitShare"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.CLT.negligible"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.CLT.expansion"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.CLT.Design"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.CLT.Sample"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.CLT.design"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.CLT.noiseLaw"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.CLT.moment"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.CLT.tail"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.CLT.noiseVariance"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.CLT.weights"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.CLT.total"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.CLT.largestShare"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.CLT.rawTails"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.CLT.UniformTails"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.CLT.rowNoise"
+      },
+      {
+        "target": "part2",
+        "label": "lean:BalancingAct.CLT.validNoise"
+      },
+      {
+        "target": "part2-supplement",
+        "label": "proposition:clt-general"
+      },
+      {
+        "target": "part2-supplement",
+        "label": "lean:BalancingAct.MainStatements.linearFunctional"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1353 @@
+{
+  "version": 1,
+  "kind": "tlda-document",
+  "pages": [
+    {
+      "file": "studentized-balancing-inference-page-1.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc3",
+          0.5322272794473141,
+          0.7692399087025241
+        ],
+        [
+          "loc11",
+          0.8789596070575707,
+          0.7692399087025241
+        ]
+      ]
+    },
+    {
+      "file": "studentized-balancing-inference-page-2.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "studentized-balancing-inference-page-3.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc30",
+          0.43648611662229947,
+          0.8157121315115168
+        ],
+        [
+          "loc29",
+          0.32619697381561835,
+          0.8157121315115168
+        ],
+        [
+          "loc27",
+          0.7069305644814465,
+          0.8157121315115168
+        ],
+        [
+          "loc26",
+          0.18138548208820054,
+          0.8157121315115168
+        ]
+      ]
+    },
+    {
+      "file": "studentized-balancing-inference-page-4.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc35",
+          0.10909065794306386,
+          0.8157121315115168
+        ],
+        [
+          "loc41",
+          0.8506881420541432,
+          0.8157121315115168
+        ],
+        [
+          "loc4",
+          0.43006566199577856,
+          0.8157121315115168
+        ],
+        [
+          "loc38",
+          0.33026263043260895,
+          0.8157121315115168
+        ]
+      ]
+    },
+    {
+      "file": "studentized-balancing-inference-page-5.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc51",
+          0.8038030404520585,
+          0.817215919409292
+        ],
+        [
+          "loc45",
+          0.27153156908499454,
+          0.817215919409292
+        ]
+      ]
+    },
+    {
+      "file": "studentized-balancing-inference-page-6.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc55",
+          0.3303257617465374,
+          0.8157121315115168
+        ],
+        [
+          "loc54",
+          0.2109693208455722,
+          0.8157121315115168
+        ],
+        [
+          "loc59",
+          0.7280252617174907,
+          0.8157121315115168
+        ],
+        [
+          "loc53",
+          0.8294318286544422,
+          0.8157121315115168
+        ]
+      ]
+    },
+    {
+      "file": "studentized-balancing-inference-page-7.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc43",
+          0.25829672043303936,
+          0.8188926871072308
+        ]
+      ]
+    },
+    {
+      "file": "studentized-balancing-inference-page-8.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc71",
+          0.8265113740721133,
+          0.8188926871072308
+        ],
+        [
+          "loc80",
+          0.8504608693240009,
+          0.8188926871072308
+        ]
+      ]
+    },
+    {
+      "file": "studentized-balancing-inference-page-9.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "studentized-balancing-inference-page-10.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc91",
+          0.31186237767503,
+          0.8195555659034793
+        ]
+      ]
+    },
+    {
+      "file": "studentized-balancing-inference-page-11.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc101",
+          0.8017083434559134,
+          0.8157121315115168
+        ],
+        [
+          "loc102",
+          0.3977285403753603,
+          0.8157121315115168
+        ]
+      ]
+    },
+    {
+      "file": "studentized-balancing-inference-page-12.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc110",
+          0.2823080843725768,
+          0.8185846062952601
+        ],
+        [
+          "loc111",
+          0.43003283371253576,
+          0.8185846062952601
+        ],
+        [
+          "loc112",
+          0.5165467236937717,
+          0.8185846062952601
+        ],
+        [
+          "loc114",
+          0.6398245030280871,
+          0.8185846062952601
+        ]
+      ]
+    },
+    {
+      "file": "studentized-balancing-inference-page-13.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc5",
+          0.23119570998984482,
+          0.8157121315115168
+        ],
+        [
+          "loc119",
+          0.3564166711668772,
+          0.8157121315115168
+        ]
+      ]
+    },
+    {
+      "file": "studentized-balancing-inference-page-14.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc131",
+          0.8260214750760286,
+          0.817215919409292
+        ],
+        [
+          "loc133",
+          0.5882626336901847,
+          0.817215919409292
+        ]
+      ]
+    },
+    {
+      "file": "studentized-balancing-inference-page-15.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc6",
+          0.3550997519583302,
+          0.8190315759978735
+        ],
+        [
+          "loc147",
+          0.8223762730098014,
+          0.8190315759978735
+        ],
+        [
+          "loc146",
+          0.7328472314753438,
+          0.8190315759978735
+        ]
+      ]
+    },
+    {
+      "file": "studentized-balancing-inference-page-16.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc136",
+          0.5402373805585527,
+          0.8174596062810556
+        ],
+        [
+          "loc152",
+          0.43250253071341577,
+          0.8174596062810556
+        ],
+        [
+          "loc132",
+          0.8454217278462338,
+          0.8174596062810556
+        ],
+        [
+          "loc149",
+          0.10909065794306386,
+          0.8174596062810556
+        ],
+        [
+          "loc150",
+          0.1904819468495195,
+          0.8174596062810556
+        ],
+        [
+          "loc155",
+          0.8199697073228499,
+          0.8174596062810556
+        ]
+      ]
+    },
+    {
+      "file": "studentized-balancing-inference-page-17.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc86",
+          0.5293270268854422,
+          0.8188926871072308
+        ],
+        [
+          "loc169",
+          0.8188585961977094,
+          0.8188926871072308
+        ],
+        [
+          "loc160",
+          0.16611578492570434,
+          0.8188926871072308
+        ],
+        [
+          "loc161",
+          0.2148065683687698,
+          0.8188926871072308
+        ]
+      ]
+    },
+    {
+      "file": "studentized-balancing-inference-page-18.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc7",
+          0.6518118769168166,
+          0.8188926871072308
+        ],
+        [
+          "loc174",
+          0.4169204598096018,
+          0.8188926871072308
+        ]
+      ]
+    },
+    {
+      "file": "studentized-balancing-inference-page-19.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc182",
+          0.37554040878207584,
+          0.8174596062810556
+        ],
+        [
+          "loc185",
+          0.7842904139430608,
+          0.8174596062810556
+        ]
+      ]
+    },
+    {
+      "file": "studentized-balancing-inference-page-20.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc8",
+          0.3355429335295825,
+          0.8157121315115168
+        ],
+        [
+          "loc88",
+          0.36704293392730974,
+          0.8157121315115168
+        ]
+      ]
+    },
+    {
+      "file": "studentized-balancing-inference-page-21.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc9",
+          0.8075808182775356,
+          0.8174596062810556
+        ],
+        [
+          "loc196",
+          0.10909065794306386,
+          0.8174596062810556
+        ],
+        [
+          "loc202",
+          0.5834078356490888,
+          0.8174596062810556
+        ]
+      ]
+    },
+    {
+      "file": "studentized-balancing-inference-page-22.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc204",
+          0.2328674271826695,
+          0.8157121315115168
+        ],
+        [
+          "loc208",
+          0.5789520275120205,
+          0.8157121315115168
+        ]
+      ]
+    },
+    {
+      "file": "studentized-balancing-inference-page-23.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc211",
+          0.42018813661853704,
+          0.8195555659034793
+        ]
+      ]
+    },
+    {
+      "file": "studentized-balancing-inference-page-24.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc215",
+          0.4255202073929319,
+          0.8157121315115168
+        ],
+        [
+          "loc153",
+          0.1723753809643356,
+          0.8157121315115168
+        ]
+      ]
+    },
+    {
+      "file": "studentized-balancing-inference-page-25.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc14",
+          0.20118813385338552,
+          0.8157121315115168
+        ],
+        [
+          "loc223",
+          0.8674987483270044,
+          0.8157121315115168
+        ]
+      ]
+    },
+    {
+      "file": "studentized-balancing-inference-page-26.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc227",
+          0.6852979884507321,
+          0.8157121315115168
+        ],
+        [
+          "loc225",
+          0.3310441960990429,
+          0.8157121315115168
+        ],
+        [
+          "loc226",
+          0.5037803093911656,
+          0.8157121315115168
+        ]
+      ]
+    },
+    {
+      "file": "studentized-balancing-inference-page-27.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc206",
+          0.6771590994590795,
+          0.8164116264698437
+        ],
+        [
+          "loc203",
+          0.36556439855510603,
+          0.8164116264698437
+        ]
+      ]
+    },
+    {
+      "file": "studentized-balancing-inference-page-28.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc118",
+          0.5046237437452492,
+          0.8157121315115168
+        ]
+      ]
+    },
+    {
+      "file": "studentized-balancing-inference-page-29.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc240",
+          0.5266553096799913,
+          0.8157121315115168
+        ]
+      ]
+    },
+    {
+      "file": "studentized-balancing-inference-page-30.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc92",
+          0.1862746235640735,
+          0.8157121315115168
+        ]
+      ]
+    },
+    {
+      "file": "studentized-balancing-inference-page-31.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc10",
+          0.5456325826468761,
+          0.8157121315115168
+        ]
+      ]
+    },
+    {
+      "file": "studentized-balancing-inference-page-32.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc164",
+          0.7807790502623616,
+          0.8157121315115168
+        ]
+      ]
+    },
+    {
+      "file": "studentized-balancing-inference-page-33.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc63",
+          0.7186351100837766,
+          0.8157121315115168
+        ],
+        [
+          "loc264",
+          0.4673661675172496,
+          0.8157121315115168
+        ],
+        [
+          "loc261",
+          0.39828788381676616,
+          0.8157121315115168
+        ],
+        [
+          "loc265",
+          0.4913926829721298,
+          0.8157121315115168
+        ],
+        [
+          "loc165",
+          0.3327714688481246,
+          0.8157121315115168
+        ],
+        [
+          "loc268",
+          0.8390505156445772,
+          0.8157121315115168
+        ],
+        [
+          "loc257",
+          0.13424886533142505,
+          0.8157121315115168
+        ],
+        [
+          "loc262",
+          0.41976263156265947,
+          0.8157121315115168
+        ],
+        [
+          "loc263",
+          0.4458901571450777,
+          0.8157121315115168
+        ],
+        [
+          "loc266",
+          0.5165151580368075,
+          0.8157121315115168
+        ]
+      ]
+    },
+    {
+      "file": "studentized-balancing-inference-page-34.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc61",
+          0.24395202328222249,
+          0.8164116264698437
+        ],
+        [
+          "loc62",
+          0.7327247567263226,
+          0.8164116264698437
+        ],
+        [
+          "loc166",
+          0.46312879372637367,
+          0.8164116264698437
+        ],
+        [
+          "loc90",
+          0.8108813233697136,
+          0.8164116264698437
+        ],
+        [
+          "loc258",
+          0.4908724809453596,
+          0.8164116264698437
+        ],
+        [
+          "loc271",
+          0.1507064412967985,
+          0.8164116264698437
+        ]
+      ]
+    },
+    {
+      "file": "studentized-balancing-inference-page-35.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "studentized-balancing-inference-page-36.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc281",
+          0.6174823310288173,
+          0.8157121315115168
+        ],
+        [
+          "loc280",
+          0.5557171787338028,
+          0.8157121315115168
+        ],
+        [
+          "loc167",
+          0.7711818279189624,
+          0.8157121315115168
+        ],
+        [
+          "loc243",
+          0.18204937098547186,
+          0.8157121315115168
+        ],
+        [
+          "loc222",
+          0.42236111644395347,
+          0.8157121315115168
+        ]
+      ]
+    },
+    {
+      "file": "studentized-balancing-inference-page-37.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc285",
+          0.18744507812430655,
+          0.8164116264698437
+        ],
+        [
+          "loc286",
+          0.684282836922763,
+          0.8164116264698437
+        ]
+      ]
+    },
+    {
+      "file": "studentized-balancing-inference-page-38.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc289",
+          0.18257348715370567,
+          0.8188926871072308
+        ]
+      ]
+    },
+    {
+      "file": "studentized-balancing-inference-page-39.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "studentized-balancing-inference-page-40.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc276",
+          0.2769191954156464,
+          0.8157121315115168
+        ]
+      ]
+    },
+    {
+      "file": "studentized-balancing-inference-page-41.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "studentized-balancing-inference-page-42.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "studentized-balancing-inference-page-43.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc126",
+          0.6993926855983924,
+          0.8181300608349754
+        ],
+        [
+          "loc193",
+          0.8515997582272696,
+          0.8181300608349754
+        ],
+        [
+          "loc128",
+          0.8239255154536049,
+          0.8181300608349754
+        ],
+        [
+          "loc129",
+          0.7962512726799402,
+          0.8181300608349754
+        ],
+        [
+          "loc175",
+          0.6280063210606858,
+          0.8181300608349754
+        ],
+        [
+          "loc49",
+          0.6578813214378954,
+          0.8181300608349754
+        ],
+        [
+          "loc180",
+          0.7688926864759177,
+          0.8181300608349754
+        ],
+        [
+          "loc67",
+          0.7409040497588896,
+          0.8181300608349754
+        ]
+      ]
+    },
+    {
+      "file": "studentized-balancing-inference-page-44.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc201",
+          0.49746970325088,
+          0.8154684446397531
+        ],
+        [
+          "loc78",
+          0.8433952126691315,
+          0.8154684446397531
+        ],
+        [
+          "loc47",
+          0.3314255092351706,
+          0.8154684446397531
+        ],
+        [
+          "loc13",
+          0.3590997520088353,
+          0.8154684446397531
+        ],
+        [
+          "loc116",
+          0.6087954622322659,
+          0.8154684446397531
+        ],
+        [
+          "loc17",
+          0.7603724843481374,
+          0.8154684446397531
+        ],
+        [
+          "loc44",
+          0.22072980076679038,
+          0.8154684446397531
+        ],
+        [
+          "loc87",
+          0.5811212194586012,
+          0.8154684446397531
+        ],
+        [
+          "loc21",
+          0.6358396544929249,
+          0.8154684446397531
+        ],
+        [
+          "loc194",
+          0.5389810674113771,
+          0.8154684446397531
+        ],
+        [
+          "loc73",
+          0.3867739947824999,
+          0.8154684446397531
+        ],
+        [
+          "loc16",
+          0.19305606304363715,
+          0.8154684446397531
+        ],
+        [
+          "loc192",
+          0.10909065794306386,
+          0.8154684446397531
+        ],
+        [
+          "loc72",
+          0.4144482375561646,
+          0.8154684446397531
+        ],
+        [
+          "loc99",
+          0.5534469766849366,
+          0.8154684446397531
+        ],
+        [
+          "loc74",
+          0.8160353638388302,
+          0.8154684446397531
+        ],
+        [
+          "loc83",
+          0.5672840980717688,
+          0.8154684446397531
+        ],
+        [
+          "loc75",
+          0.1502871231096859,
+          0.8154684446397531
+        ],
+        [
+          "loc141",
+          0.46759470287367044,
+          0.8154684446397531
+        ],
+        [
+          "loc104",
+          0.7326995042007513,
+          0.8154684446397531
+        ],
+        [
+          "loc107",
+          0.30375252908778444,
+          0.8154684446397531
+        ],
+        [
+          "loc117",
+          0.5119356125244395,
+          0.8154684446397531
+        ],
+        [
+          "loc40",
+          0.2484040435404551,
+          0.8154684446397531
+        ],
+        [
+          "loc287",
+          0.44212248032982926,
+          0.8154684446397531
+        ],
+        [
+          "loc168",
+          0.5949583408454335,
+          0.8154684446397531
+        ],
+        [
+          "loc171",
+          0.27607828631411974,
+          0.8154684446397531
+        ],
+        [
+          "loc176",
+          0.6503055637664843,
+          0.8154684446397531
+        ],
+        [
+          "loc218",
+          0.7880467271218021,
+          0.8154684446397531
+        ],
+        [
+          "loc187",
+          0.6641426851533166,
+          0.8154684446397531
+        ],
+        [
+          "loc188",
+          0.6915025339836179,
+          0.8154684446397531
+        ],
+        [
+          "loc236",
+          0.7056540493138136,
+          0.8154684446397531
+        ]
+      ]
+    },
+    {
+      "file": "studentized-balancing-inference-page-45.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc190",
+          0.26224116492728744,
+          0.8154684446397531
+        ],
+        [
+          "loc181",
+          0.6358396544929249,
+          0.8154684446397531
+        ],
+        [
+          "loc48",
+          0.16538207279522818,
+          0.8154684446397531
+        ],
+        [
+          "loc172",
+          0.1377080825468192,
+          0.8154684446397531
+        ],
+        [
+          "loc70",
+          0.3867739947824999,
+          0.8154684446397531
+        ],
+        [
+          "loc77",
+          0.7603724843481374,
+          0.8154684446397531
+        ],
+        [
+          "loc125",
+          0.7050252614270867,
+          0.8154684446397531
+        ],
+        [
+          "loc217",
+          0.23519571004034986,
+          0.8154684446397531
+        ],
+        [
+          "loc197",
+          0.4150770254428917,
+          0.8154684446397531
+        ],
+        [
+          "loc140",
+          0.7326995042007513,
+          0.8154684446397531
+        ],
+        [
+          "loc138",
+          0.3314255092351706,
+          0.8154684446397531
+        ],
+        [
+          "loc127",
+          0.6081666743455388,
+          0.8154684446397531
+        ],
+        [
+          "loc137",
+          0.304066923031148,
+          0.8154684446397531
+        ],
+        [
+          "loc179",
+          0.6764078368233312,
+          0.8154684446397531
+        ],
+        [
+          "loc189",
+          0.3590997520088353,
+          0.8154684446397531
+        ],
+        [
+          "loc191",
+          0.5113068246377124,
+          0.8154684446397531
+        ],
+        [
+          "loc139",
+          0.19085467412695295,
+          0.8154684446397531
+        ],
+        [
+          "loc198",
+          0.48237500609059347,
+          0.8154684446397531
+        ],
+        [
+          "loc199",
+          0.5389810674113771,
+          0.8154684446397531
+        ],
+        [
+          "loc200",
+          0.10909065794306386,
+          0.8154684446397531
+        ],
+        [
+          "loc216",
+          0.5795492497417835,
+          0.8154684446397531
+        ],
+        [
+          "loc230",
+          0.4012399040560594,
+          0.8154684446397531
+        ]
+      ]
+    }
+  ],
+  "view": {
+    "kind": "svg-pages"
+  },
+  "contents": [
+    {
+      "title": "Introduction",
+      "level": "section",
+      "page": 1,
+      "y": 367.1
+    },
+    {
+      "title": "Estimating differentiable functionals",
+      "level": "subsection",
+      "page": 2,
+      "y": 341.7
+    },
+    {
+      "title": "Example: Estimating a Treatment-Specific Mean",
+      "level": "subsubsection",
+      "page": 3,
+      "y": 282.3
+    },
+    {
+      "title": "Example: Average Linear Regression Function",
+      "level": "subsubsection",
+      "page": 3,
+      "y": 499.8
+    },
+    {
+      "title": "Example: Variance of the Conditional Average Treatment Effect",
+      "level": "subsubsection",
+      "page": 4,
+      "y": 24.5
+    },
+    {
+      "title": "The quadratic baseline",
+      "level": "subsection",
+      "page": 4,
+      "y": 281.7
+    },
+    {
+      "title": "Estimating Riesz Representers",
+      "level": "subsection",
+      "page": 5,
+      "y": 502.5
+    },
+    {
+      "title": "Duality",
+      "level": "subsubsection",
+      "page": 7,
+      "y": 86.4
+    },
+    {
+      "title": "Modeling considerations",
+      "level": "subsection",
+      "page": 7,
+      "y": 445.2
+    },
+    {
+      "title": "Choosing rho",
+      "level": "subsubsection",
+      "page": 7,
+      "y": 501.7
+    },
+    {
+      "title": "Choosing chi",
+      "level": "subsubsection",
+      "page": 9,
+      "y": 579.1
+    },
+    {
+      "title": "Choosing zeta",
+      "level": "subsubsection",
+      "page": 11,
+      "y": 172.4
+    },
+    {
+      "title": "How do we deal with time? Counterfactual survival",
+      "level": "section",
+      "page": 11,
+      "y": 260
+    },
+    {
+      "title": "Context",
+      "level": "section",
+      "page": 13,
+      "y": 129.5
+    },
+    {
+      "title": "Negligible linearization error",
+      "level": "subsection",
+      "page": 13,
+      "y": 349.3
+    },
+    {
+      "title": "Imbalance and bias control",
+      "level": "subsection",
+      "page": 13,
+      "y": 443.8
+    },
+    {
+      "title": "Well-behaved noise average",
+      "level": "subsection",
+      "page": 14,
+      "y": 290.4
+    },
+    {
+      "title": "Abstract Results",
+      "level": "section",
+      "page": 15,
+      "y": 225.5
+    },
+    {
+      "title": "Organizing principle",
+      "level": "subsection",
+      "page": 15,
+      "y": 249.4
+    },
+    {
+      "title": "Setup",
+      "level": "subsection",
+      "page": 15,
+      "y": 467.9
+    },
+    {
+      "title": "Bias",
+      "level": "subsection",
+      "page": 16,
+      "y": 24.5
+    },
+    {
+      "title": "Variance",
+      "level": "subsection",
+      "page": 16,
+      "y": 369.3
+    },
+    {
+      "title": "Asymptotic normality and variance consistency",
+      "level": "subsubsection",
+      "page": 16,
+      "y": 461.3
+    },
+    {
+      "title": "Choosing weights before seeing outcomes",
+      "level": "subsection",
+      "page": 17,
+      "y": 360.6
+    },
+    {
+      "title": "Estimating the linearization point",
+      "level": "section",
+      "page": 18,
+      "y": 462
+    },
+    {
+      "title": "Tuning an outcome regression or a hazard",
+      "level": "subsection",
+      "page": 19,
+      "y": 24.5
+    },
+    {
+      "title": "Inference with a fitted regression",
+      "level": "subsection",
+      "page": 19,
+      "y": 458.3
+    },
+    {
+      "title": "Bias correction",
+      "level": "section",
+      "page": 20,
+      "y": 209.6
+    },
+    {
+      "title": "Own-observation bias",
+      "level": "subsection",
+      "page": 20,
+      "y": 233.5
+    },
+    {
+      "title": "Linearization-point bias",
+      "level": "subsection",
+      "page": 21,
+      "y": 24.5
+    },
+    {
+      "title": "Worked Examples",
+      "level": "section",
+      "page": 21,
+      "y": 585.8
+    },
+    {
+      "title": "Treatment-specific mean",
+      "level": "subsection",
+      "page": 22,
+      "y": 124.4
+    },
+    {
+      "title": "Average linear regression",
+      "level": "subsection",
+      "page": 25,
+      "y": 99.7
+    },
+    {
+      "title": "The fixed-eta two-half jackknife",
+      "level": "subsubsection",
+      "page": 26,
+      "y": 605.5
+    },
+    {
+      "title": "Variance of the CATE",
+      "level": "subsection",
+      "page": 27,
+      "y": 477.2
+    },
+    {
+      "title": "Counterfactual survival",
+      "level": "subsection",
+      "page": 28,
+      "y": 340.4
+    },
+    {
+      "title": "Design checks and a jackknife in Balancing.jl",
+      "level": "subsection",
+      "page": 30,
+      "y": 87.9
+    },
+    {
+      "title": "Practical Recommendations and Open Problems",
+      "level": "section",
+      "page": 31,
+      "y": 372.5
+    },
+    {
+      "title": "Applying the framework to a new estimand",
+      "level": "subsection",
+      "page": 32,
+      "y": 76.4
+    },
+    {
+      "title": "Open problems",
+      "level": "subsection",
+      "page": 32,
+      "y": 382.9
+    },
+    {
+      "title": "Abstract conditions, variance equivalence and regression",
+      "level": "section",
+      "page": 32,
+      "y": 566.4
+    },
+    {
+      "title": "The cost of approximate balance",
+      "level": "subsection",
+      "page": 34,
+      "y": 581.9
+    },
+    {
+      "title": "Average linear regression with a Besov penalty",
+      "level": "subsection",
+      "page": 36,
+      "y": 275.6
+    },
+    {
+      "title": "Proofs",
+      "level": "section",
+      "page": 36,
+      "y": 556.9
+    }
+  ]
+}

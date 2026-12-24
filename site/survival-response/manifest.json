@@ -1,0 +1,20 @@
+{
+  "documents": {
+    "survival-response": {
+      "pages": 57,
+      "name": "survival-response",
+      "title": "Balancing Hazards for Causal Survival Analysis",
+      "format": "svg",
+      "sourceFormat": "tex",
+      "renderer": "latex",
+      "documentFormat": "paged",
+      "targets": [
+        {
+          "texBase": "arxiv-combined",
+          "pages": 57
+        }
+      ],
+      "sourceRevision": "9a0cf78ce56e081cdec2f704a5bad6b9f3203acf"
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "cor:matern": {
+    "page": 6,
+    "name": "Corollary 1"
+  },
+  "eq:angle": {
+    "page": 11
+  },
+  "eq:approx": {
+    "page": 18
+  },
+  "eq:avg-normal": {
+    "page": 3
+  },
+  "eq:cp": {
+    "page": 10
+  },
+  "eq:efficient": {
+    "page": 6
+  },
+  "eq:eta": {
+    "page": 6
+  },
+  "eq:moments": {
+    "page": 4
+  },
+  "eq:normal": {
+    "page": 10
+  },
+  "eq:objective": {
+    "page": 17
+  },
+  "eq:rates": {
+    "page": 13
+  },
+  "eq:signal": {
+    "page": 13
+  },
+  "lem:concentration": {
+    "page": 20,
+    "name": "Lemma 6"
+  },
+  "lem:count": {
+    "page": 14,
+    "name": "Lemma 3"
+  },
+  "lem:matern": {
+    "page": 18,
+    "name": "Lemma 5"
+  },
+  "lem:population": {
+    "page": 17,
+    "name": "Lemma 4"
+  },
+  "prop:failure": {
+    "page": 21,
+    "name": "Proposition 7"
+  },
+  "sec:argument": {
+    "page": 12
+  },
+  "sec:boundary": {
+    "page": 25
+  },
+  "sec:count": {
+    "page": 14
+  },
+  "sec:failure": {
+    "page": 21
+  },
+  "sec:identities": {
+    "page": 10
+  },
+  "sec:method": {
+    "page": 5
+  },
+  "thm:boundary": {
+    "page": 7,
+    "name": "Theorem 2"
+  },
+  "thm:phase": {
+    "page": 6,
+    "name": "Theorem 1"
+  }
+}

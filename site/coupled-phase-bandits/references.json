@@ -1,0 +1,78 @@
+{
+  "assump:batched-policy": {
+    "page": 9,
+    "name": "Assumption 1"
+  },
+  "cor:matern": {
+    "page": 11,
+    "name": "Corollary 8"
+  },
+  "eq:cp-ar-expansion": {
+    "page": 10,
+    "name": "Equation (15)"
+  },
+  "eq:cp-estimators": {
+    "page": 5,
+    "name": "Equation (6)"
+  },
+  "eq:grid-coupling": {
+    "page": 25,
+    "name": "Equation (20)"
+  },
+  "eq:periodic-kernel": {
+    "page": 7,
+    "name": "Equation (12)"
+  },
+  "eq:retro-ar": {
+    "page": 1,
+    "name": "Equation (1)"
+  },
+  "lem:2q-tree": {
+    "page": 26,
+    "name": "Lemma 14"
+  },
+  "lem:convex-hull-entropy": {
+    "page": 21,
+    "name": "Lemma 9"
+  },
+  "lem:guard-swap": {
+    "page": 25,
+    "name": "Lemma 13"
+  },
+  "lem:policy-grid": {
+    "page": 24,
+    "name": "Lemma 11"
+  },
+  "lem:truncation-reduction": {
+    "page": 24,
+    "name": "Lemma 10"
+  },
+  "prop:algebra": {
+    "page": 5,
+    "name": "Proposition 1"
+  },
+  "prop:bandit-failure": {
+    "page": 8,
+    "name": "Proposition 3"
+  },
+  "prop:berger-boos": {
+    "page": 7,
+    "name": "Lemma 2"
+  },
+  "prop:var-consistency": {
+    "page": 11,
+    "name": "Proposition 7"
+  },
+  "thm:cp-balance": {
+    "page": 10,
+    "name": "Theorem 6"
+  },
+  "thm:donsker": {
+    "page": 8,
+    "name": "Theorem 4"
+  },
+  "thm:super-donsker": {
+    "page": 10,
+    "name": "Theorem 5"
+  }
+}

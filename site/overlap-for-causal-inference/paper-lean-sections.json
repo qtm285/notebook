@@ -1,0 +1,556 @@
+[
+  {
+    "file": "main-paper-lean/main-p6.html",
+    "width": 800,
+    "height": 1828,
+    "page": 6,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "thm:five-link-windows"
+      },
+      {
+        "target": "main",
+        "label": "lean:Overlap.Reader.windows"
+      },
+      {
+        "target": "main",
+        "label": "lean:Overlap.Reader.from_joint_laws"
+      },
+      {
+        "target": "main",
+        "label": "eq:five-fast-profile"
+      },
+      {
+        "target": "main",
+        "label": "eq:local-form-gram"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p7.html",
+    "width": 800,
+    "height": 312,
+    "page": 7,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "thm:entropy-no-eta-obstruction"
+      },
+      {
+        "target": "main",
+        "label": "eq:overlap-form-envelope"
+      },
+      {
+        "target": "main",
+        "label": "eq:local-double-smoothing"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p8.html",
+    "width": 800,
+    "height": 1924,
+    "page": 8,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "thm:design-weight-choice"
+      },
+      {
+        "target": "main",
+        "label": "lean:Overlap.Reader.design_weight_choice"
+      },
+      {
+        "target": "main",
+        "label": "eq:design-fixed-test"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p9.html",
+    "width": 800,
+    "height": 396,
+    "page": 9,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "cor:design-power-overlap"
+      },
+      {
+        "target": "main",
+        "label": "eq:cube-approx"
+      },
+      {
+        "target": "main",
+        "label": "eq:score"
+      },
+      {
+        "target": "main",
+        "label": "eq:power-fit-comparison"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p20.html",
+    "width": 800,
+    "height": 1532,
+    "page": 20,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "lem:gram"
+      },
+      {
+        "target": "main",
+        "label": "lean:Overlap.Reader.curvature"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-preamble.html",
+    "width": 800,
+    "height": 25680,
+    "page": null,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "lean:Overlap.Reader.independent_windows"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.DesignWeight.Row"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.DesignWeight.tauN"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.DesignWeight.wmean"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.DesignWeight.sqMean"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.DesignWeight.imbalance"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.DesignWeight.maxShare"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.DesignWeight.stdImbalance"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.DesignWeight.Passes"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.DesignWeight.psiHat"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.DesignWeight.sSam"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.DesignWeight.condVar"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.DesignWeight.Hyp"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.DesignWeight.FinHyp"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.DesignWeight.ifSum"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.DesignWeight.PopHyp"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.DesignWeight.sPop"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.Link"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.g"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.ℓ"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.dScale"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.PointwiseWindow"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.UniformWindow"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.design"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.A"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.tauN"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.muN"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.tauPop"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.muPop"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.BothArms"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.argminH1"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.fhat"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.fpop"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.u"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.Y"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.psiHat"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.psiSample"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.psiPop"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.nBins"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.bin"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.binMean"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.seHat"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.tstat"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.OutcomeLaw"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.NoiseKernel"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.sampleLaw"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.etaN"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.dN"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.ToZeroInProb"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.ExactOrderInProb"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.CLTHolds"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.worstBias"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.popBias"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.H1Space.μI"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.H1Space.H1"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.H1Space.d"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.H1Space.ev"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.H1Space.E"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.H1Space.pos"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.H1Space.crit"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.vO"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.Rows.Site"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.Rows.Designs"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.Rows.Joint"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.Rows.Joint.designs"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.Rows.arrayLaw"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.Rows.moments"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.Rows.treated"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.Rows.conditional"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.Rows.r_Vw"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.Rows.Outcomes"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.Rows.r_OutcomeLaw"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.Rows.r_NoiseKernel"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.Rows.r_sampleLaw"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.Rows.r_CLTHolds"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.Rows.r_SEOrder"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bregman.FiveLink.Rows.r_WorstBiasNegligible"
+      },
+      {
+        "target": "main",
+        "label": "lean:Fin"
+      },
+      {
+        "target": "main",
+        "label": "lean:id"
+      },
+      {
+        "target": "main",
+        "label": "lean:Nat"
+      },
+      {
+        "target": "main",
+        "label": "lean:Submodule"
+      },
+      {
+        "target": "main",
+        "label": "lean:LinearMap.range"
+      },
+      {
+        "target": "main",
+        "label": "lean:InnerProductSpace"
+      },
+      {
+        "target": "main",
+        "label": "lean:ContinuousLinearMap.IsPositive"
+      },
+      {
+        "target": "main",
+        "label": "lean:NormedAddCommGroup"
+      },
+      {
+        "target": "main",
+        "label": "lean:Seminorm"
+      },
+      {
+        "target": "main",
+        "label": "lean:Real.sqrt"
+      },
+      {
+        "target": "main",
+        "label": "lean:Complex"
+      },
+      {
+        "target": "main",
+        "label": "lean:Real"
+      },
+      {
+        "target": "main",
+        "label": "lean:Module.rank"
+      },
+      {
+        "target": "main",
+        "label": "lean:borel"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.Measure.pi"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.TendstoInDistribution"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.AEStronglyMeasurable"
+      },
+      {
+        "target": "main",
+        "label": "lean:Measurable"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasurableSpace"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.Measure"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.Measure.real"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.IsProbabilityMeasure"
+      },
+      {
+        "target": "main",
+        "label": "lean:Filter.atTop"
+      },
+      {
+        "target": "main",
+        "label": "lean:Filter.Tendsto"
+      },
+      {
+        "target": "main",
+        "label": "lean:Set.Ioc"
+      },
+      {
+        "target": "main",
+        "label": "lean:ProbabilityTheory.gaussianReal"
+      },
+      {
+        "target": "main",
+        "label": "lean:ProbabilityTheory.iIndepFun"
+      },
+      {
+        "target": "main",
+        "label": "lean:ProbabilityTheory.IsMarkovKernel"
+      },
+      {
+        "target": "main",
+        "label": "lean:ProbabilityTheory.Kernel"
+      },
+      {
+        "target": "main",
+        "label": "lean:TopologicalSpace.SeparableSpace"
+      },
+      {
+        "target": "main",
+        "label": "lean:CompleteSpace"
+      }
+    ]
+  }
+]

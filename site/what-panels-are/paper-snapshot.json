@@ -1,0 +1,590 @@
+{
+  "version": 1,
+  "kind": "tlda-paper-snapshot",
+  "project": "what-panels-are",
+  "revision": "9791fd340fcc7147b27a642b09520947097cc739",
+  "target": "what-panels-are",
+  "files": [
+    {
+      "path": "app.html",
+      "size": 1384,
+      "sha256": "cc01f7e29aa4177189c37b3688f18c356ae4ffafb6b63dc83fa6247f0627a6de"
+    },
+    {
+      "path": "assets/classroom-BVWPSPeh.js",
+      "size": 5113377,
+      "sha256": "5a7070fe16dcaf63ec789790f24236c7de1e2f07583fbb2ed41eb4558503b52e"
+    },
+    {
+      "path": "assets/classroom-CSt4oxzq.css",
+      "size": 372329,
+      "sha256": "5cbd96299e5b89f5c5ad67819af7aa0d4c77f0be4166c5828d9651083425f750"
+    },
+    {
+      "path": "assets/KaTeX_AMS-Regular-BQhdFMY1.woff2",
+      "size": 28076,
+      "sha256": "0cdd387c9590a1a9f9794560022dbb59654a7d86f187aa0c81495ad42d3a7308"
+    },
+    {
+      "path": "assets/KaTeX_AMS-Regular-DMm9YOAa.woff",
+      "size": 33516,
+      "sha256": "30da91e84c893f875e252689faebdc590b2871145e8adc7f9a9d4dbd8ce0b251"
+    },
+    {
+      "path": "assets/KaTeX_AMS-Regular-DRggAlZN.ttf",
+      "size": 63632,
+      "sha256": "68534840bcfdd2bffb6f0e8deb48684dd01e7f04ea2813267577afb906de1d13"
+    },
+    {
+      "path": "assets/KaTeX_Caligraphic-Bold-ATXxdsX0.ttf",
+      "size": 12368,
+      "sha256": "07d8e303ce4fc12b4bb54f1004170dd190a1f3db45d400fe68060df3e0897268"
+    },
+    {
+      "path": "assets/KaTeX_Caligraphic-Bold-BEiXGLvX.woff",
+      "size": 7716,
+      "sha256": "1ae6bd7475590e97e7f145a89e09ccde322f7a6bc0b91607b1c8b8ee28290fed"
+    },
+    {
+      "path": "assets/KaTeX_Caligraphic-Bold-Dq_IR9rO.woff2",
+      "size": 6912,
+      "sha256": "de7701e42cf1f4cf0b766c03fb27977207eee2f4fd5d76fa82188406da43ea4c"
+    },
+    {
+      "path": "assets/KaTeX_Caligraphic-Regular-CTRA-rTL.woff",
+      "size": 7656,
+      "sha256": "3398dd02302557a793f2863f88e02d96ce10df2abffa07c8e9fa90775116e65c"
+    },
+    {
+      "path": "assets/KaTeX_Caligraphic-Regular-Di6jR-x-.woff2",
+      "size": 6908,
+      "sha256": "5d53e70ad607c2352162dec9e0923fb54ecdafaccbf604cd8dcf7d00facb989b"
+    },
+    {
+      "path": "assets/KaTeX_Caligraphic-Regular-wX97UBjC.ttf",
+      "size": 12344,
+      "sha256": "ed0b74372feefcbb9c0666b2e210da37b7e49fa7fbbf3eeb11db5f693dacfbb7"
+    },
+    {
+      "path": "assets/KaTeX_Fraktur-Bold-BdnERNNW.ttf",
+      "size": 19584,
+      "sha256": "9163df9c7122432e6495b4229fa9071cf9ae86a758ae5efc4924ec2e1a6dbce1"
+    },
+    {
+      "path": "assets/KaTeX_Fraktur-Bold-BsDP51OF.woff",
+      "size": 13296,
+      "sha256": "9be7ceb88004ab8ad124082246fbfcca4091e36385d4ec6ed1df67375dad50fb"
+    },
+    {
+      "path": "assets/KaTeX_Fraktur-Bold-CL6g_b3V.woff2",
+      "size": 11348,
+      "sha256": "74444efd593c005e3f4573b44524704c0af0a937fe911cca9e94068d0d140d3f"
+    },
+    {
+      "path": "assets/KaTeX_Fraktur-Regular-CB_wures.ttf",
+      "size": 19572,
+      "sha256": "1e6f9579e90e2cac37f8f60a597c436e075c114385652b7cbeb0dec0421291b3"
+    },
+    {
+      "path": "assets/KaTeX_Fraktur-Regular-CTYiF6lA.woff2",
+      "size": 11316,
+      "sha256": "51814d270d06ff0255dba0799994fa4d8c84d11f09951d47595f4abb1f3602dc"
+    },
+    {
+      "path": "assets/KaTeX_Fraktur-Regular-Dxdc4cR9.woff",
+      "size": 13208,
+      "sha256": "5e28753be717dac97f559f49bc10be9cf3c124ddcabda6659d11cb68febc6463"
+    },
+    {
+      "path": "assets/KaTeX_Main-Bold-Cx986IdX.woff2",
+      "size": 25324,
+      "sha256": "0f60d1b897938ec918c8ce073092411baf9438f6739465693ff18b0f9d20b021"
+    },
+    {
+      "path": "assets/KaTeX_Main-Bold-Jm3AIy58.woff",
+      "size": 29912,
+      "sha256": "c76c5d696297d51b9cb1639c7da4334f0e7dec81b42b11213b5e25ef671bb822"
+    },
+    {
+      "path": "assets/KaTeX_Main-Bold-waoOVXN0.ttf",
+      "size": 51336,
+      "sha256": "138ac28d1663b3037e9c5f52371fa5c63d8324f4a38d22cd573e6ea3a3fd0cf8"
+    },
+    {
+      "path": "assets/KaTeX_Main-BoldItalic-DxDJ3AOS.woff2",
+      "size": 16780,
+      "sha256": "99cd42a3c072d918f2f44984a807cf7aa16e13545fd0875fc07c6c65f99e715b"
+    },
+    {
+      "path": "assets/KaTeX_Main-BoldItalic-DzxPMmG6.ttf",
+      "size": 32968,
+      "sha256": "70ee1f64a20f2048c21940ef46d0144fd215baa953ca69afd1e31e98544f708f"
+    },
+    {
+      "path": "assets/KaTeX_Main-BoldItalic-SpSLRI95.woff",
+      "size": 19412,
+      "sha256": "a6f7ec0d846ac7ad975adb8959c37ed49b94acbc4ae436db9ce9e20287e4a64c"
+    },
+    {
+      "path": "assets/KaTeX_Main-Italic-3WenGoN9.ttf",
+      "size": 33580,
+      "sha256": "0d85ae7cc30f23790a7f1a58c4a112fdca8aae769b6ba11429af1d98b1b6cb3a"
+    },
+    {
+      "path": "assets/KaTeX_Main-Italic-BMLOBm91.woff",
+      "size": 19676,
+      "sha256": "f1d6ef86f3b11a528bd5185199bd2443ecb2b0dead96d88674b5a2c12be24bdf"
+    },
+    {
+      "path": "assets/KaTeX_Main-Italic-NWA7e6Wa.woff2",
+      "size": 16988,
+      "sha256": "97479ca6cce906abc961ecac96faa5f9ca2e61b8e7670d475826bcdee9a7c267"
+    },
+    {
+      "path": "assets/KaTeX_Main-Regular-B22Nviop.woff2",
+      "size": 26272,
+      "sha256": "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866"
+    },
+    {
+      "path": "assets/KaTeX_Main-Regular-Dr94JaBh.woff",
+      "size": 30772,
+      "sha256": "c6368d87e8a1a3a5d337623d83d8dc4b868f242a9ad476237d6f8d1e0f168cdc"
+    },
+    {
+      "path": "assets/KaTeX_Main-Regular-ypZvNtVU.ttf",
+      "size": 53580,
+      "sha256": "d0332f52868370fd83ae7fa46470f90c8f2eab2fcf12bc4f88080b340c95a830"
+    },
+    {
+      "path": "assets/KaTeX_Math-BoldItalic-B3XSjfu4.ttf",
+      "size": 31196,
+      "sha256": "f9377ab0271cda59af24bcffbd46a4d0c8a3572ffafdbb38de2ad5ea7b0d5ee5"
+    },
+    {
+      "path": "assets/KaTeX_Math-BoldItalic-CZnvNsCZ.woff2",
+      "size": 16400,
+      "sha256": "dc47344dbb6cb5b655c8460d561f4df5f501b90c804ad3c6cec65fe322351ab1"
+    },
+    {
+      "path": "assets/KaTeX_Math-BoldItalic-iY-2wyZ7.woff",
+      "size": 18668,
+      "sha256": "850c0af5c2238497febaf5e461d880bf458c341f42f4f330f1b1ab5698b1998e"
+    },
+    {
+      "path": "assets/KaTeX_Math-Italic-DA0__PXp.woff",
+      "size": 18748,
+      "sha256": "8a8d244581371912b8f3f5a23e2437cb2a59cd9bcaebb0346e722c05737a2571"
+    },
+    {
+      "path": "assets/KaTeX_Math-Italic-flOr_0UB.ttf",
+      "size": 31308,
+      "sha256": "08ce98e51b04d58945a301e639e02b6998af29fdfd61a7b8afdd07bbfc479d4a"
+    },
+    {
+      "path": "assets/KaTeX_Math-Italic-t53AETM-.woff2",
+      "size": 16440,
+      "sha256": "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264"
+    },
+    {
+      "path": "assets/KaTeX_SansSerif-Bold-CFMepnvq.ttf",
+      "size": 24504,
+      "sha256": "1ece03f79f95277d57dc7f6b435a74e1379b0d46104a8530286b60ff49369ea0"
+    },
+    {
+      "path": "assets/KaTeX_SansSerif-Bold-D1sUS0GD.woff2",
+      "size": 12216,
+      "sha256": "e99ae51144bf1232efcc1bfe5add36262c6866b0faab24fa75740e1b98577a62"
+    },
+    {
+      "path": "assets/KaTeX_SansSerif-Bold-DbIhKOiC.woff",
+      "size": 14408,
+      "sha256": "ece03cfd83e22c212cdef66feb8442d25a083beb988db3f1883f3f9738d750ba"
+    },
+    {
+      "path": "assets/KaTeX_SansSerif-Italic-C3H0VqGB.woff2",
+      "size": 12028,
+      "sha256": "00b26ac825e2095056396e0553b8ac26d3f8ad158c3826e28b4c45b385c4714a"
+    },
+    {
+      "path": "assets/KaTeX_SansSerif-Italic-DN2j7dab.woff",
+      "size": 14112,
+      "sha256": "91ee67500cc0129aa0ace3ac5c61ff1692102f0f31d02b69347fba35dcb75bf2"
+    },
+    {
+      "path": "assets/KaTeX_SansSerif-Italic-YYjJ1zSn.ttf",
+      "size": 22364,
+      "sha256": "3931dd81faed86ba021bb2bbdc36f5bed9a38d6b4f4077aca59b265aa1b02083"
+    },
+    {
+      "path": "assets/KaTeX_SansSerif-Regular-BNo7hRIc.ttf",
+      "size": 19436,
+      "sha256": "f36ea897e19f4a2e571d1e900e4e3710e438deb05a842486045ba0a3e616a4ad"
+    },
+    {
+      "path": "assets/KaTeX_SansSerif-Regular-CS6fqUqJ.woff",
+      "size": 12316,
+      "sha256": "11e4dc8a6471ff6d6ee561d53d10fde8f7489e798257ff449c5d37c197435605"
+    },
+    {
+      "path": "assets/KaTeX_SansSerif-Regular-DDBCnlJ7.woff2",
+      "size": 10344,
+      "sha256": "68e8c73ef42afd3ccec58bf0fba302cce448938e7fc020a5e31f8a952eee1342"
+    },
+    {
+      "path": "assets/KaTeX_Script-Regular-C5JkGWo-.ttf",
+      "size": 16648,
+      "sha256": "1c67f068fea8bb09bf099c088b1cf64bd27516a6e07f4684344873564bb66a67"
+    },
+    {
+      "path": "assets/KaTeX_Script-Regular-D3wIWfF6.woff2",
+      "size": 9644,
+      "sha256": "036d4e95149b69ff9bcc0cd55771efeb25ffa3947293e69acd78d5ac328c684b"
+    },
+    {
+      "path": "assets/KaTeX_Script-Regular-D5yQViql.woff",
+      "size": 10588,
+      "sha256": "d96cdf2b3bdd4d64a8fd5f74a4c467f123a8a73931cd435889f08ffaf9bf947a"
+    },
+    {
+      "path": "assets/KaTeX_Size1-Regular-C195tn64.woff",
+      "size": 6496,
+      "sha256": "c943cc986384f59e86bea5fd7dc50a9c4dfe567a7c05eb40d6790720dead97c9"
+    },
+    {
+      "path": "assets/KaTeX_Size1-Regular-Dbsnue_I.ttf",
+      "size": 12228,
+      "sha256": "95b6d2f1a50173bfedb8c63e1d1c99b10427d0a4df4201cb44513b226951a22b"
+    },
+    {
+      "path": "assets/KaTeX_Size1-Regular-mCD8mA8B.woff2",
+      "size": 5468,
+      "sha256": "6b47c40166b6dbe21a5dfca7718413f2147fd2399be1ba605d8ad39cedf25dfe"
+    },
+    {
+      "path": "assets/KaTeX_Size2-Regular-B7gKUWhC.ttf",
+      "size": 11508,
+      "sha256": "a6b2099fb555c60e3a0db3a08842ebf1d732c6eb4e4bf44913613bed4fc4e39b"
+    },
+    {
+      "path": "assets/KaTeX_Size2-Regular-Dy4dx90m.woff2",
+      "size": 5208,
+      "sha256": "d04c54219f9eaec6d4d4fd42dfb28785975a4794d6b2fc71e566b9cd6db842dd"
+    },
+    {
+      "path": "assets/KaTeX_Size2-Regular-oD1tc_U0.woff",
+      "size": 6188,
+      "sha256": "2014c523c3210bcc166648c4d4cc57f05b747df07a24277bf71c51e67dc79e3d"
+    },
+    {
+      "path": "assets/KaTeX_Size3-Regular-CTq5MqoE.woff",
+      "size": 4420,
+      "sha256": "6ab6b62e9b62dae2c00dd90f791bd10950be0ecc3490d7d6045f51c2e8fe0949"
+    },
+    {
+      "path": "assets/KaTeX_Size3-Regular-DgpXs0kz.ttf",
+      "size": 7588,
+      "sha256": "500e04d54f0d51666332c9d2089aa803be22aa878eca539e59fa53c6e522b082"
+    },
+    {
+      "path": "assets/KaTeX_Size4-Regular-BF-4gkZK.woff",
+      "size": 5980,
+      "sha256": "99f9c6750b489c9462bf04900bd3f939df9b829339daaaaa99ef5495cdddea58"
+    },
+    {
+      "path": "assets/KaTeX_Size4-Regular-Dl5lxZxV.woff2",
+      "size": 4928,
+      "sha256": "a4af7d414440a1c1790825cfb700cf9cf43b0f2c4b04f0ebc523011ad9853ec0"
+    },
+    {
+      "path": "assets/KaTeX_Size4-Regular-DWFBv043.ttf",
+      "size": 10364,
+      "sha256": "c647367d1dd4e162468717d020e1fc0f1dc5c26ebfdffbe55261713bf88c5877"
+    },
+    {
+      "path": "assets/KaTeX_Typewriter-Regular-C0xS9mPB.woff",
+      "size": 16028,
+      "sha256": "e14fed02b1aba7ce9f5afd5844b5d0321b22351febc720e0de8b8723527609f7"
+    },
+    {
+      "path": "assets/KaTeX_Typewriter-Regular-CO6r4hn1.woff2",
+      "size": 13568,
+      "sha256": "71d517d67827787cfabdf186914cc3358eda539e37931941f2b2fd4a21f68c0b"
+    },
+    {
+      "path": "assets/KaTeX_Typewriter-Regular-D3Ib7_Hf.ttf",
+      "size": 27556,
+      "sha256": "f01f3e87d9c6a61c0c081ceb577abd864eb00a612f7ac1620dd6915fad2ef5aa"
+    },
+    {
+      "path": "assets/linearizeDeckExport-DCwdIHyg.js",
+      "size": 21246,
+      "sha256": "fe27ffde142bf305972fc786c1a9b8c1ce706e2c8757259b9b52a4ae5c8d68c8"
+    },
+    {
+      "path": "assets/PublishedBookPanel-BJQzhMKc.js",
+      "size": 1576,
+      "sha256": "edf318916a59a5fa147d3d4a6f1f14b0dd697a0d80a61e8510527b07b2f72fe5"
+    },
+    {
+      "path": "assets/sanitizeSvg-D2wDsDZD.js",
+      "size": 7728,
+      "sha256": "222b316dd82bfc4ea507d12bc99c36f5af0c9e45f9801b46d5c15e617c6dd957"
+    },
+    {
+      "path": "assets/svgPageInk-ClJx2ALY.js",
+      "size": 1484,
+      "sha256": "d6ef387a4a5f1697db79af3cd34557314e451dcb39439477b1de7468ada8fd85"
+    },
+    {
+      "path": "assets/themes-BVr_bUVp.css",
+      "size": 6629,
+      "sha256": "98e9465452be7f05c2839a436911f53edc019e238892c19960994967675ab73b"
+    },
+    {
+      "path": "assets/themes-oE-STrbb.js",
+      "size": 213019,
+      "sha256": "b1ad6c0fc5b198553b027704c8a14f4327bc0066393ed3e4527e6ca98c01622f"
+    },
+    {
+      "path": "assets/time-short-CxjF42-_.js",
+      "size": 749,
+      "sha256": "98b759db24b6e0da94ab8439cba29ae237df14e598059917c30a4d81a768c812"
+    },
+    {
+      "path": "assets/xterm-LKZV3rMX.js",
+      "size": 284445,
+      "sha256": "a8a59f271880345aa29b0206103e3fa5952afa1d5133d5a21025a6f66cc42419"
+    },
+    {
+      "path": "document-manifest.json",
+      "size": 10701,
+      "sha256": "58caf1695f3df3f011eeee9b2e8cb02d1f21d559bc67ae94cd0a878622ebf321"
+    },
+    {
+      "path": "manifest.json",
+      "size": 481,
+      "sha256": "709d5f72e364ff38581325bea9b95415ff74f5b23c042ae9d753f369e86843c1"
+    },
+    {
+      "path": "page-info.json",
+      "size": 2346,
+      "sha256": "a4cd4400f49c6434211d1671eceef6531c1aa6094494583e75bab1f38512d7d8"
+    },
+    {
+      "path": "paper-lean-katex.css",
+      "size": 367928,
+      "sha256": "446d44f15ab6da203199838dd6a2d9554d7acfc4334950777423ff77cdc9ebe7"
+    },
+    {
+      "path": "paper-lean-sections.json",
+      "size": 8660,
+      "sha256": "cb06054d4773a6614b9099dbf3917834965afb9deac1b1d8e619f01ee9d63e84"
+    },
+    {
+      "path": "references.json",
+      "size": 533,
+      "sha256": "49452c9d984d8f13591d1ef3dd3305a6e218cc7b7590eb2f0ef788b558e53107"
+    },
+    {
+      "path": "source/checks/what-panels-are/PanelsReader/PartialReader.lean",
+      "size": 16145,
+      "sha256": "728e2c58ff8d9d4a5c5ad0238df1886d67b2bad454c5f879760f4a4167416245"
+    },
+    {
+      "path": "source/checks/what-panels-are/WhatPanelsAre/MainStatements.lean",
+      "size": 8236,
+      "sha256": "2382f8c86f0c09f83bcdac0effd723ff941f1a637ecb0922cef83fd2d7a5daf6"
+    },
+    {
+      "path": "upstream.json",
+      "size": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "what-panels-are-page-1.svg",
+      "size": 47431,
+      "sha256": "f56fdad64e94c852db69f8fdf78f1e9cd0ac13f4a86f80bf9196312d32a8202d"
+    },
+    {
+      "path": "what-panels-are-page-10.svg",
+      "size": 101218,
+      "sha256": "4e75b5568d1769f7c7714ecedc2c8ba81388e86d276297e850b62440df876ad2"
+    },
+    {
+      "path": "what-panels-are-page-11.svg",
+      "size": 82717,
+      "sha256": "2bf1ab634aef50ae47538c3e987543e0dcde0ae991385d9591cb98cc4a0fea92"
+    },
+    {
+      "path": "what-panels-are-page-12.svg",
+      "size": 62402,
+      "sha256": "4b82cbfe484f9bf8b1641c0864caf1f87661ff257ad8888e1687d7f4e5f681e8"
+    },
+    {
+      "path": "what-panels-are-page-13.svg",
+      "size": 71553,
+      "sha256": "4729962b3aceab8e5b8e25bb091c0489b15800b1e90b5c2e376b2718b7a3081b"
+    },
+    {
+      "path": "what-panels-are-page-14.svg",
+      "size": 92436,
+      "sha256": "a6c4a8979427ac872d56da217621f80a4f35007ff9c10dd497e4789a811c3139"
+    },
+    {
+      "path": "what-panels-are-page-15.svg",
+      "size": 92144,
+      "sha256": "9170ddc06148324bd0c7df74e392cefb09fc704837cd34ebe5d21d9aa18c0b15"
+    },
+    {
+      "path": "what-panels-are-page-16.svg",
+      "size": 99907,
+      "sha256": "e3fcb569b427435c80453575370050b44ab5bbb863e35bef1e8eb244abf378fa"
+    },
+    {
+      "path": "what-panels-are-page-17.svg",
+      "size": 74327,
+      "sha256": "77bb7e51e7937a5268e19b724484e0208f5a4ce4832ae82ea24f804967947700"
+    },
+    {
+      "path": "what-panels-are-page-18.svg",
+      "size": 73460,
+      "sha256": "59087ea33f0e712b002c518dbf5e93d9fc3ea5aed498a3dcf7a5728cb4e5830b"
+    },
+    {
+      "path": "what-panels-are-page-19.svg",
+      "size": 82992,
+      "sha256": "ddefecf957ec873e383aa417e71e6cb234f4d8941bbc7192dd27953d7f9e65dc"
+    },
+    {
+      "path": "what-panels-are-page-2.svg",
+      "size": 55553,
+      "sha256": "e6f8a32634117275de0f1405aa42351b9d29b318162a386c32f81224deab9fee"
+    },
+    {
+      "path": "what-panels-are-page-20.svg",
+      "size": 99567,
+      "sha256": "d5208867e0830fa971d76341845344cd0efe7af61e058c1106f0d31836e9b33d"
+    },
+    {
+      "path": "what-panels-are-page-21.svg",
+      "size": 78598,
+      "sha256": "b49b9548a28bca3bdc63189d784686ffd214855aa54c2cbe01d75ff5f165211c"
+    },
+    {
+      "path": "what-panels-are-page-22.svg",
+      "size": 87279,
+      "sha256": "aa34efb12750e8244c59b2b124a2527c77115652e191e0498efdc45f89d2d16c"
+    },
+    {
+      "path": "what-panels-are-page-23.svg",
+      "size": 91199,
+      "sha256": "bd71e4fe397e2bd998a4a6cad5f1d97baf5900998da84e34ca90c349fd60644d"
+    },
+    {
+      "path": "what-panels-are-page-24.svg",
+      "size": 26595,
+      "sha256": "5a13c48f4b0d73d85f18e23ae1f7b9df3bd7986a2aa5486f00003353fb3debce"
+    },
+    {
+      "path": "what-panels-are-page-3.svg",
+      "size": 85812,
+      "sha256": "26c0b86fe185581cf686342e3f7f46fcae7f5642ed578f212296765fbf1d8a49"
+    },
+    {
+      "path": "what-panels-are-page-4.svg",
+      "size": 73545,
+      "sha256": "8227f18222a9f1e0bc351ef5ff27fe062ea5e4519d89129389176b4fdfec3bbb"
+    },
+    {
+      "path": "what-panels-are-page-5.svg",
+      "size": 98487,
+      "sha256": "36c709e304d6203532f91cb7f3e72562636efa7ac7fa962c3707ef2906260575"
+    },
+    {
+      "path": "what-panels-are-page-6.svg",
+      "size": 83921,
+      "sha256": "123514fc866381ad6912632dbefc2ad55ddd3d7a2a0efca0abfd2196c7d17e18"
+    },
+    {
+      "path": "what-panels-are-page-7.svg",
+      "size": 83127,
+      "sha256": "2c7788127e49b2d76ff2927712e621b9c226029d343f256c4c4977d62ae93b1b"
+    },
+    {
+      "path": "what-panels-are-page-8.svg",
+      "size": 100440,
+      "sha256": "2f44b8f5d34b5fd355f402079ce49f9471a4f7e95ab97be164176250a95ef29e"
+    },
+    {
+      "path": "what-panels-are-page-9.svg",
+      "size": 97324,
+      "sha256": "623f327e6ebeee74a1be16f5322314262e65cfefed52a25fb9126ebe73fe00c1"
+    },
+    {
+      "path": "what-panels-are-paper-lean/what-panels-are-p10.html",
+      "size": 276702,
+      "sha256": "fc0d5c82089959891b14bfa13ab39222ab7765cfb6e26d83b9c8e6062690a905"
+    },
+    {
+      "path": "what-panels-are-paper-lean/what-panels-are-p11.html",
+      "size": 184127,
+      "sha256": "0f7d97b92542beb219b120e4adefc5ac067fe4a0b298f33a081ae856f21b03c8"
+    },
+    {
+      "path": "what-panels-are-paper-lean/what-panels-are-p15.html",
+      "size": 161395,
+      "sha256": "a6723c82083874578dac98e4288e7c4d13f289e3cb5dc28d854aec2aa9844119"
+    },
+    {
+      "path": "what-panels-are-paper-lean/what-panels-are-p20.html",
+      "size": 161957,
+      "sha256": "caacec8bebd59954944e31cd66ed57c442aa5b267ee11513822885c4aa3d3ad6"
+    },
+    {
+      "path": "what-panels-are-paper-lean/what-panels-are-p3.html",
+      "size": 162159,
+      "sha256": "874749cd407cfeb48a41633847ae152406b106ece3150b2396899376844fc343"
+    },
+    {
+      "path": "what-panels-are-paper-lean/what-panels-are-p4.html",
+      "size": 162733,
+      "sha256": "08422c0460290c8bb5a0ecfd655b84ff2ced5f0d35ddbbe7b0f98b29e8a5f753"
+    },
+    {
+      "path": "what-panels-are-paper-lean/what-panels-are-p5.html",
+      "size": 188349,
+      "sha256": "628384ca090934669867eec802bd352f9cedcd1ed333cbd63b3e38e3b4887c49"
+    },
+    {
+      "path": "what-panels-are-paper-lean/what-panels-are-p6.html",
+      "size": 178450,
+      "sha256": "0808167b6d24d277c0817e74d72799a54e186664021c74d95bfd9694e370f691"
+    },
+    {
+      "path": "what-panels-are-paper-lean/what-panels-are-p7.html",
+      "size": 302768,
+      "sha256": "b2bd06da3a3c07a611c913f93e57b33fc1ed49147b3e8566a79059d777bedfde"
+    },
+    {
+      "path": "what-panels-are-paper-lean/what-panels-are-p8.html",
+      "size": 278397,
+      "sha256": "221625ddc4b42775f792b8013b2c7d4bb86f99ac2f37077c0d0a97f1c5d110a4"
+    },
+    {
+      "path": "what-panels-are-paper-lean/what-panels-are-p9.html",
+      "size": 162097,
+      "sha256": "fd827f660b5ed99dd039fad2cbf65bb8bc86372705e837d25979d26c74d51d21"
+    },
+    {
+      "path": "what-panels-are-paper-lean/what-panels-are-preamble.html",
+      "size": 355889,
+      "sha256": "30ee3f4a6f9ad13b6b5187cfcd2ddcc9bae1c0c413c21f51ca8dbcb579766e14"
+    },
+    {
+      "path": "what-panels-are.pdf",
+      "size": 513314,
+      "sha256": "9d68c3f41be2e97ecb3e5cae2f4620b718eb683092fe98bd7087beaca3bca526"
+    }
+  ],
+  "rootSha256": "07d1e6f70cbb361ca29c500ff2d452fce57267e598cb4bd2192170787197274e"
+}

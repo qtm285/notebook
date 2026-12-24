@@ -1,0 +1,20 @@
+{
+  "documents": {
+    "jet-linearization": {
+      "pages": 20,
+      "name": "jet-linearization",
+      "title": "A two-jet Rademacher infinitesimal jackknife for nonlinear causal functionals",
+      "format": "svg",
+      "sourceFormat": "tex",
+      "renderer": "latex",
+      "documentFormat": "paged",
+      "targets": [
+        {
+          "texBase": "main",
+          "pages": 20
+        }
+      ],
+      "sourceRevision": "5d2e3b85c4d99c0922ae16562a94252b0fe0a2c8"
+    }
+  }
+}

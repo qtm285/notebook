@@ -1,0 +1,918 @@
+[
+  {
+    "file": "main-paper-lean/main-p4.html",
+    "width": 800,
+    "height": 288,
+    "page": 4,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "ass:unconfoundedness"
+      },
+      {
+        "target": "main",
+        "label": "eq:bellman-Q"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p6.html",
+    "width": 800,
+    "height": 192,
+    "page": 6,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "eq:pop-balance"
+      },
+      {
+        "target": "main",
+        "label": "eq:extended-oracle"
+      },
+      {
+        "target": "main",
+        "label": "ass:slope-stability"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p7.html",
+    "width": 800,
+    "height": 2340,
+    "page": 7,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "eq:add-shift-ct"
+      },
+      {
+        "target": "main",
+        "label": "eq:add-shift-dt"
+      },
+      {
+        "target": "main",
+        "label": "thm:additive-orthogonality"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.competingClock"
+      },
+      {
+        "target": "main",
+        "label": "eq:girsanov-rn"
+      },
+      {
+        "target": "main",
+        "label": "eq:add-decomp-dt"
+      },
+      {
+        "target": "main",
+        "label": "lem:bregman-comparison"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Reader.forecastComparison"
+      },
+      {
+        "target": "main",
+        "label": "cor:inf-bias"
+      },
+      {
+        "target": "main",
+        "label": "eq:bias-id"
+      },
+      {
+        "target": "main",
+        "label": "eq:bregman-comp"
+      },
+      {
+        "target": "main",
+        "label": "eq:deriv-div"
+      },
+      {
+        "target": "main",
+        "label": "eq:abstract-bias-bound"
+      },
+      {
+        "target": "main",
+        "label": "eq:add-bias-bound"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p8.html",
+    "width": 800,
+    "height": 860,
+    "page": 8,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "prop:clock-witness"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.competingClockWitness"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p9.html",
+    "width": 800,
+    "height": 2120,
+    "page": 9,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "lem:mass"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Reader.survivingMass"
+      },
+      {
+        "target": "main",
+        "label": "eq:mass"
+      },
+      {
+        "target": "main",
+        "label": "eq:volterra-bias"
+      },
+      {
+        "target": "main",
+        "label": "eq:volterra"
+      },
+      {
+        "target": "main",
+        "label": "eq:volterra-score"
+      },
+      {
+        "target": "main",
+        "label": "thm:volterra"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Reader.survivalWeightedBalance"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p11.html",
+    "width": 800,
+    "height": 132,
+    "page": 11,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "eq:norm"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p12.html",
+    "width": 800,
+    "height": 828,
+    "page": 12,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "thm:inf-main"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Reader.extraClock"
+      },
+      {
+        "target": "main",
+        "label": "eq:inf-main"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p13.html",
+    "width": 800,
+    "height": 1920,
+    "page": 13,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "thm:inf-chain"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Reader.hazardFit"
+      },
+      {
+        "target": "main",
+        "label": "eq:stability"
+      },
+      {
+        "target": "main",
+        "label": "cor:forecast"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Reader.observableHazard"
+      },
+      {
+        "target": "main",
+        "label": "eq:rows"
+      },
+      {
+        "target": "main",
+        "label": "eq:product-Q"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p14.html",
+    "width": 800,
+    "height": 2568,
+    "page": 14,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "thm:inf-ratio"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Reader.ratio"
+      },
+      {
+        "target": "main",
+        "label": "thm:inf-boot"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Reader.bootstrap"
+      },
+      {
+        "target": "main",
+        "label": "cor:inf-diff"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Reader.differencing"
+      },
+      {
+        "target": "main",
+        "label": "lem:inf-decomp"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Reader.exactDecomposition"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p25.html",
+    "width": 800,
+    "height": 1240,
+    "page": 25,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "thm:proportional-nonid"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.proportionalHazard"
+      },
+      {
+        "target": "main",
+        "label": "prop:proportional-bias-decomp"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.proportionalOddsGap"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p30.html",
+    "width": 800,
+    "height": 1160,
+    "page": 30,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "thm:dynamic-never-adopt"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.neverAdoption"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-preamble.html",
+    "width": 800,
+    "height": 32228,
+    "page": null,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Sampling.Averages"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Sampling.Marks"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Sampling.Weights"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Sampling.clockError"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Sampling.clockScore"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Sampling.noise"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Sampling.linearTerm"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Sampling.curvature"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Sampling.Equations"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Sampling.Segment"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Sampling.Segment.Control"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.ClockScore.score"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.ClockModel.MeanTransport"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.survival"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.lawValue"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.ClockModel"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.ClockModel.clock"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.ClockModel.shifted"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.ClockModel.observed"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.ClockModel.counterfactual"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.ClockModel.direct"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.ClockModel.eventMass"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.ClockModel.clockMass"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.ClockModel.eventMass_nonneg"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.PopulationBound.accrued"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.PopulationBound.lost"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Flow.row"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Flow.source"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Flow.events"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Flow.rows"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Flow.Testable"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.FiniteBalance"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.FiniteBalance.index"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.FiniteBalance.targetMap"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.FiniteBalance.design"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.FiniteBalance.Fits"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.FiniteOptimum.Design"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.FiniteOptimum.Design.objective"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Forward.Stage"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Forward.score"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Forward.incoming"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Forward.sourceMass"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Forward.balance"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Forward.Fits"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Forward.residualMoment"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Forward.Law"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Forward.Law.mean"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Forward.Law.weight"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Forward.Law.atRisk"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Forward.Law.stay"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Forward.weight_nonneg"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Forward.Law.key"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Forward.Law.cell"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Forward.Law.moment"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Forward.Law.continuation"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Forward.Law.Sequential"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Forward.Law.Consistent"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Forward.Law.weighted"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Forward.Law.stageBias"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.frailtySurvival"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.observed"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.marginalCumHazard"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.homogeneousSurvival"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.shiftedOddsRisk"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Sampling.ScaleFloor"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Sampling.Covers"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Sampling.contrast"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Reader.massProof"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Reader.volterraProof"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Reader.comparisonProof"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Reader.decompositionProof"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Reader.clockProof"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Reader.chainProof"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Reader.forecastProof"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Reader.ratioProof"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Reader.bootstrapProof"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Reader.differencingProof"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Sampling.Refit"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Sampling.Converges"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Sampling.Terminal"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Sampling.Terminal.score"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Sampling.fluct"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Sampling.Expansion"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Sampling.Moments"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Sampling.Localized"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.ClockModel.balance"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.ClockModel.estimate"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.ClockExample.model"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.ClockExample.eventA"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.ClockExample.eventB"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.ClockExample.quadraticObjective"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Sampling.avg"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Sampling.pooledScale"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Sampling.sampleVariance"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Sampling.truncatedPairs"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.growth"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Volterra.Model"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Volterra.rate"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Volterra.step"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Volterra.personTime"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Volterra.events"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Volterra.residual"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Volterra.fit"
+      },
+      {
+        "target": "main",
+        "label": "lean:StaggeredHazard.Volterra.bias"
+      },
+      {
+        "target": "main",
+        "label": "lean:Function.uncurry"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bool"
+      },
+      {
+        "target": "main",
+        "label": "lean:DecidableEq"
+      },
+      {
+        "target": "main",
+        "label": "lean:Fin"
+      },
+      {
+        "target": "main",
+        "label": "lean:id"
+      },
+      {
+        "target": "main",
+        "label": "lean:Nat"
+      },
+      {
+        "target": "main",
+        "label": "lean:AddCommGroup"
+      },
+      {
+        "target": "main",
+        "label": "lean:Module"
+      },
+      {
+        "target": "main",
+        "label": "lean:Submodule"
+      },
+      {
+        "target": "main",
+        "label": "lean:deriv"
+      },
+      {
+        "target": "main",
+        "label": "lean:HasDerivAt"
+      },
+      {
+        "target": "main",
+        "label": "lean:Real.exp"
+      },
+      {
+        "target": "main",
+        "label": "lean:ConvexOn"
+      },
+      {
+        "target": "main",
+        "label": "lean:InnerProductSpace"
+      },
+      {
+        "target": "main",
+        "label": "lean:NormedAddCommGroup"
+      },
+      {
+        "target": "main",
+        "label": "lean:Real.sqrt"
+      },
+      {
+        "target": "main",
+        "label": "lean:Real.log"
+      },
+      {
+        "target": "main",
+        "label": "lean:Real"
+      },
+      {
+        "target": "main",
+        "label": "lean:Finset.range"
+      },
+      {
+        "target": "main",
+        "label": "lean:Fintype"
+      },
+      {
+        "target": "main",
+        "label": "lean:Set"
+      },
+      {
+        "target": "main",
+        "label": "lean:Set.univ"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.Measure.pi"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.TendstoInDistribution"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.Integrable"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.MemLp"
+      },
+      {
+        "target": "main",
+        "label": "lean:IntervalIntegrable"
+      },
+      {
+        "target": "main",
+        "label": "lean:Measurable"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasurableSpace"
+      },
+      {
+        "target": "main",
+        "label": "lean:AEMeasurable"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.Measure"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.Measure.real"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.MeasureSpace.volume"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.Measure.prod"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.IsProbabilityMeasure"
+      },
+      {
+        "target": "main",
+        "label": "lean:Filter.atTop"
+      },
+      {
+        "target": "main",
+        "label": "lean:Filter.Tendsto"
+      },
+      {
+        "target": "main",
+        "label": "lean:Set.Icc"
+      },
+      {
+        "target": "main",
+        "label": "lean:Set.Ioc"
+      },
+      {
+        "target": "main",
+        "label": "lean:ProbabilityTheory.gaussianReal"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.Filtration"
+      },
+      {
+        "target": "main",
+        "label": "lean:MetricSpace"
+      },
+      {
+        "target": "main",
+        "label": "lean:Dist.dist"
+      },
+      {
+        "target": "main",
+        "label": "lean:CompleteSpace"
+      }
+    ]
+  }
+]

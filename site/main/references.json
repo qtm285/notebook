@@ -1,4 +1,20 @@
 {
-  "main": {},
-  "supplement": {}
+  "eq:weighted-l2-consistency": {
+    "page": 21
+  },
+  "eq:weights_error": {
+    "page": 4
+  },
+  "prop:efficiency-bound": {
+    "page": 14,
+    "name": "Proposition 2"
+  },
+  "proposition:clt": {
+    "page": 12,
+    "name": "Proposition 1"
+  },
+  "proposition:clt-general": {
+    "page": 44,
+    "name": "Proposition 3"
+  }
 }

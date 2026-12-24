@@ -1,0 +1,26 @@
+{
+  "app:design-power-overlap": {
+    "page": 38,
+    "name": "Appendix F"
+  },
+  "eq:power-overlap-rates": {
+    "page": 9,
+    "name": "Equation (7)"
+  },
+  "lem:gram": {
+    "page": 20,
+    "name": "Lemma C.1"
+  },
+  "sec:local-link-proof": {
+    "page": 25,
+    "name": "Appendix D.1"
+  },
+  "thm:design-weight-choice": {
+    "page": 8,
+    "name": "Theorem 7.1"
+  },
+  "thm:five-link-windows": {
+    "page": 6,
+    "name": "Theorem 5.1"
+  }
+}

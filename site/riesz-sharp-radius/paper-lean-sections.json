@@ -1,0 +1,458 @@
+[
+  {
+    "file": "main-paper-lean/main-p4.html",
+    "width": 800,
+    "height": 228,
+    "page": 4,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "eq:offset-function"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p5.html",
+    "width": 800,
+    "height": 2308,
+    "page": 5,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "thm:offset-rate"
+      },
+      {
+        "target": "main",
+        "label": "lean:BalancingWeights.Chatterjee.fitted_radius"
+      },
+      {
+        "target": "main",
+        "label": "eq:loss-diff-offset"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p6.html",
+    "width": 800,
+    "height": 852,
+    "page": 6,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "lem:gap"
+      },
+      {
+        "target": "main",
+        "label": "lean:BalancingWeights.Chatterjee.gap"
+      },
+      {
+        "target": "main",
+        "label": "eq:strong-concavity"
+      },
+      {
+        "target": "main",
+        "label": "eq:comparison-gap"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p7.html",
+    "width": 800,
+    "height": 4032,
+    "page": 7,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "thm:concentration"
+      },
+      {
+        "target": "main",
+        "label": "lean:BalancingWeights.Chatterjee.radius_concentration"
+      },
+      {
+        "target": "main",
+        "label": "cor:fixed-variance"
+      },
+      {
+        "target": "main",
+        "label": "lean:BalancingWeights.Chatterjee.fixed_variance"
+      },
+      {
+        "target": "main",
+        "label": "lem:efron-stein"
+      },
+      {
+        "target": "main",
+        "label": "lean:BalancingWeights.Chatterjee.efron_stein"
+      },
+      {
+        "target": "main",
+        "label": "eq:chebyshev-step"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p8.html",
+    "width": 800,
+    "height": 132,
+    "page": 8,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "eq:dual-problem"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p10.html",
+    "width": 800,
+    "height": 132,
+    "page": 10,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "eq:class"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p11.html",
+    "width": 800,
+    "height": 552,
+    "page": 11,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "lem:comparison"
+      },
+      {
+        "target": "main",
+        "label": "eq:gain"
+      },
+      {
+        "target": "main",
+        "label": "eq:tame-square"
+      },
+      {
+        "target": "main",
+        "label": "eq:sharp-entropy-offset"
+      },
+      {
+        "target": "main",
+        "label": "eq:sharp-entropy-fit"
+      },
+      {
+        "target": "main",
+        "label": "eq:convex-peak"
+      },
+      {
+        "target": "main",
+        "label": "eq:approx-offset"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p12.html",
+    "width": 800,
+    "height": 168,
+    "page": 12,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "cor:three-radius-transfer"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p14.html",
+    "width": 800,
+    "height": 636,
+    "page": 14,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "eq:block-var"
+      },
+      {
+        "target": "main",
+        "label": "thm:predictions"
+      },
+      {
+        "target": "main",
+        "label": "eq:two-offsets"
+      },
+      {
+        "target": "main",
+        "label": "eq:prediction"
+      },
+      {
+        "target": "main",
+        "label": "thm:local-link-fit"
+      },
+      {
+        "target": "main",
+        "label": "eq:local-form-envelope"
+      },
+      {
+        "target": "main",
+        "label": "eq:local-curv-tube"
+      },
+      {
+        "target": "main",
+        "label": "eq:local-form-gram"
+      },
+      {
+        "target": "main",
+        "label": "eq:local-double-smoothing"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p17.html",
+    "width": 800,
+    "height": 168,
+    "page": 17,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "prop:one-over-n"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p23.html",
+    "width": 800,
+    "height": 1088,
+    "page": 23,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "cor:quadratic-comparison"
+      },
+      {
+        "target": "main",
+        "label": "lean:BalancingWeights.Chatterjee.cost_deviation"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-preamble.html",
+    "width": 800,
+    "height": 12500,
+    "page": null,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "lean:BalancingWeights.Chatterjee.ComparisonUnder"
+      },
+      {
+        "target": "main",
+        "label": "lean:BalancingWeights.Offset.anchorShift"
+      },
+      {
+        "target": "main",
+        "label": "lean:BalancingWeights.Offset.empiricalMean"
+      },
+      {
+        "target": "main",
+        "label": "lean:BalancingWeights.Offset.empiricalLaw"
+      },
+      {
+        "target": "main",
+        "label": "lean:BalancingWeights.Offset.empiricalLaw_atoms"
+      },
+      {
+        "target": "main",
+        "label": "lean:BalancingWeights.Offset.empiricalTarget"
+      },
+      {
+        "target": "main",
+        "label": "lean:BalancingWeights.Offset.sampleEvaluation"
+      },
+      {
+        "target": "main",
+        "label": "lean:BalancingWeights.Offset.paperScore"
+      },
+      {
+        "target": "main",
+        "label": "lean:BalancingWeights.Offset.averageLaw"
+      },
+      {
+        "target": "main",
+        "label": "lean:Function.Surjective"
+      },
+      {
+        "target": "main",
+        "label": "lean:Function.surjective_id"
+      },
+      {
+        "target": "main",
+        "label": "lean:NeZero"
+      },
+      {
+        "target": "main",
+        "label": "lean:Fin"
+      },
+      {
+        "target": "main",
+        "label": "lean:id"
+      },
+      {
+        "target": "main",
+        "label": "lean:Max.max"
+      },
+      {
+        "target": "main",
+        "label": "lean:Nat"
+      },
+      {
+        "target": "main",
+        "label": "lean:AddCommGroup"
+      },
+      {
+        "target": "main",
+        "label": "lean:Module"
+      },
+      {
+        "target": "main",
+        "label": "lean:LinearMap.pi"
+      },
+      {
+        "target": "main",
+        "label": "lean:ConcaveOn"
+      },
+      {
+        "target": "main",
+        "label": "lean:StrictConcaveOn"
+      },
+      {
+        "target": "main",
+        "label": "lean:NormedAddCommGroup"
+      },
+      {
+        "target": "main",
+        "label": "lean:NormedSpace"
+      },
+      {
+        "target": "main",
+        "label": "lean:Seminorm"
+      },
+      {
+        "target": "main",
+        "label": "lean:ENNReal.toNNReal"
+      },
+      {
+        "target": "main",
+        "label": "lean:Real"
+      },
+      {
+        "target": "main",
+        "label": "lean:EReal"
+      },
+      {
+        "target": "main",
+        "label": "lean:EReal.toReal"
+      },
+      {
+        "target": "main",
+        "label": "lean:Fintype"
+      },
+      {
+        "target": "main",
+        "label": "lean:Set"
+      },
+      {
+        "target": "main",
+        "label": "lean:Set.univ"
+      },
+      {
+        "target": "main",
+        "label": "lean:Set.range"
+      },
+      {
+        "target": "main",
+        "label": "lean:Function.update"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.Measure.pi"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.Integrable"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.MemLp"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.Lp"
+      },
+      {
+        "target": "main",
+        "label": "lean:Measurable"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasurableSet"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasurableSingletonClass"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasurableSpace"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.Measure"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.Measure.real"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.IsProbabilityMeasure"
+      },
+      {
+        "target": "main",
+        "label": "lean:IsLUB"
+      },
+      {
+        "target": "main",
+        "label": "lean:Filter.atTop"
+      },
+      {
+        "target": "main",
+        "label": "lean:Filter.Tendsto"
+      },
+      {
+        "target": "main",
+        "label": "lean:IsMaxOn"
+      },
+      {
+        "target": "main",
+        "label": "lean:MonotoneOn"
+      },
+      {
+        "target": "main",
+        "label": "lean:ContinuousAt"
+      }
+    ]
+  }
+]

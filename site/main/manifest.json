@@ -1,9 +1,9 @@
 {
   "documents": {
-    "balancing-act-part1": {
-      "pages": 48,
-      "name": "balancing-act-part1",
-      "title": "The Balancing Act in Causal Inference (Part 1)",
+    "balancing-act": {
+      "pages": 50,
+      "name": "balancing-act",
+      "title": "The Balancing Act in Causal Inference, Part I: Weighting",
       "format": "svg",
       "sourceFormat": "tex",
       "renderer": "latex",
@@ -11,14 +11,11 @@
       "targets": [
         {
           "texBase": "main",
-          "pages": 23
-        },
-        {
-          "texBase": "supplement",
-          "pages": 25
+          "pages": 50
         }
       ],
-      "sourceRevision": "b66cacc083e7654568e79fc70536e40bfb5ba95d"
+      "sourceRevision": "8a357950181e32c97a272de9abec7578081f2848",
+      "leanSections": "paper-lean-sections.json"
     }
   }
 }

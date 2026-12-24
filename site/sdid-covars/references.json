@@ -1,0 +1,106 @@
+{
+  "ass:joint": {
+    "page": 13,
+    "name": "Assumption 2"
+  },
+  "ass:qp": {
+    "page": 8,
+    "name": "Assumption 1"
+  },
+  "cor:joint": {
+    "page": 14,
+    "name": "Corollary 4.10"
+  },
+  "cor:placebo": {
+    "page": 20,
+    "name": "Corollary 4.17"
+  },
+  "cor:xs": {
+    "page": 15,
+    "name": "Corollary 4.11"
+  },
+  "eq:delete": {
+    "page": 18
+  },
+  "eq:exact": {
+    "page": 7
+  },
+  "eq:qp": {
+    "page": 7
+  },
+  "eq:set": {
+    "page": 21
+  },
+  "eq:shared": {
+    "page": 11
+  },
+  "eq:sparse1": {
+    "page": 33
+  },
+  "eq:sparse2": {
+    "page": 33
+  },
+  "eq:weak": {
+    "page": 20
+  },
+  "lem:blocks": {
+    "page": 33,
+    "name": "Lemma A.1"
+  },
+  "lem:couple": {
+    "page": 34,
+    "name": "Lemma A.3"
+  },
+  "lem:innov": {
+    "page": 41,
+    "name": "Lemma B.1"
+  },
+  "lem:local": {
+    "page": 34,
+    "name": "Lemma A.2"
+  },
+  "lem:schur": {
+    "page": 12,
+    "name": "Lemma 4.8"
+  },
+  "prop:bias": {
+    "page": 11,
+    "name": "Proposition 4.6"
+  },
+  "prop:cells": {
+    "page": 46,
+    "name": "Proposition C.1"
+  },
+  "prop:correlated_example": {
+    "page": 12,
+    "name": "Proposition 4.7"
+  },
+  "prop:jk": {
+    "page": 18,
+    "name": "Proposition 4.14"
+  },
+  "prop:placebo": {
+    "page": 20,
+    "name": "Proposition 4.16"
+  },
+  "prop:refit": {
+    "page": 19,
+    "name": "Proposition 4.15"
+  },
+  "prop:shift": {
+    "page": 21,
+    "name": "Proposition 4.18"
+  },
+  "thm:cft": {
+    "page": 22,
+    "name": "Theorem 4.19"
+  },
+  "thm:coupling": {
+    "page": 8,
+    "name": "Theorem 4.2"
+  },
+  "thm:joint": {
+    "page": 13,
+    "name": "Theorem 4.9"
+  }
+}

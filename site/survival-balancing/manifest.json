@@ -1,0 +1,20 @@
+{
+  "documents": {
+    "survival-balancing": {
+      "pages": 88,
+      "name": "survival-balancing",
+      "title": "Balancing Weights for Repeated-Outcome Data: A Rao-Blackwellization Approach with Application to Counterfactual Survival",
+      "format": "svg",
+      "sourceFormat": "tex",
+      "renderer": "latex",
+      "documentFormat": "paged",
+      "targets": [
+        {
+          "texBase": "spinoff3",
+          "pages": 88
+        }
+      ],
+      "sourceRevision": "322057b3716ffc2de63f640e49622bd8edcfc647"
+    }
+  }
+}

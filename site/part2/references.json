@@ -1,4 +1,138 @@
 {
-  "part2": {},
-  "part2-supplement": {}
+  "a:overlap": {
+    "page": 2,
+    "name": "Assumption 2"
+  },
+  "cor:donsker-sample-correction": {
+    "page": 58,
+    "name": "Corollary 9"
+  },
+  "cor:donsker-weighted-model": {
+    "page": 60,
+    "name": "Corollary 10"
+  },
+  "cor:fixed-budget-lower-bound": {
+    "page": 51,
+    "name": "Corollary 8"
+  },
+  "cor:integer-penalized": {
+    "page": 8,
+    "name": "Corollary 1"
+  },
+  "cor:integer-sbw": {
+    "page": 7,
+    "name": "Theorem 1"
+  },
+  "cor:special-cases": {
+    "page": 49,
+    "name": "Corollary 7"
+  },
+  "def:nonparametric": {
+    "page": 7,
+    "name": "Definition 2"
+  },
+  "eq:asymptotic-normality-rounded": {
+    "page": 8
+  },
+  "eq:berhu-envelope": {
+    "page": 9
+  },
+  "eq:chord-identities": {
+    "page": 27
+  },
+  "eq:general-achievability": {
+    "page": 43
+  },
+  "eq:generalizations": {
+    "page": 54
+  },
+  "eq:integer-sbw": {
+    "page": 6
+  },
+  "eq:integer-variance": {
+    "page": 25
+  },
+  "eq:noise-ui": {
+    "page": 8
+  },
+  "eq:penalized-minimax-general": {
+    "page": 45
+  },
+  "eq:sparse-penalized": {
+    "page": 10
+  },
+  "eq:weak-regularity-matching": {
+    "page": 26
+  },
+  "eq:weighted-l2-body": {
+    "page": 8
+  },
+  "lem:bounded-weight-reduction": {
+    "page": 29,
+    "name": "Lemma 10"
+  },
+  "lem:donsker-quadratic-offset": {
+    "page": 53,
+    "name": "Lemma 18"
+  },
+  "lem:minimax-donsker": {
+    "page": 38,
+    "name": "Lemma 15"
+  },
+  "lem:real-control-normalization": {
+    "page": 53,
+    "name": "Lemma 19"
+  },
+  "lem:weighted-hdisc": {
+    "page": 24,
+    "name": "Lemma 4"
+  },
+  "lemm:bdd_ent_class": {
+    "page": 19,
+    "name": "Lemma 1"
+  },
+  "prop:general-lower-bound": {
+    "page": 27,
+    "name": "Proposition 6"
+  },
+  "prop:matching-cost": {
+    "page": 5,
+    "name": "Proposition 1"
+  },
+  "prop:rounding": {
+    "page": 5,
+    "name": "Proposition 2"
+  },
+  "prop:selective-vs-random": {
+    "page": 11,
+    "name": "Proposition 5"
+  },
+  "prop:sparse-followup": {
+    "page": 10,
+    "name": "Proposition 4"
+  },
+  "prop:sparse-followup-floor": {
+    "page": 9,
+    "name": "Proposition 3"
+  },
+  "proposition:clt-general": {
+    "page": 54,
+    "name": "Proposition 8"
+  },
+  "rem:unbounded-delta": {
+    "page": 44,
+    "name": "Remark 1"
+  },
+  "rem:variance-knowledge": {
+    "page": 48,
+    "name": "Remark 2"
+  },
+  "thm:general-achievability": {
+    "page": 43,
+    "name": "Lemma 17"
+  },
+  "thm:penalized-minimax": {
+    "page": 45,
+    "name": "Theorem 4"
+  }
 }

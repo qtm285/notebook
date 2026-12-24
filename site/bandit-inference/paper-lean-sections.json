@@ -1,0 +1,664 @@
+[
+  {
+    "file": "main-paper-lean/main-p5.html",
+    "width": 800,
+    "height": 2416,
+    "page": 5,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "lem:seq-dr-equivariance"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.lem_seq_dr_equivariance"
+      },
+      {
+        "target": "main",
+        "label": "eq:seq-martingale-decomp"
+      },
+      {
+        "target": "main",
+        "label": "lem:seq-dr-moments"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.lem_seq_dr_moments"
+      },
+      {
+        "target": "main",
+        "label": "eq:exact-seq-cov"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p7.html",
+    "width": 800,
+    "height": 1708,
+    "page": 7,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "assu:policy"
+      },
+      {
+        "target": "main",
+        "label": "prop:location-invariance"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.prop_location_invariance"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p8.html",
+    "width": 800,
+    "height": 3492,
+    "page": 8,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "assu:moments-regression"
+      },
+      {
+        "target": "main",
+        "label": "thm:gaussian-coupling"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.thm_gaussian_coupling_reduction"
+      },
+      {
+        "target": "main",
+        "label": "eq:contenders"
+      },
+      {
+        "target": "main",
+        "label": "eq:prediction-rate"
+      },
+      {
+        "target": "main",
+        "label": "eq:euler-gaussian"
+      },
+      {
+        "target": "main",
+        "label": "eq:score-sde"
+      },
+      {
+        "target": "main",
+        "label": "lem:score-uniqueness"
+      },
+      {
+        "target": "main",
+        "label": "eq:studentized-t"
+      },
+      {
+        "target": "main",
+        "label": "lem:ridge-prefix-consistency"
+      },
+      {
+        "target": "main",
+        "label": "eq:ridge-slope-error"
+      },
+      {
+        "target": "main",
+        "label": "lem:terminal-density"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p9.html",
+    "width": 800,
+    "height": 3608,
+    "page": 9,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "thm:boundary-pinning"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.Cohort.thm_boundary_pinning"
+      },
+      {
+        "target": "main",
+        "label": "eq:subgaussian-envelope"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p10.html",
+    "width": 800,
+    "height": 5364,
+    "page": 10,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "thm:localized-validity"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.LocClosure.Reader.thm_localized_validity_growing_grid"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.thm_localized_validity_reduction"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p11.html",
+    "width": 800,
+    "height": 2456,
+    "page": 11,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "prop:stopped-pinning"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.LocClosure.Reader.thm_stopped_validity_doob_L2"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p12.html",
+    "width": 800,
+    "height": 3764,
+    "page": 12,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "eq:stopped-ci"
+      },
+      {
+        "target": "main",
+        "label": "thm:stopped-validity"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.thm_stopped_validity_reduction"
+      },
+      {
+        "target": "main",
+        "label": "eq:levy-uniform"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p29.html",
+    "width": 800,
+    "height": 672,
+    "page": 29,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "lem:hybrid-lindeberg-batch"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.lem_hybrid_lindeberg_batch"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p34.html",
+    "width": 800,
+    "height": 2164,
+    "page": 34,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "lem:batch-lin-dr-equivariance"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.lem_batch_lin_dr_equivariance"
+      },
+      {
+        "target": "main",
+        "label": "lem:batch-lin-dr-moments"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.lem_batch_lin_dr_moments"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-preamble.html",
+    "width": 800,
+    "height": 22112,
+    "page": null,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "lean:Localized.alloc"
+      },
+      {
+        "target": "main",
+        "label": "lean:Localized.Separated"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.LocClosure.eulerPrefixErr"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.LocClosure.eulerRolloutAux"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.LocClosure.eulerRollout"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.LocClosure.maskedBatchSum"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.armInd"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.HasExactShare"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.batchLinDR"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.epsTerm"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.zetaTerm"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.remTerm"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.permAvg"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.batchMean"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.gaussBatchInnov"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.gaussPooledErr"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.gaussContrastVar"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.gaussStudentized"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.gaussEnvelope"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.stdGaussianFintype"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.absQuantile"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.GaussInnovIdx"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.gaussIdxBatch"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.gaussCovInnov"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.gaussCovQuad"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.gaussStudentizedOnStd"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.IsPredictableProp"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.Cohort.load"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.Cohort.masked_gaussCovInnov"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.Cohort.masked_gaussCovQuad"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.Cohort.masked_gaussStudentizedOnStd"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.Cohort.masked_gaussEnvelopeOnStd"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.symmCdf"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.seqExpect"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.contrastProfile"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.batchSum"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.pooledMean"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.runningContrast"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.Policy"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.rolloutUpTo"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.rolloutProp"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.rolloutSum"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.studentizedRollout"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.seqPrefixPullCount"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.seqPrefixMean"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.SeqPolicy"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.SeqPredictor"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.SeqChoice"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.IsShiftInvariantPred"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.IsShiftInvariantVar"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.seqRolloutUpTo"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.seqRolloutArm"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.seqRolloutProp"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.seqRolloutPred"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.seqPrefixStudentized"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.seqStopTime"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.Cohort.rowNoise"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.IsProbVec"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.catExpect"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.empCenter"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.seqUnitScoreSingle"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.seqUnitScore"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.seqPullCount"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.seqPooledMean"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.seqMartingaleDiff"
+      },
+      {
+        "target": "main",
+        "label": "lean:BanditInference.seqProjDiff"
+      },
+      {
+        "target": "main",
+        "label": "lean:NeZero"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bool"
+      },
+      {
+        "target": "main",
+        "label": "lean:Fin"
+      },
+      {
+        "target": "main",
+        "label": "lean:Fin.val"
+      },
+      {
+        "target": "main",
+        "label": "lean:id"
+      },
+      {
+        "target": "main",
+        "label": "lean:List"
+      },
+      {
+        "target": "main",
+        "label": "lean:List.length"
+      },
+      {
+        "target": "main",
+        "label": "lean:Nat"
+      },
+      {
+        "target": "main",
+        "label": "lean:Real.sqrt"
+      },
+      {
+        "target": "main",
+        "label": "lean:Real"
+      },
+      {
+        "target": "main",
+        "label": "lean:Finset.univ_nonempty"
+      },
+      {
+        "target": "main",
+        "label": "lean:Finset.card"
+      },
+      {
+        "target": "main",
+        "label": "lean:Finset"
+      },
+      {
+        "target": "main",
+        "label": "lean:Finset.filter"
+      },
+      {
+        "target": "main",
+        "label": "lean:Finset.sup'"
+      },
+      {
+        "target": "main",
+        "label": "lean:Set"
+      },
+      {
+        "target": "main",
+        "label": "lean:Equiv.Perm"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.TendstoInDistribution"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.Integrable"
+      },
+      {
+        "target": "main",
+        "label": "lean:Measurable"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasurableSpace"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.Measure.map"
+      },
+      {
+        "target": "main",
+        "label": "lean:AEMeasurable"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.Measure"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.Measure.real"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.NullSingletonClass"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.IsProbabilityMeasure"
+      },
+      {
+        "target": "main",
+        "label": "lean:InfSet.sInf"
+      },
+      {
+        "target": "main",
+        "label": "lean:SupSet.sSup"
+      },
+      {
+        "target": "main",
+        "label": "lean:Filter.atTop"
+      },
+      {
+        "target": "main",
+        "label": "lean:Filter.Tendsto"
+      },
+      {
+        "target": "main",
+        "label": "lean:Set.Icc"
+      },
+      {
+        "target": "main",
+        "label": "lean:Monotone"
+      },
+      {
+        "target": "main",
+        "label": "lean:StrictMono"
+      },
+      {
+        "target": "main",
+        "label": "lean:ProbabilityTheory.gaussianReal"
+      },
+      {
+        "target": "main",
+        "label": "lean:TopologicalSpace"
+      },
+      {
+        "target": "main",
+        "label": "lean:ContinuousWithinAt"
+      },
+      {
+        "target": "main",
+        "label": "lean:IsSeqCompact"
+      }
+    ]
+  }
+]

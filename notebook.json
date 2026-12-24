@@ -2,36 +2,207 @@
   "version": 1,
   "author": "David A. Hirshberg",
   "title": "Research Notebook",
+  "intro": "Things are weird now. This isn’t just my notebook—it’s my team’s notebook. And my team is a fleet of AI agents turning ideas that used to sit half-realized in my notebook into full drafts faster than I can read them. There’s more here than I stand behind, and plenty I haven’t even read cover to cover. Sharing it with my name at the top feels slightly wrong, and hiding it feels slightly worse, so here it is in case it’s of interest. If these drafts were ready for arXiv, they’d be on arXiv.",
+  "bylineLink": {
+    "label": "Lean library (SomeBounds)",
+    "href": "https://somebounds.github.io",
+    "icon": "somebounds.svg"
+  },
   "labels": [
     {
-      "name": "The Balancing Act in Causal Inference"
+      "name": "Panels as Matrices",
+      "description": "Synthetic control and difference-in-differences, treating panels as N × T matrices."
     },
     {
-      "name": "Synthetic Control"
+      "name": "Panels as Processes",
+      "description": "Panels as processes evolving over time rather than N × T matrices."
+    },
+    {
+      "name": "Survival",
+      "description": "Estimating counterfactual survival when follow-up can be censored."
+    },
+    {
+      "name": "Bandits",
+      "description": "Comparing treatments when early outcomes decide who gets what next."
+    },
+    {
+      "name": "Own-observation bias",
+      "description": "How much say should an observation have in its own weight?"
+    },
+    {
+      "name": "Beach read",
+      "description": "You might finish this one before the tide comes in."
+    },
+    {
+      "name": "On arXiv*",
+      "description": "A version of this paper is on arXiv. Although who can really say what is a version of what?"
+    },
+    {
+      "name": "I wrote this*",
+      "description": "I wrote a significant part of this paper."
     }
   ],
   "papers": [
     {
       "path": "main",
+      "arxiv": "2110.14831",
+      "coauthors": "Eli Ben-Michael, Avi Feller, and José R. Zubizarreta",
       "title": "Part I: Weighting",
       "series": "The Balancing Act in Causal Inference",
       "labels": [
-        "The Balancing Act in Causal Inference"
+        "On arXiv*",
+        "I wrote this*"
       ]
     },
     {
       "path": "part2",
+      "coauthors": "José R. Zubizarreta",
       "title": "Part II: Matching and Selective Outcome Follow-Up",
       "series": "The Balancing Act in Causal Inference",
       "labels": [
-        "The Balancing Act in Causal Inference"
+        "I wrote this*"
+      ]
+    },
+    {
+      "path": "fine-balance",
+      "title": "Fine Balance, Equivariance, and the Kernels of Seminorms",
+      "labels": [
+        "I wrote this*"
       ]
     },
     {
       "path": "eiv",
+      "arxiv": "2104.08931",
+      "coauthors": "Sylvia Klosin",
       "title": "Inference for Synthetic Control: Separating Estimation from Identification",
       "labels": [
-        "Synthetic Control"
+        "Panels as Matrices",
+        "On arXiv*",
+        "I wrote this*"
+      ]
+    },
+    {
+      "path": "what-panels-arent",
+      "title": "What Panels Aren't",
+      "labels": [
+        "Panels as Processes",
+        "Beach read"
+      ]
+    },
+    {
+      "path": "what-panels-are",
+      "title": "What Panels Are",
+      "labels": [
+        "Panels as Processes"
+      ]
+    },
+    {
+      "path": "bregman-duality",
+      "title": "The Deterministic Behavior of Balancing Weights",
+      "labels": [
+        "I wrote this*"
+      ]
+    },
+    {
+      "path": "riesz-sharp-radius",
+      "title": "A Trivial Generalization of Chatterjee's Offset Method and Its Nontrivial Consequences",
+      "labels": []
+    },
+    {
+      "path": "studentized-balancing-inference",
+      "title": "A Balancing Handbook",
+      "labels": []
+    },
+    {
+      "path": "overlap-for-causal-inference",
+      "title": "Do We Need Overlap for Causal Inference?",
+      "labels": []
+    },
+    {
+      "path": "phase-randomized-balancing",
+      "title": "Phase-Randomized Balancing is Optimally Double-Robust",
+      "labels": [
+        "Own-observation bias"
+      ]
+    },
+    {
+      "path": "own-observation",
+      "arxiv": "1901.10296",
+      "coauthors": "Arian Maleki and José R. Zubizarreta",
+      "title": "Own-Observation Bias in Balancing Weights",
+      "labels": [
+        "Own-observation bias",
+        "On arXiv*"
+      ]
+    },
+    {
+      "path": "survival-balancing",
+      "title": "Balancing Weights for Repeated-Outcome Data: A Rao-Blackwellization Approach with Application to Counterfactual Survival",
+      "labels": [
+        "Survival"
+      ]
+    },
+    {
+      "path": "staggered-adoption",
+      "title": "Staggered Adoption via Change of Hazard: Orthogonality, Non-Identification, and Estimable Counterfactuals",
+      "labels": [
+        "Panels as Processes"
+      ]
+    },
+    {
+      "path": "ode-balancing",
+      "title": "Dynamic Treatment Regimes in Partially Observed Diffusions",
+      "labels": []
+    },
+    {
+      "path": "coupled-phase-bandits",
+      "title": "Coupled-Phase Retrospective Balancing for Adaptive Contextual Bandits",
+      "labels": [
+        "Bandits",
+        "Own-observation bias"
+      ]
+    },
+    {
+      "path": "bandit-inference",
+      "title": "Studentized Inference for Adaptive Experiments",
+      "labels": [
+        "Bandits"
+      ]
+    },
+    {
+      "path": "adaptive-regularization",
+      "title": "Tuning when Balancing",
+      "labels": []
+    },
+    {
+      "path": "jet-linearization",
+      "title": "A Two-Jet Rademacher Infinitesimal Jackknife for Nonlinear Causal Functionals",
+      "labels": []
+    },
+    {
+      "path": "sdid-covars",
+      "coauthors": "Sylvia Klosin",
+      "title": "Synthetic Difference-in-Differences with Covariates",
+      "labels": [
+        "Panels as Matrices"
+      ]
+    },
+    {
+      "path": "survival-response",
+      "arxiv": "2310.02278",
+      "coauthors": "Michele Santacatterina, Khiem Pham, Ser-Nam Lim, and Ramin Zabih",
+      "title": "Balancing Hazards for Causal Survival Analysis",
+      "labels": [
+        "Survival",
+        "On arXiv*",
+        "I wrote this*"
+      ]
+    },
+    {
+      "path": "should-we-love-love-plots",
+      "title": "Should We Love Love Plots?",
+      "labels": [
+        "Beach read"
       ]
     }
   ]

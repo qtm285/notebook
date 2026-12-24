@@ -1,72 +1,25 @@
+import Inference.NormalCut
+import Inference.OracleDefinitions
 import Assumptions
-import Decoupling.PoincareDischarge
-import Decoupling.PredictionTransfer
-import Decoupling.ARPremise
-import Decoupling.StepTwoProb
-import Decoupling.StepTwoProbGood
-import Decoupling.StepTwoProbCInputs
-import Decoupling.JacobianTRFinal
-import Decoupling.JacobianT1Final
-import Decoupling.StrongFactor
-import Decoupling.StrongFactorDa
-import Decoupling.ApproxLowRankConditions
+import Decoupling.AssemblyC
 
 /-!
-# Theorems 1, 1′, 2 and the relaxed proposition: headline theorems
+# Theorem 1, the fixed-weight proposition, Theorem 2, the relaxed proposition, and strong-factor bias
 
-Labels and `-- >` quotes are from `least-squares.tex` at commit `02dbc4d`:
-
-* Statement A is Theorem 1, `\ref{theorem:summary-strong-factors}`.
-* Statement C is Theorem 1′, `\ref{theorem:summary-typicality}`.
-* Statement B is the decoupling theorem, `\ref{thm:decoupling-krylov}`.
-* The relaxed statement is Proposition `\ref{prop:decoupling-krylov-relaxed}`.
-
-The hypotheses are the named bundles of `Assumptions.lean`: `SettingSC` (Setting 1),
-`AssumptionSimpleSC` and `AssumptionGeneralSC`.
-
-All five Gaussian and analytical inputs of `Decoupling/Premises.lean` (Stampacchia,
-Stein IBP, Bellec–Zhang, Gaussian Poincaré, and Gaussian Lipschitz concentration) and the
-causal AR(d) covariance bundle `ARFactsPremise` (`Decoupling/ARPremise.lean`, via `CausalAR`
-in `spinoffsShared`) are proved, so all four headline statements (`statementA`, `statementB`,
-`statementC`, and `statementRelaxed`) take zero borrowed premises.
-The following are also proved, not assumed:
-
-* the strong-factor bias proposition (`strongFactorBias`);
-* signal typicality `D_a ≲ σ₂` under strong factors (`Da_lesssim_of_strongFactors`,
-  `Decoupling/StrongFactorDa.lean`);
-* the rank bound `rank(A) ≤ κ_sf⁻²` (`Decoupling/StrongFactorRank.lean`);
-* the existence of a top-`R` subspace with residual `σ_{R+1}(A)` (`Decoupling/LowRank.lean`).
+Statement-only reader surface for `least-squares.tex`. Every declaration here is a
+proposition-valued `def` linked to its proof in `MainProofs.lean` or `InferenceProofs.lean` via `-- proved by:`.
+Theorem 1′ uses the same panel conditions as fixed-weight transfer.
+Its first conclusion is `statementTypicality` and the other two are
+included in `statementC`.
+All five Gaussian and analytical inputs (Stampacchia, Stein IBP, Bellec–Zhang, Gaussian
+Poincaré, Gaussian Lipschitz concentration) and the causal `AR(d)` covariance bundle are
+proved from `SomeBounds` and local lemmas, so every headline takes zero borrowed premises.
 -/
 
-open Filter
-open scoped Topology RealInnerProductSpace
+open MeasureTheory ProbabilityTheory Filter
+open scoped Topology RealInnerProductSpace ReaderProbability Decoupling.ReaderNotation
 
 namespace Decoupling
-
-open SCSeq
-
-/-- The probabilistic inputs of Steps 1–2 at rank `R`, discharged from the proved
-Gaussian and level-set lemmas (`lem:step2-l2`, `lem:global-trace`). -/
-theorem interfaces (S : SCSeq) (hreg : S.CommonRegime) {R : ℕ → ℕ}
-    {K : (n : ℕ) → Submodule ℝ (V n)} (hK : S.RankApproxSeq R K)
-    (hκ : Filter.Tendsto (S.κbarR R) Filter.atTop (nhds 0))
-    (hσκ : Filter.Tendsto (fun n ↦ S.sigTail R n * S.κbarR R n) Filter.atTop (nhds 0)) :
-    S.WeightsMeasurable ∧ S.StepTwoL2 R ∧ S.GoodEvent R ∧ S.T1Bound R ∧ S.GaussianMoments ∧
-      S.CInputs := by
-  have hσ := SCSeq.sigTail_sq_le hreg hσκ
-  have h2 := SCSeq.stepTwoL2 hreg hK hκ hσ
-  have hGM := SCSeq.gaussianMoments hreg
-  have hTr := SCSeq.traceBound gaussianIBP stampacchia hreg hK hκ hσ h2 hGM (SCSeq.chaosBound hreg hκ)
-  exact ⟨SCSeq.weightsMeasurable_of_pos hreg, h2,
-    SCSeq.goodEvent hreg hκ gaussianPoincareDischarge gaussianLipConc h2 hTr,
-    SCSeq.t1Bound bellecZhang stampacchia hreg hκ h2 hGM hTr, hGM, SCSeq.cInputs_of_pos hreg⟩
-
-/-- The relaxed statement in the proofs' form (`StatementRelaxed`, over `CommonRegime`). -/
-theorem relaxedOfPremises : StatementRelaxed := by
-  intro S hreg R K t hK ht0 hκ hσκ htyp htC
-  obtain ⟨hW, h2, hG, hT1, hGM, hCI⟩ := interfaces S hreg hK hκ hσκ
-  exact ⟨decoupling_of S hreg hK ht0 hκ hσκ htyp htC hW h2 hG hT1 hGM,
-    fun hDa hbias ↦ inference_of S hreg hDa hbias hK ht0 hκ hσκ htyp htC hW h2 hG hT1 hGM hCI⟩
 
 -- ---- \ref{theorem:summary-strong-factors} ----
 -- > \begin{theorem}[Strong factors and stationary autoregressive noise under no-run-up]
@@ -80,117 +33,155 @@ theorem relaxedOfPremises : StatementRelaxed := by
 -- > \end{aligned}
 -- > \end{equation}
 -- > \end{theorem}
--- Assumes: Setting, Assumption simple-sc.
--- `D_a ≲ σ₂` is not a hypothesis. It is derived from strong factors
--- (`Da_lesssim_of_strongFactors`; paper `98c972e`, line 2303).
--- ENCODING: "a sufficiently large constant `C_φ` depending only on `(d, φ)`" is
--- `∃ C_φ₀, ∀ C_φ ≥ C_φ₀`, with `C_φ₀` chosen from `(d, φ)` alone.
-/-- **Statement A** (Theorem 1: strong factors and stationary autoregressive noise under
-no-run-up). -/
-theorem statementA :
-    ∀ (d : ℕ) [NeZero d] (φ : Fin d → ℝ), ∃ Cφ₀ : ℝ, ∀ Cφ ≥ Cφ₀,
-      ∀ (σξ2 : ℝ) (ne : ℕ) (S : SCSeq),
-        SettingSC S → AssumptionSimpleSC φ σξ2 ne Cφ S → S.ExpansionAndCLT := by
-  intro d _ φ
-  by_cases hφ : CausalAR φ
-  · obtain ⟨Cφ₀, h⟩ := statementA_of strongFactorBias (fun d _ φ σξ2 ne ↦ @arFactsDischarge d ‹NeZero d› φ σξ2 ne) relaxedOfPremises d φ hφ
-    exact ⟨Cφ₀, fun Cφ hC σξ2 ne S hS hA ↦ h Cφ hC σξ2 ne hA.σξ_pos hA.ne_pos S hS.commonRegime
-      hA.strongFactors hA.ar hA.noRunUp hA.rate⟩
-  · exact ⟨0, fun _ _ _ _ _ _ hA ↦ absurd hA.causal hφ⟩
+-- proved by: statementAProof from MainProofs
+/-- **Statement A** (Theorem 1: strong factors and stationary causal `AR(d)` noise under
+no-run-up). Lean proves the expansion and normal limit with all five items of
+Assumption 1. The threshold is chosen from `φ` before the variance, horizon and
+panel. Strong factors imply `D_a ≲ ησ₂`. -/
+def statementA {d : ℕ} [NeZero d] (φ : Fin d → ℝ) : Prop :=
+  ∃ Cφ₀ : ℝ, ∀ Cφ ≥ Cφ₀,
+    ∀ («σ_ξ²» : ℝ) (ne : ℕ) (S : SCSeq),
+      SettingSC S → AssumptionSimpleSC φ «σ_ξ²» ne Cφ S → S.AsymptoticLinearity
 
--- ---- \ref{theorem:summary-typicality} ----
--- > \begin{theoremprime}[Typicality and general noise]
+-- ---- \ref{theorem:summary-typicality} conclusion 1 only; conclusions 2--3 are proved in prop:fixed-weight-transfer ----
+-- > \begin{theoremprime}[The limit under general noise]
 -- > \label{theorem:summary-typicality}
--- > In Setting~\ref{setting:sc}, suppose conditions 2--4 of Assumption~\ref{assu:general-sc} hold and $D_a\lesssim\sigmatwo$. Then
+-- > In Setting~\ref{setting:sc}, suppose Assumption~\ref{assu:general-sc} holds.
+-- > \begin{enumerate}
+-- > \item If $\sigma_\psi/\sigma_e$ is bounded away from one, then
+-- > \begin{equation}
+-- > \label{eq:oracle-theorem}
+-- > \sup_{t\in\R}\,\abs{\P(\hat\tau\le t)-\P(\check\tau\le t)}\to0.
+-- proved by: statementTypicalityProof from InferenceProofs
+/-- **Theorem 1′, conclusion 1.** Lean proves uniform convergence of the CDFs
+under Setting 1, Assumption 2 and a predictable share bounded away from
+one. No restriction on fixed-weight bias is needed. -/
+def statementTypicality (S : SCSeq) : Prop :=
+  SettingSC S → AssumptionGeneralSC S →
+    Inference.Oracle.Nondegenerate S →
+    let T := Inference.extendPanel S
+    ∃ W δ, Inference.Oracle.Limit T W δ ∧
+      Tendsto (fun n ↦ ⨆ t : ℝ, |Inference.cdfOf (S.P n) (S.«τ̂» n) t -
+        Inference.cdfOf (T.P n) (Inference.Oracle.checkTau T δ n) t|) atTop (𝓝 0)
+
+-- ---- \ref{prop:fixed-weight-transfer} ----
+-- > \begin{proposition}[Fixed-weight equivalence and pre-treatment predictions]
+-- > \label{prop:fixed-weight-transfer}
+-- > In Setting~\ref{setting:sc}, suppose conditions 1, 2(a) and 3 of Assumption~\ref{assu:general-sc} hold and $\neff\gg n\bar\kappa_R$. Then
 -- > \begin{equation}\label{eq:inference-prediction-transfer}
 -- > \hat\tau-\tilde\tau=o_P(\sigma_\tau)
 -- > \qquad\text{and}\qquad
 -- > \frac{\norm{X(\htheta-\stheta)}}{\sqrt n}=o_P(\sigma_\tau).
 -- > \end{equation}
--- > If also $\abs{b_e-a_e'\stheta}=o(\sigma_\tau)$, then the expansion and normal limit in \eqref{eq:intro-linearity} hold.
--- > \end{theoremprime}
-/-- The two prediction bounds use conditions 2–4 and signal typicality.
-Negligible oracle bias is needed for the final expansion and normal limit. -/
-theorem statementC (S : SCSeq) (hS : SettingSC S)
-    (R : ℕ → ℕ) (K : (n : ℕ) → Submodule ℝ (V n)) (hK : S.RankApproxSeq R K)
-    (hrank : S.ApproxLowRank R) (ht : S.KrylovTypicalSeqK K) (hrate : S.RateCondition)
-    (hDa : ∃ C : ℝ, ∀ᶠ n in atTop, Real.sqrt (S.D n).DaSq ≤ C * Real.sqrt (S.D n).σ2sq) :
-    S.IsLittleOP (fun n ω ↦ (S.noise n ω).τhat (S.D n) (S.θh n ω) -
-      (S.noise n ω).τhat (S.D n) (S.θt n)) ∧
-    S.IsLittleOP (fun n ω ↦ ‖S.Δr n ω‖ / Real.sqrt n) ∧
-    (Tendsto (fun n ↦ |(S.D n).be - ⟪(S.D n).ae, S.θt n⟫| / S.στ n) atTop (𝓝 0) →
-      S.ExpansionAndCLT) := by
-  obtain ⟨C, htyp⟩ := S.krylovTypicalLevel_of_seqK ht
-  obtain ⟨hκ, hσκ, htC⟩ := S.relaxed_of_approxLowRank hS.commonRegime hrate hrank C
-  obtain ⟨hw, h2, _, _, _, hci⟩ := interfaces S hS.commonRegime hK hκ hσκ
-  obtain ⟨hd, hclt⟩ := relaxedOfPremises S hS.commonRegime R K
-    (SCSeq.bodyLevel C) hK (SCSeq.bodyLevel_nonneg C) hκ hσκ htyp htC
-  refine ⟨?_, S.pre_prediction hS.commonRegime h2 hκ, hclt hDa⟩
-  have h := S.isLittleOP_neg (S.isLittleOP_add
-    (S.isLittleOP_add (S.ae_delta_littleOP hS.commonRegime hw h2 hκ hDa)
-      (S.innov_littleOP hS.commonRegime hw h2 hκ hci)) hd)
-  convert h using 1
-  funext n ω
-  have he := S.remainder_eq n ω
-  simp only [SCSeq.remainder, NoiseVal.τhat, SCSeq.δ, inner_add_left, inner_sub_right] at he ⊢
-  linarith
+-- > The second bound holds without the condition on $\neff$. If also $\abs{b_e-a_e'\stheta}=o(\sigma_\tau)$, then the expansion and normal limit in \eqref{eq:intro-linearity} hold. In that case, every nonnegative estimator $\hat\sigma_\tau$ with $\P\{\hat\sigma_\tau^2\ge(1-\epsilon)\sigma_\tau^2\}\to1$ for each $\epsilon>0$ satisfies $\liminf_{n\to\infty}\P(\abs{\hat\tau-\tau}\le z_{0.975}\,\hat\sigma_\tau)\ge0.95$, where $z_{0.975}$ is the $97.5$th percentile of the standard normal distribution.
+-- > \end{proposition}
+-- proved by: statementCProof from MainProofs
+/-- **Statement C** (`prop:fixed-weight-transfer`). Lean proves pre-treatment
+prediction without a target condition, fixed-weight equivalence for `n_eff ≫ n κ̄_R`,
+and the expansion and normal limit with negligible bias. The last two conclusions
+are parts 2 and 3 of Theorem 1′. For any nonnegative standard error satisfying
+the one-sided variance condition, the interval has limiting coverage at least 95%. -/
+def statementC (S : SCSeq) (R : ℕ → ℕ) (K : (n : ℕ) → Submodule ℝ (V n)) : Prop :=
+  let «τ̂» := S.«τ̂»; let «τ̃» := S.«τ̃»; let X := S.X
+  let «θ̂» := S.«θ̂»; let «θ̃» := S.«θ̃»
+  let σ_τ := S.σ_τ; let aₑ := S.aₑ; let bₑ := S.bₑ
+  SettingSC S → GeneralConditions S R K →
+  ((fun n ω ↦ ‖X n ω («θ̂» n ω - «θ̃» n)‖ / Real.sqrt n) =oₚ[S.P] σ_τ) ∧
+  (S.TargetRate R →
+    ((fun n ω ↦ «τ̂» n ω - «τ̃» n ω) =oₚ[S.P] σ_τ) ∧
+    (((fun n ↦ |bₑ n - ⟪aₑ n, «θ̃» n⟫|) ≪ σ_τ) →
+      S.AsymptoticLinearity ∧
+      ∀ «σ̂_τ» : ∀ n, S.Ω n → ℝ, (∀ n ω, 0 ≤ «σ̂_τ» n ω) →
+        (∀ ε > (0 : ℝ), (fun n ↦ (S.P n).real
+          {ω | (1 - ε) * σ_τ n ^ 2 ≤ «σ̂_τ» n ω ^ 2}) ⟶ 1) →
+        (0.95 : ℝ) ≤ liminf (fun n ↦ (S.P n).real
+          {ω | |«τ̂» n ω - S.τ n| ≤ Inference.normalCut 0.975 * «σ̂_τ» n ω}) atTop))
 
 -- ---- \ref{thm:decoupling-krylov} ----
 -- > \begin{theorem}[Decoupling for general covariance under Krylov-space typicality]
 -- > \label{thm:decoupling-krylov}
--- > In Setting~\ref{setting:sc}, with $A_R$, $P_{A_R,b}$, $\psi_{col}$, and $h$ as defined in Sections~\ref{sec:sc-deviation} and~\ref{sec:sc-general}, suppose conditions 2--4 of Assumption~\ref{assu:general-sc} hold.
+-- > In Setting~\ref{setting:sc}, with $A_R$, $P_{A_R,b}$, $\psi_{col}$, and $h$ as defined in Sections~\ref{sec:sc-deviation} and~\ref{sec:sc-general}, suppose conditions 1, 2(a) and 3 of Assumption~\ref{assu:general-sc} hold.
 -- > Then the dependent autocorrelation term satisfies
 -- > \psi_{col}'\varepsilon(\htheta-\stheta)=o_P(\sigma_\tau).
 -- > \end{theorem}
--- Assumes: Setting; from Assumption general-sc only `rankApprox` (the `A_R` notation),
--- `lowRank`, `tail` and `rankTail` (eq:approx-low-rank), `krylov` (eq:krylov-typicality) and
--- `rate`. The binders below have exactly the types of those fields.
-/-- **Statement B** (Theorem 2: decoupling for general covariance under Krylov-space
-typicality). -/
-theorem statementB :
-    ∀ (S : SCSeq), SettingSC S → ∀ (R : ℕ → ℕ) (K : (n : ℕ) → Submodule ℝ (V n)),
-      S.RankApproxSeq R K →
-      (∃ C : ℝ, ∀ᶠ n in atTop, (R n : ℝ) ≤ C * (n / (S.peff n * Real.sqrt (Real.log n)))) →
-      Tendsto (fun n ↦ S.sigTail R n / Real.sqrt (n / (S.peff n * Real.log (2 * S.p n))))
-        atTop (𝓝 0) →
-      Tendsto (fun n ↦ R n * S.sigTail R n / (n / S.peff n)) atTop (𝓝 0) →
-      S.KrylovTypicalSeqK K → S.RateCondition →
-      S.IsLittleOP S.depTerm := by
-  intro S hS R K hK hR1 hR2 hR3 hT hrate
-  obtain ⟨C, htyp⟩ := S.krylovTypicalLevel_of_seqK hT
-  obtain ⟨hκ, hσκ, htC⟩ := S.relaxed_of_approxLowRank hS.commonRegime hrate ⟨hR1, hR2, hR3⟩ C
-  exact (relaxedOfPremises S hS.commonRegime R K (SCSeq.bodyLevel C) hK
-    (SCSeq.bodyLevel_nonneg C) hκ hσκ htyp htC).1
+-- proved by: statementBProof from MainProofs
+/-- **Statement B** (Theorem 2: decoupling for general covariance under Krylov-space typicality).
+Lean proves the dependent-term bound under conditions 1, 2(a) and 3.
+The effective-period condition 2(b) is unnecessary. -/
+def statementB (S : SCSeq) (R : ℕ → ℕ) (K : (n : ℕ) → Submodule ℝ (V n)) : Prop :=
+  let ψ_col := S.ψ_col; let ε := S.ε; let «θ̂» := S.«θ̂»; let «θ̃» := S.«θ̃»
+  let σ_τ := S.σ_τ
+  SettingSC S → GeneralConditions S R K →
+  ((fun n ω ↦ ⟪ψ_col n, ε n ω («θ̂» n ω - «θ̃» n)⟫) =oₚ[S.P] σ_τ)
 
 -- ---- \ref{prop:decoupling-krylov-relaxed} ----
 -- > \begin{proposition}[Decoupling and inference at a general typicality level]
 -- > \label{prop:decoupling-krylov-relaxed}
--- Assumes: Setting; the conditions below, each under its printed phrase.
-/-- **Relaxed statement** (decoupling and inference at a general typicality level). -/
-theorem statementRelaxed :
-    -- > In Setting~\ref{setting:sc}, suppose there are integers $R=R_n\ge 0$ and numbers $t_n\ge 0$ such that, with $\bar\kappa_R=\sqrt{\peff\log(2p)/n}+R\,\peff/n$ as in \eqref{eq:dof-scale}:
-    -- ENCODING (MORE GENERAL): `K_n` stands for `col(A_R)`, as in Assumption `general-sc`.
-    ∀ (S : SCSeq), SettingSC S →
-    ∀ (R : ℕ → ℕ) (K : (n : ℕ) → Submodule ℝ (V n)) (t : ℕ → ℝ),
-    S.RankApproxSeq R K → (∀ n, 0 ≤ t n) →
-    -- > \item \emph{Approximately low rank:} $\bar\kappa_R\to 0$ and $\sigma_{R+1}(A)\,\bar\kappa_R\to 0$.
-    Tendsto (S.κbarR R) atTop (𝓝 0) →
-    Tendsto (fun n ↦ S.sigTail R n * S.κbarR R n) atTop (𝓝 0) →
-    -- > \item \emph{Krylov-space typicality at level $t_n$:} for all sufficiently
-    -- > large $n$, whenever $\psi_{col}\ne 0$, with $h=\psi_{col}/\norm{\psi_{col}}$ and
-    -- > $m=\ceil{\log n}+1$, every vector $v\in\operatorname{span}(\Sigmacol h,\Sigmacol^2 h,\dots,\Sigmacol^m h)$
-    -- > satisfies
-    -- > \norm{P_{A_R,b}v}\le t_n\norm{v}.
-    S.KrylovTypicalLevel K t →
-    -- > \item \emph{Level relative to the degrees-of-freedom scale:} $t_n\sqrt{n}\,\bar\kappa_R\lesssim 1$.
-    (∃ C : ℝ, ∀ᶠ n in atTop, t n * Real.sqrt n * S.κbarR R n ≤ C) →
-    -- > Then $\psi_{col}'\varepsilon(\htheta-\stheta)=o_P(\sigma_\tau)$.
-    S.IsLittleOP S.depTerm ∧
-    -- > If in addition $D_a\lesssim\sigmatwo$ and
-    ((∃ C : ℝ, ∀ᶠ n in atTop, Real.sqrt (S.D n).DaSq ≤ C * Real.sqrt (S.D n).σ2sq) →
-      -- > $\abs{b_e-a_e'\stheta}\ll\sigma_\tau$, then the expansion and normal limit in \eqref{eq:intro-linearity} hold.
-      Tendsto (fun n ↦ |(S.D n).be - ⟪(S.D n).ae, S.θt n⟫| / S.στ n) atTop (𝓝 0) →
-      S.ExpansionAndCLT) :=
-  fun S hS ↦ relaxedOfPremises S hS.commonRegime
+-- > In Setting~\ref{setting:sc}, suppose there are integers $R=R_n\ge 0$ and numbers $t_n\ge 0$ such that, with $\bar\kappa_R=\sqrt{\peff\log(2p)/n}+R\,\peff/n$ as in \eqref{eq:dof-scale}:
+-- > \item \emph{Approximately low rank:} $\bar\kappa_R\to 0$ and $\sigma_{R+1}(A)\,\bar\kappa_R\to 0$.
+-- > \item \emph{Krylov-space typicality at level $t_n$:} for all sufficiently
+-- > large $n$, whenever $\psi_{col}\ne 0$, with $h=\psi_{col}/\norm{\psi_{col}}$ and
+-- > $m=\ceil{\log n}+1$, every vector $v\in\operatorname{span}(\Sigmacol h,\Sigmacol^2 h,\dots,\Sigmacol^m h)$
+-- > satisfies
+-- > \norm{P_{A_R,b}v}\le t_n\norm{v}.
+-- > \item \emph{Level relative to the degrees-of-freedom scale:} $t_n\sqrt{n}\,\bar\kappa_R\lesssim 1$.
+-- > \item \emph{Ridge:} $\bar\kappa_R\ll\eta^2-1$ along the $n$ with $\psi_{col}\ne0$.
+-- > Then $\psi_{col}'\varepsilon(\htheta-\stheta)=o_P(\sigma_\tau)$. If in addition $D_a\lesssim\eta\sigmatwo$ and
+-- > $\abs{b_e-a_e'\stheta}\ll\sigma_\tau$, then the expansion and normal limit in \eqref{eq:intro-linearity} hold.
+-- > \end{proposition}
+-- proved by: statementRelaxedProof from MainProofs
+/-- **Relaxed statement** (decoupling and inference at a general typicality level `t_n`).
+Lean proves both conclusions for `η_n > 1`. The ridge rate applies only
+where the predictor is nonzero, and inference uses `D_a ≲ ησ₂`. -/
+def statementRelaxed (S : SCSeq) (R : ℕ → ℕ) (K : (n : ℕ) → Submodule ℝ (V n))
+    (t : ℕ → ℝ) : Prop :=
+  let «κ̄» := S.«κ̄» R; let σ_tail := S.σ_tail R
+  let ψ_col := S.ψ_col; let ε := S.ε; let «θ̂» := S.«θ̂»; let «θ̃» := S.«θ̃»
+  let Dₐ := S.Dₐ; let σ₂ := S.σ₂; let σ_τ := S.σ_τ; let aₑ := S.aₑ; let bₑ := S.bₑ
+  SettingSC S →
+  S.RankApproxSeq R K → (∀ n, 0 ≤ t n) →
+  («κ̄» ⟶ 0) →
+  ((fun n ↦ σ_tail n * «κ̄» n) ⟶ 0) →
+  S.KrylovTypicalLevel K t →
+  ((fun n ↦ t n * Real.sqrt n * «κ̄» n) ≲ (fun _ ↦ 1)) →
+  S.RidgeRate R →
+  ((fun n ω ↦ ⟪ψ_col n, ε n ω («θ̂» n ω - «θ̃» n)⟫) =oₚ[S.P] σ_τ) ∧
+  ((Dₐ ≲ (fun n ↦ S.η n * σ₂ n)) →
+    ((fun n ↦ |bₑ n - ⟪aₑ n, «θ̃» n⟫|) ≪ σ_τ) →
+    S.AsymptoticLinearity)
+
+-- ---- \ref{proposition:sc-strong-factors-bias} ----
+-- > \begin{proposition}
+-- >   \label{proposition:sc-strong-factors-bias}
+-- >   In the setting of Section~\ref{sec:sc-setting},
+-- >   suppose $\bar A\ne0$, with $\kappa_{\mathrm{sf}},\rho$ as in
+-- >   \eqref{eq:strong-factor-parameters}, and
+-- >   $\{n_e/(n+n_e)\}(\rho/\kappa_{\mathrm{sf}})^2<1$.
+-- >   The fixed-weight estimate's bias satisfies
+-- > \begin{equation*}
+-- > \begin{aligned}
+-- > \abs{\E \tilde\tau - \tau}
+-- > &\le \frac{\rho}{\kappa_{\mathrm{sf}}}
+-- > \sqrt{\frac{1}{1-\frac{n_e}{n}\left\{(\rho/\kappa_{\mathrm{sf}})^2-1\right\}}}
+-- > \,n^{-1/2}\norm{A\tilde\theta-b}.
+-- > \end{aligned}
+-- > \end{equation*}
+-- > \end{proposition}
+-- proved by: strongFactorBiasProof from MainProofs
+/-- **Strong-factor bias bound** (`proposition:sc-strong-factors-bias`). Lean states the bound
+for `|b_e - a_e'θ̃|`, which equals `|E τ̃ - τ|` because the noise has mean zero. Lean is
+slightly more general: it holds at every sample size and for any `η` (it uses only that `θ̃`
+minimizes `‖Aθ - b‖² + nη²σ₂²‖θ‖²` over the simplex), with no condition on the noise. -/
+def strongFactorBiasStatement {n p ne : ℕ} (D : SCData n p)
+    («Ā» : Matrix (Fin (n + ne)) (Fin (p + D.pe)) ℝ) («θ̃» : V p) : Prop :=
+  let A := D.A; let b := D.b; let aₑ := D.ae; let bₑ := D.be
+  let «κ_sf²» := factorStrengthSq «Ā»
+  let «ρ²» := relPostSizeSq «Ā»
+  let R := «ρ²» / «κ_sf²»
+  FullSignal ne D «Ā» → D.IsOracle «θ̃» → «Ā» ≠ 0 →
+  ((ne : ℝ) / (n + ne)) * R < 1 →
+  |bₑ - ⟪aₑ, «θ̃»⟫| ≤
+    Real.sqrt R * Real.sqrt (1 / (1 - (ne / n : ℝ) * (R - 1))) *
+      (Real.sqrt n)⁻¹ * ‖A «θ̃» - b‖
 
 end Decoupling

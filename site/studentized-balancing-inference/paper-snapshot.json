@@ -1,0 +1,675 @@
+{
+  "version": 1,
+  "kind": "tlda-paper-snapshot",
+  "project": "studentized-balancing-inference",
+  "revision": "b124e83216f36057cb720a2fff9abd3e63d11892",
+  "target": "studentized-balancing-inference",
+  "files": [
+    {
+      "path": "app.html",
+      "size": 1512,
+      "sha256": "db75ef99d4984a3ecd9b2a1acedae0f189b76255375e8ecfcf9b65342e229cc3"
+    },
+    {
+      "path": "assets/classroom-BVWPSPeh.js",
+      "size": 5113377,
+      "sha256": "5a7070fe16dcaf63ec789790f24236c7de1e2f07583fbb2ed41eb4558503b52e"
+    },
+    {
+      "path": "assets/classroom-CSt4oxzq.css",
+      "size": 372329,
+      "sha256": "5cbd96299e5b89f5c5ad67819af7aa0d4c77f0be4166c5828d9651083425f750"
+    },
+    {
+      "path": "assets/KaTeX_AMS-Regular-BQhdFMY1.woff2",
+      "size": 28076,
+      "sha256": "0cdd387c9590a1a9f9794560022dbb59654a7d86f187aa0c81495ad42d3a7308"
+    },
+    {
+      "path": "assets/KaTeX_AMS-Regular-DMm9YOAa.woff",
+      "size": 33516,
+      "sha256": "30da91e84c893f875e252689faebdc590b2871145e8adc7f9a9d4dbd8ce0b251"
+    },
+    {
+      "path": "assets/KaTeX_AMS-Regular-DRggAlZN.ttf",
+      "size": 63632,
+      "sha256": "68534840bcfdd2bffb6f0e8deb48684dd01e7f04ea2813267577afb906de1d13"
+    },
+    {
+      "path": "assets/KaTeX_Caligraphic-Bold-ATXxdsX0.ttf",
+      "size": 12368,
+      "sha256": "07d8e303ce4fc12b4bb54f1004170dd190a1f3db45d400fe68060df3e0897268"
+    },
+    {
+      "path": "assets/KaTeX_Caligraphic-Bold-BEiXGLvX.woff",
+      "size": 7716,
+      "sha256": "1ae6bd7475590e97e7f145a89e09ccde322f7a6bc0b91607b1c8b8ee28290fed"
+    },
+    {
+      "path": "assets/KaTeX_Caligraphic-Bold-Dq_IR9rO.woff2",
+      "size": 6912,
+      "sha256": "de7701e42cf1f4cf0b766c03fb27977207eee2f4fd5d76fa82188406da43ea4c"
+    },
+    {
+      "path": "assets/KaTeX_Caligraphic-Regular-CTRA-rTL.woff",
+      "size": 7656,
+      "sha256": "3398dd02302557a793f2863f88e02d96ce10df2abffa07c8e9fa90775116e65c"
+    },
+    {
+      "path": "assets/KaTeX_Caligraphic-Regular-Di6jR-x-.woff2",
+      "size": 6908,
+      "sha256": "5d53e70ad607c2352162dec9e0923fb54ecdafaccbf604cd8dcf7d00facb989b"
+    },
+    {
+      "path": "assets/KaTeX_Caligraphic-Regular-wX97UBjC.ttf",
+      "size": 12344,
+      "sha256": "ed0b74372feefcbb9c0666b2e210da37b7e49fa7fbbf3eeb11db5f693dacfbb7"
+    },
+    {
+      "path": "assets/KaTeX_Fraktur-Bold-BdnERNNW.ttf",
+      "size": 19584,
+      "sha256": "9163df9c7122432e6495b4229fa9071cf9ae86a758ae5efc4924ec2e1a6dbce1"
+    },
+    {
+      "path": "assets/KaTeX_Fraktur-Bold-BsDP51OF.woff",
+      "size": 13296,
+      "sha256": "9be7ceb88004ab8ad124082246fbfcca4091e36385d4ec6ed1df67375dad50fb"
+    },
+    {
+      "path": "assets/KaTeX_Fraktur-Bold-CL6g_b3V.woff2",
+      "size": 11348,
+      "sha256": "74444efd593c005e3f4573b44524704c0af0a937fe911cca9e94068d0d140d3f"
+    },
+    {
+      "path": "assets/KaTeX_Fraktur-Regular-CB_wures.ttf",
+      "size": 19572,
+      "sha256": "1e6f9579e90e2cac37f8f60a597c436e075c114385652b7cbeb0dec0421291b3"
+    },
+    {
+      "path": "assets/KaTeX_Fraktur-Regular-CTYiF6lA.woff2",
+      "size": 11316,
+      "sha256": "51814d270d06ff0255dba0799994fa4d8c84d11f09951d47595f4abb1f3602dc"
+    },
+    {
+      "path": "assets/KaTeX_Fraktur-Regular-Dxdc4cR9.woff",
+      "size": 13208,
+      "sha256": "5e28753be717dac97f559f49bc10be9cf3c124ddcabda6659d11cb68febc6463"
+    },
+    {
+      "path": "assets/KaTeX_Main-Bold-Cx986IdX.woff2",
+      "size": 25324,
+      "sha256": "0f60d1b897938ec918c8ce073092411baf9438f6739465693ff18b0f9d20b021"
+    },
+    {
+      "path": "assets/KaTeX_Main-Bold-Jm3AIy58.woff",
+      "size": 29912,
+      "sha256": "c76c5d696297d51b9cb1639c7da4334f0e7dec81b42b11213b5e25ef671bb822"
+    },
+    {
+      "path": "assets/KaTeX_Main-Bold-waoOVXN0.ttf",
+      "size": 51336,
+      "sha256": "138ac28d1663b3037e9c5f52371fa5c63d8324f4a38d22cd573e6ea3a3fd0cf8"
+    },
+    {
+      "path": "assets/KaTeX_Main-BoldItalic-DxDJ3AOS.woff2",
+      "size": 16780,
+      "sha256": "99cd42a3c072d918f2f44984a807cf7aa16e13545fd0875fc07c6c65f99e715b"
+    },
+    {
+      "path": "assets/KaTeX_Main-BoldItalic-DzxPMmG6.ttf",
+      "size": 32968,
+      "sha256": "70ee1f64a20f2048c21940ef46d0144fd215baa953ca69afd1e31e98544f708f"
+    },
+    {
+      "path": "assets/KaTeX_Main-BoldItalic-SpSLRI95.woff",
+      "size": 19412,
+      "sha256": "a6f7ec0d846ac7ad975adb8959c37ed49b94acbc4ae436db9ce9e20287e4a64c"
+    },
+    {
+      "path": "assets/KaTeX_Main-Italic-3WenGoN9.ttf",
+      "size": 33580,
+      "sha256": "0d85ae7cc30f23790a7f1a58c4a112fdca8aae769b6ba11429af1d98b1b6cb3a"
+    },
+    {
+      "path": "assets/KaTeX_Main-Italic-BMLOBm91.woff",
+      "size": 19676,
+      "sha256": "f1d6ef86f3b11a528bd5185199bd2443ecb2b0dead96d88674b5a2c12be24bdf"
+    },
+    {
+      "path": "assets/KaTeX_Main-Italic-NWA7e6Wa.woff2",
+      "size": 16988,
+      "sha256": "97479ca6cce906abc961ecac96faa5f9ca2e61b8e7670d475826bcdee9a7c267"
+    },
+    {
+      "path": "assets/KaTeX_Main-Regular-B22Nviop.woff2",
+      "size": 26272,
+      "sha256": "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866"
+    },
+    {
+      "path": "assets/KaTeX_Main-Regular-Dr94JaBh.woff",
+      "size": 30772,
+      "sha256": "c6368d87e8a1a3a5d337623d83d8dc4b868f242a9ad476237d6f8d1e0f168cdc"
+    },
+    {
+      "path": "assets/KaTeX_Main-Regular-ypZvNtVU.ttf",
+      "size": 53580,
+      "sha256": "d0332f52868370fd83ae7fa46470f90c8f2eab2fcf12bc4f88080b340c95a830"
+    },
+    {
+      "path": "assets/KaTeX_Math-BoldItalic-B3XSjfu4.ttf",
+      "size": 31196,
+      "sha256": "f9377ab0271cda59af24bcffbd46a4d0c8a3572ffafdbb38de2ad5ea7b0d5ee5"
+    },
+    {
+      "path": "assets/KaTeX_Math-BoldItalic-CZnvNsCZ.woff2",
+      "size": 16400,
+      "sha256": "dc47344dbb6cb5b655c8460d561f4df5f501b90c804ad3c6cec65fe322351ab1"
+    },
+    {
+      "path": "assets/KaTeX_Math-BoldItalic-iY-2wyZ7.woff",
+      "size": 18668,
+      "sha256": "850c0af5c2238497febaf5e461d880bf458c341f42f4f330f1b1ab5698b1998e"
+    },
+    {
+      "path": "assets/KaTeX_Math-Italic-DA0__PXp.woff",
+      "size": 18748,
+      "sha256": "8a8d244581371912b8f3f5a23e2437cb2a59cd9bcaebb0346e722c05737a2571"
+    },
+    {
+      "path": "assets/KaTeX_Math-Italic-flOr_0UB.ttf",
+      "size": 31308,
+      "sha256": "08ce98e51b04d58945a301e639e02b6998af29fdfd61a7b8afdd07bbfc479d4a"
+    },
+    {
+      "path": "assets/KaTeX_Math-Italic-t53AETM-.woff2",
+      "size": 16440,
+      "sha256": "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264"
+    },
+    {
+      "path": "assets/KaTeX_SansSerif-Bold-CFMepnvq.ttf",
+      "size": 24504,
+      "sha256": "1ece03f79f95277d57dc7f6b435a74e1379b0d46104a8530286b60ff49369ea0"
+    },
+    {
+      "path": "assets/KaTeX_SansSerif-Bold-D1sUS0GD.woff2",
+      "size": 12216,
+      "sha256": "e99ae51144bf1232efcc1bfe5add36262c6866b0faab24fa75740e1b98577a62"
+    },
+    {
+      "path": "assets/KaTeX_SansSerif-Bold-DbIhKOiC.woff",
+      "size": 14408,
+      "sha256": "ece03cfd83e22c212cdef66feb8442d25a083beb988db3f1883f3f9738d750ba"
+    },
+    {
+      "path": "assets/KaTeX_SansSerif-Italic-C3H0VqGB.woff2",
+      "size": 12028,
+      "sha256": "00b26ac825e2095056396e0553b8ac26d3f8ad158c3826e28b4c45b385c4714a"
+    },
+    {
+      "path": "assets/KaTeX_SansSerif-Italic-DN2j7dab.woff",
+      "size": 14112,
+      "sha256": "91ee67500cc0129aa0ace3ac5c61ff1692102f0f31d02b69347fba35dcb75bf2"
+    },
+    {
+      "path": "assets/KaTeX_SansSerif-Italic-YYjJ1zSn.ttf",
+      "size": 22364,
+      "sha256": "3931dd81faed86ba021bb2bbdc36f5bed9a38d6b4f4077aca59b265aa1b02083"
+    },
+    {
+      "path": "assets/KaTeX_SansSerif-Regular-BNo7hRIc.ttf",
+      "size": 19436,
+      "sha256": "f36ea897e19f4a2e571d1e900e4e3710e438deb05a842486045ba0a3e616a4ad"
+    },
+    {
+      "path": "assets/KaTeX_SansSerif-Regular-CS6fqUqJ.woff",
+      "size": 12316,
+      "sha256": "11e4dc8a6471ff6d6ee561d53d10fde8f7489e798257ff449c5d37c197435605"
+    },
+    {
+      "path": "assets/KaTeX_SansSerif-Regular-DDBCnlJ7.woff2",
+      "size": 10344,
+      "sha256": "68e8c73ef42afd3ccec58bf0fba302cce448938e7fc020a5e31f8a952eee1342"
+    },
+    {
+      "path": "assets/KaTeX_Script-Regular-C5JkGWo-.ttf",
+      "size": 16648,
+      "sha256": "1c67f068fea8bb09bf099c088b1cf64bd27516a6e07f4684344873564bb66a67"
+    },
+    {
+      "path": "assets/KaTeX_Script-Regular-D3wIWfF6.woff2",
+      "size": 9644,
+      "sha256": "036d4e95149b69ff9bcc0cd55771efeb25ffa3947293e69acd78d5ac328c684b"
+    },
+    {
+      "path": "assets/KaTeX_Script-Regular-D5yQViql.woff",
+      "size": 10588,
+      "sha256": "d96cdf2b3bdd4d64a8fd5f74a4c467f123a8a73931cd435889f08ffaf9bf947a"
+    },
+    {
+      "path": "assets/KaTeX_Size1-Regular-C195tn64.woff",
+      "size": 6496,
+      "sha256": "c943cc986384f59e86bea5fd7dc50a9c4dfe567a7c05eb40d6790720dead97c9"
+    },
+    {
+      "path": "assets/KaTeX_Size1-Regular-Dbsnue_I.ttf",
+      "size": 12228,
+      "sha256": "95b6d2f1a50173bfedb8c63e1d1c99b10427d0a4df4201cb44513b226951a22b"
+    },
+    {
+      "path": "assets/KaTeX_Size1-Regular-mCD8mA8B.woff2",
+      "size": 5468,
+      "sha256": "6b47c40166b6dbe21a5dfca7718413f2147fd2399be1ba605d8ad39cedf25dfe"
+    },
+    {
+      "path": "assets/KaTeX_Size2-Regular-B7gKUWhC.ttf",
+      "size": 11508,
+      "sha256": "a6b2099fb555c60e3a0db3a08842ebf1d732c6eb4e4bf44913613bed4fc4e39b"
+    },
+    {
+      "path": "assets/KaTeX_Size2-Regular-Dy4dx90m.woff2",
+      "size": 5208,
+      "sha256": "d04c54219f9eaec6d4d4fd42dfb28785975a4794d6b2fc71e566b9cd6db842dd"
+    },
+    {
+      "path": "assets/KaTeX_Size2-Regular-oD1tc_U0.woff",
+      "size": 6188,
+      "sha256": "2014c523c3210bcc166648c4d4cc57f05b747df07a24277bf71c51e67dc79e3d"
+    },
+    {
+      "path": "assets/KaTeX_Size3-Regular-CTq5MqoE.woff",
+      "size": 4420,
+      "sha256": "6ab6b62e9b62dae2c00dd90f791bd10950be0ecc3490d7d6045f51c2e8fe0949"
+    },
+    {
+      "path": "assets/KaTeX_Size3-Regular-DgpXs0kz.ttf",
+      "size": 7588,
+      "sha256": "500e04d54f0d51666332c9d2089aa803be22aa878eca539e59fa53c6e522b082"
+    },
+    {
+      "path": "assets/KaTeX_Size4-Regular-BF-4gkZK.woff",
+      "size": 5980,
+      "sha256": "99f9c6750b489c9462bf04900bd3f939df9b829339daaaaa99ef5495cdddea58"
+    },
+    {
+      "path": "assets/KaTeX_Size4-Regular-Dl5lxZxV.woff2",
+      "size": 4928,
+      "sha256": "a4af7d414440a1c1790825cfb700cf9cf43b0f2c4b04f0ebc523011ad9853ec0"
+    },
+    {
+      "path": "assets/KaTeX_Size4-Regular-DWFBv043.ttf",
+      "size": 10364,
+      "sha256": "c647367d1dd4e162468717d020e1fc0f1dc5c26ebfdffbe55261713bf88c5877"
+    },
+    {
+      "path": "assets/KaTeX_Typewriter-Regular-C0xS9mPB.woff",
+      "size": 16028,
+      "sha256": "e14fed02b1aba7ce9f5afd5844b5d0321b22351febc720e0de8b8723527609f7"
+    },
+    {
+      "path": "assets/KaTeX_Typewriter-Regular-CO6r4hn1.woff2",
+      "size": 13568,
+      "sha256": "71d517d67827787cfabdf186914cc3358eda539e37931941f2b2fd4a21f68c0b"
+    },
+    {
+      "path": "assets/KaTeX_Typewriter-Regular-D3Ib7_Hf.ttf",
+      "size": 27556,
+      "sha256": "f01f3e87d9c6a61c0c081ceb577abd864eb00a612f7ac1620dd6915fad2ef5aa"
+    },
+    {
+      "path": "assets/linearizeDeckExport-DCwdIHyg.js",
+      "size": 21246,
+      "sha256": "fe27ffde142bf305972fc786c1a9b8c1ce706e2c8757259b9b52a4ae5c8d68c8"
+    },
+    {
+      "path": "assets/PublishedBookPanel-BJQzhMKc.js",
+      "size": 1576,
+      "sha256": "edf318916a59a5fa147d3d4a6f1f14b0dd697a0d80a61e8510527b07b2f72fe5"
+    },
+    {
+      "path": "assets/sanitizeSvg-D2wDsDZD.js",
+      "size": 7728,
+      "sha256": "222b316dd82bfc4ea507d12bc99c36f5af0c9e45f9801b46d5c15e617c6dd957"
+    },
+    {
+      "path": "assets/svgPageInk-ClJx2ALY.js",
+      "size": 1484,
+      "sha256": "d6ef387a4a5f1697db79af3cd34557314e451dcb39439477b1de7468ada8fd85"
+    },
+    {
+      "path": "assets/themes-BVr_bUVp.css",
+      "size": 6629,
+      "sha256": "98e9465452be7f05c2839a436911f53edc019e238892c19960994967675ab73b"
+    },
+    {
+      "path": "assets/themes-oE-STrbb.js",
+      "size": 213019,
+      "sha256": "b1ad6c0fc5b198553b027704c8a14f4327bc0066393ed3e4527e6ca98c01622f"
+    },
+    {
+      "path": "assets/time-short-CxjF42-_.js",
+      "size": 749,
+      "sha256": "98b759db24b6e0da94ab8439cba29ae237df14e598059917c30a4d81a768c812"
+    },
+    {
+      "path": "assets/xterm-LKZV3rMX.js",
+      "size": 284445,
+      "sha256": "a8a59f271880345aa29b0206103e3fa5952afa1d5133d5a21025a6f66cc42419"
+    },
+    {
+      "path": "document-manifest.json",
+      "size": 27514,
+      "sha256": "5dbe89c785895b4b58e60faa6327206e35ac930687e06a01546ac9d228e6be76"
+    },
+    {
+      "path": "manifest.json",
+      "size": 534,
+      "sha256": "a0afb925a16a46fabc9a6115c6f96b6fc0890dea8e17e68c796dcc221f726afa"
+    },
+    {
+      "path": "page-info.json",
+      "size": 5124,
+      "sha256": "a9ee56c7736394f54c5b0ff0234c99ff5bf2ac697b021bc4fc99389bc0375036"
+    },
+    {
+      "path": "paper-lean-katex.css",
+      "size": 367928,
+      "sha256": "446d44f15ab6da203199838dd6a2d9554d7acfc4334950777423ff77cdc9ebe7"
+    },
+    {
+      "path": "paper-lean-sections.json",
+      "size": 11311,
+      "sha256": "34ed3deb931bc110e28e3cf762ac5d5604c7a4dadd696cbd1b1bfdd587c4b49e"
+    },
+    {
+      "path": "references.json",
+      "size": 821,
+      "sha256": "653babf27bb1e0baebc4974c01f660956b5ba6bd7436a8d2ba290fadc2333ef5"
+    },
+    {
+      "path": "source/checks/studentized-balancing-inference/Studentized/MainStatements.lean",
+      "size": 27428,
+      "sha256": "abc2721ebfb1148bd31116c5c5b02d59c2221e41243faac8df42b0931c1ff387"
+    },
+    {
+      "path": "studentized-balancing-inference-page-1.svg",
+      "size": 57899,
+      "sha256": "4bd5254fa0930336fb3ffe45b2944df6091f610ca6e28f109489f832c73aad0f"
+    },
+    {
+      "path": "studentized-balancing-inference-page-10.svg",
+      "size": 106851,
+      "sha256": "8074697e621919e1d262f8f3360f98679843ea0e4b839ba54a21022285893ad4"
+    },
+    {
+      "path": "studentized-balancing-inference-page-11.svg",
+      "size": 70326,
+      "sha256": "e3e21947fde7d3438a1f62860d8afde93190e6dc981238854c9e54f4df903db6"
+    },
+    {
+      "path": "studentized-balancing-inference-page-12.svg",
+      "size": 69714,
+      "sha256": "8d827967339aee74547b534160a52d382e0e45bd027adf518cad8910460bd57e"
+    },
+    {
+      "path": "studentized-balancing-inference-page-13.svg",
+      "size": 60548,
+      "sha256": "c99219c6fed499cc5bad256992ffd508107568e25e50b75cf2b8fc1a8cebae60"
+    },
+    {
+      "path": "studentized-balancing-inference-page-14.svg",
+      "size": 89927,
+      "sha256": "c06c66ea7ea9faffe02dbd587b16a64307f86dc7294465434f85aa0a68cfb2ba"
+    },
+    {
+      "path": "studentized-balancing-inference-page-15.svg",
+      "size": 67692,
+      "sha256": "0f43b72b993cd900a4210cde08e629ce27837026d2a5eca6893c50e5e364b9c5"
+    },
+    {
+      "path": "studentized-balancing-inference-page-16.svg",
+      "size": 80193,
+      "sha256": "64ff1b69850130f12159497f865a616b60ff1ac5a7318661063f77deea689e13"
+    },
+    {
+      "path": "studentized-balancing-inference-page-17.svg",
+      "size": 84956,
+      "sha256": "82a82555157bf0efaf993dc2e592d90bacf2ce1ad6a3b29147152e27485ac0af"
+    },
+    {
+      "path": "studentized-balancing-inference-page-18.svg",
+      "size": 76525,
+      "sha256": "ea001387f079a73c1c19378e8738e8e6112f6a9b439c9fa43b2048f622050248"
+    },
+    {
+      "path": "studentized-balancing-inference-page-19.svg",
+      "size": 82054,
+      "sha256": "bb7f51a54d182885440cea18e74f408392e0da35fad453d8ea886c67515f7743"
+    },
+    {
+      "path": "studentized-balancing-inference-page-2.svg",
+      "size": 70010,
+      "sha256": "2847d8ec8b6ed1baf1e096dcd36e1b4de962f33a2b0be96548baacba31405d1d"
+    },
+    {
+      "path": "studentized-balancing-inference-page-20.svg",
+      "size": 79799,
+      "sha256": "7d147562e815ae345c471323753924c0440d2b047f2b963d59898595a2580086"
+    },
+    {
+      "path": "studentized-balancing-inference-page-21.svg",
+      "size": 71177,
+      "sha256": "8e3110219954288adde7da019390886cc96b759f8bcdc6a07f478b825f2150b4"
+    },
+    {
+      "path": "studentized-balancing-inference-page-22.svg",
+      "size": 80395,
+      "sha256": "ea8c5ed853e2016fcf2c55170014d36068d2f0dbafa2505f0c04b4a399f8a326"
+    },
+    {
+      "path": "studentized-balancing-inference-page-23.svg",
+      "size": 373048,
+      "sha256": "e250eba1f32e9083a129e543eb18191ae4cbdc79d77b7a9c9ae32199f8e6e14c"
+    },
+    {
+      "path": "studentized-balancing-inference-page-24.svg",
+      "size": 82193,
+      "sha256": "95da655bbfddd6ba56903dbeca0d1ee7e6c25e8f02b6e993a65990dfa3618e85"
+    },
+    {
+      "path": "studentized-balancing-inference-page-25.svg",
+      "size": 80639,
+      "sha256": "0c8d1e5758ac0b8f5ae166c6fb2dfb6b617cdf9339dfe2cdfb5c0ad97ff867ff"
+    },
+    {
+      "path": "studentized-balancing-inference-page-26.svg",
+      "size": 103466,
+      "sha256": "9ac95870f77104c67a86e3d42667ee2a4e37d6ad6f542cc3a778e95244f7968f"
+    },
+    {
+      "path": "studentized-balancing-inference-page-27.svg",
+      "size": 105117,
+      "sha256": "57e46182500913e439c89f66ce30cbdabec12b61bbc401f6d51f5af7a5c5279a"
+    },
+    {
+      "path": "studentized-balancing-inference-page-28.svg",
+      "size": 80270,
+      "sha256": "378e50e9bf44ffe0982e5043991340d49b6b94120ac856c46b7de5d93c4d0704"
+    },
+    {
+      "path": "studentized-balancing-inference-page-29.svg",
+      "size": 65980,
+      "sha256": "4dd75576f52ce5b7ec75b9d22291755f61cd190c824bfd22da354b5b856bcb61"
+    },
+    {
+      "path": "studentized-balancing-inference-page-3.svg",
+      "size": 74503,
+      "sha256": "5ab3ba7f98abe75174fe9ca2593630a11917c6afec9531436f4b08a550481261"
+    },
+    {
+      "path": "studentized-balancing-inference-page-30.svg",
+      "size": 53880,
+      "sha256": "ee6754cb990e6434abf70ac8a6a934b858efb4850169e972006408383d55df99"
+    },
+    {
+      "path": "studentized-balancing-inference-page-31.svg",
+      "size": 63575,
+      "sha256": "c996f4197d93527fda80f0c2f9daaebccde03ecddf3caa2eb82d24139217c19c"
+    },
+    {
+      "path": "studentized-balancing-inference-page-32.svg",
+      "size": 65582,
+      "sha256": "91827c756c046ffb240d93e8a9dac8a5532e53043959f4ef5be8357897bc9c6e"
+    },
+    {
+      "path": "studentized-balancing-inference-page-33.svg",
+      "size": 91114,
+      "sha256": "c88154a5f1d352cab1fd773ba57d235cbe861288969f76666dd17ed8994962b4"
+    },
+    {
+      "path": "studentized-balancing-inference-page-34.svg",
+      "size": 113510,
+      "sha256": "b2e380789b7988f8da42032d075a327168cb11edb6c4cd481adb2bc34408175d"
+    },
+    {
+      "path": "studentized-balancing-inference-page-35.svg",
+      "size": 95462,
+      "sha256": "69cf7de8a12e54b10316d7a1942ccf0a9c866b8c9362b8d51f6716fa2914be26"
+    },
+    {
+      "path": "studentized-balancing-inference-page-36.svg",
+      "size": 87664,
+      "sha256": "d4705476de10e5f51d26df34944f7faebec11ce669b549f372c390141927d992"
+    },
+    {
+      "path": "studentized-balancing-inference-page-37.svg",
+      "size": 106425,
+      "sha256": "f7a92acaf269165ed35f2ef9a7fb47a0e9f991cedba25e4919cd0c54fa4f388c"
+    },
+    {
+      "path": "studentized-balancing-inference-page-38.svg",
+      "size": 90467,
+      "sha256": "86bb83b615b0756da93e20ee2a43c81a68dedb58a5c92e9600e3cbe7868a2930"
+    },
+    {
+      "path": "studentized-balancing-inference-page-39.svg",
+      "size": 112902,
+      "sha256": "3c37a0a38db55290b5bc49eccb32bf246690a141b289348fe7a74ce61fdf31db"
+    },
+    {
+      "path": "studentized-balancing-inference-page-4.svg",
+      "size": 71832,
+      "sha256": "bb008089394c946b79f8438843499d782e61d08c965e1543b468bbaae4e7591f"
+    },
+    {
+      "path": "studentized-balancing-inference-page-40.svg",
+      "size": 107694,
+      "sha256": "5f11487727bb255a469289b54c40173c5700533c87d3c79b87f70ac498fe92e3"
+    },
+    {
+      "path": "studentized-balancing-inference-page-41.svg",
+      "size": 106748,
+      "sha256": "55e97b4c3f7cd4dea01180fcc094792c6600b70c28ccaea362d95756a25ff9e6"
+    },
+    {
+      "path": "studentized-balancing-inference-page-42.svg",
+      "size": 90753,
+      "sha256": "40db62ff2beed1f9207566a255ca39c90798040bf6d3750236f690dca9ab359b"
+    },
+    {
+      "path": "studentized-balancing-inference-page-43.svg",
+      "size": 90636,
+      "sha256": "ea7170b343c90a8f36fe941e4188a338e61f2c3918ab4ff1c2b8ec0d222e0754"
+    },
+    {
+      "path": "studentized-balancing-inference-page-44.svg",
+      "size": 56057,
+      "sha256": "a152dd7e66188943a4651e669a586de66b3fabc40ef84b19ff6cb0af35bf3e70"
+    },
+    {
+      "path": "studentized-balancing-inference-page-45.svg",
+      "size": 53636,
+      "sha256": "1f4b467433b8cf007fbe3395c44ae21aebcc539c0f11d8afa7f6145d5e870299"
+    },
+    {
+      "path": "studentized-balancing-inference-page-5.svg",
+      "size": 71869,
+      "sha256": "8eb0b34bbc3faee8bfa04f8bb098b61ef0b2a697b495bc24b30c573851048a7e"
+    },
+    {
+      "path": "studentized-balancing-inference-page-6.svg",
+      "size": 101625,
+      "sha256": "42af81b4d7d170399559ad37578e0de8e159ba35aedc7894715d85430f51299d"
+    },
+    {
+      "path": "studentized-balancing-inference-page-7.svg",
+      "size": 74786,
+      "sha256": "118df32eda53ad4ccec792d1be8ab9ab8302c65f79d47d5a2513281dfe8ad45d"
+    },
+    {
+      "path": "studentized-balancing-inference-page-8.svg",
+      "size": 82803,
+      "sha256": "c2f614cea6388d79fa97485eacffef5046efc89dd671d2c310e95cccf80ee6c4"
+    },
+    {
+      "path": "studentized-balancing-inference-page-9.svg",
+      "size": 64981,
+      "sha256": "709d7f35ccefedfabc6722a1bb82efe4e3b945d2ae8aabc32207c46c8e5c7566"
+    },
+    {
+      "path": "studentized-balancing-inference-paper-lean/studentized-balancing-inference-p14.html",
+      "size": 161321,
+      "sha256": "34b80b7c331d624d5318600bfb0f238066ab2682e162d7edae304d8f55641f81"
+    },
+    {
+      "path": "studentized-balancing-inference-paper-lean/studentized-balancing-inference-p16.html",
+      "size": 702273,
+      "sha256": "02521f78f2511269b5c943ec9f0ba5d00339f606391fe4b09d43f0c76edf7446"
+    },
+    {
+      "path": "studentized-balancing-inference-paper-lean/studentized-balancing-inference-p19.html",
+      "size": 161992,
+      "sha256": "78dd2ad7b11976c1939c94979317291c6035f7606552e4dbf5b9a1641f7440db"
+    },
+    {
+      "path": "studentized-balancing-inference-paper-lean/studentized-balancing-inference-p25.html",
+      "size": 161323,
+      "sha256": "35110ca6b1de33d77f8a0f5be46e3f68e5dc0e91edcdae645f6cb32868407a82"
+    },
+    {
+      "path": "studentized-balancing-inference-paper-lean/studentized-balancing-inference-p26.html",
+      "size": 216490,
+      "sha256": "31bd61892faa7a6155c9155f174acd9bb82c194b1154e152f0f83f37553e4892"
+    },
+    {
+      "path": "studentized-balancing-inference-paper-lean/studentized-balancing-inference-p27.html",
+      "size": 165981,
+      "sha256": "0b4e3d4d9a10b40558cc835629da867d61a693155337e205c306cf53b5b58d10"
+    },
+    {
+      "path": "studentized-balancing-inference-paper-lean/studentized-balancing-inference-p3.html",
+      "size": 161660,
+      "sha256": "a33ec49ede1d7161aad57d981f9972513fb341f54193671763e85d4d81b76896"
+    },
+    {
+      "path": "studentized-balancing-inference-paper-lean/studentized-balancing-inference-p7.html",
+      "size": 161440,
+      "sha256": "584faab6d0811364a4f45bc1776eda85371b8c1772aea8da583e984bcf4076a3"
+    },
+    {
+      "path": "studentized-balancing-inference-paper-lean/studentized-balancing-inference-preamble.html",
+      "size": 405511,
+      "sha256": "95263a573a3c8aa8ff82d2120c2b4fa083339bcb3579d7ae8f509003c7e7b58e"
+    },
+    {
+      "path": "studentized-balancing-inference.pdf",
+      "size": 878213,
+      "sha256": "e5cfe3b617f2ccc5eabb1f23b19d2649dda70c1ae2d82bec05f28df7f84f7333"
+    },
+    {
+      "path": "upstream.json",
+      "size": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    }
+  ],
+  "rootSha256": "59864aebcdc84dc3942a557698150ed6c45ebf5ce54f2830478af5f188151d18"
+}

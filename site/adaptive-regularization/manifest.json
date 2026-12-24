@@ -1,0 +1,20 @@
+{
+  "documents": {
+    "adaptive-regularization": {
+      "pages": 28,
+      "name": "adaptive-regularization",
+      "title": "Tuning when Balancing",
+      "format": "svg",
+      "sourceFormat": "tex",
+      "renderer": "latex",
+      "documentFormat": "paged",
+      "targets": [
+        {
+          "texBase": "spinoff4",
+          "pages": 28
+        }
+      ],
+      "sourceRevision": "2b5767aac2a7cc9d300999884a133f94325b272e"
+    }
+  }
+}

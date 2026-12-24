@@ -1,9 +1,9 @@
 {
   "documents": {
     "eiv-paper": {
-      "pages": 125,
+      "pages": 94,
       "name": "eiv-paper",
-      "title": "EIV Paper",
+      "title": "Inference for Synthetic Control: Separating Estimation from Identification",
       "format": "svg",
       "sourceFormat": "tex",
       "renderer": "latex",
@@ -11,10 +11,10 @@
       "targets": [
         {
           "texBase": "least-squares",
-          "pages": 125
+          "pages": 94
         }
       ],
-      "sourceRevision": "7a87e65b0bc3aa9bb32d3ab9b4adf1dcfb2933e2",
+      "sourceRevision": "50cbce64498cc6aca2d56402b7ff83db524ae271",
       "leanSections": "paper-lean-sections.json"
     }
   }

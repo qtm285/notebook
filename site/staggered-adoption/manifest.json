@@ -1,0 +1,21 @@
+{
+  "documents": {
+    "staggered-adoption": {
+      "pages": 43,
+      "name": "staggered-adoption",
+      "title": "Staggered Adoption via Change of Hazard: Orthogonality, Non-Identification, and Estimable Counterfactuals",
+      "format": "svg",
+      "sourceFormat": "tex",
+      "renderer": "latex",
+      "documentFormat": "paged",
+      "targets": [
+        {
+          "texBase": "main",
+          "pages": 43
+        }
+      ],
+      "sourceRevision": "1fbffc1bd5b8e81225d8d09ee5d3ec5943b5ff24",
+      "leanSections": "paper-lean-sections.json"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "eq:decomp": {
+    "page": 5
+  },
+  "eq:linear": {
+    "page": 8
+  },
+  "eq:quad-c2": {
+    "page": 11
+  },
+  "lem:pinning": {
+    "page": 6,
+    "name": "Lemma 3.1"
+  },
+  "prop:bias": {
+    "page": 5,
+    "name": "Proposition 2.4"
+  },
+  "prop:panels-grid-invariance": {
+    "page": 11,
+    "name": "Proposition 4.4"
+  },
+  "thm:diffusion-tn": {
+    "page": 10,
+    "name": "Theorem 4.2"
+  },
+  "thm:entropy": {
+    "page": 8,
+    "name": "Theorem 3.6"
+  },
+  "thm:ppq-master": {
+    "page": 7,
+    "name": "Theorem 3.4"
+  }
+}

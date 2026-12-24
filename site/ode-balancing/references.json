@@ -1,0 +1,74 @@
+{
+  "app:implementation": {
+    "page": 29,
+    "name": "Appendix B"
+  },
+  "ass:cross-fitting": {
+    "page": 9,
+    "name": "Assumption 1"
+  },
+  "eq:fwd-filter-reset": {
+    "page": 5,
+    "name": "Equation (8)"
+  },
+  "eq:gp-conv": {
+    "page": 10,
+    "name": "Equation (19)"
+  },
+  "eq:ibp-interval": {
+    "page": 23,
+    "name": "Equation (29)"
+  },
+  "eq:ibp-jump": {
+    "page": 23,
+    "name": "Equation (30)"
+  },
+  "eq:multiscale-band": {
+    "page": 10,
+    "name": "Equation (20)"
+  },
+  "eq:policy-var": {
+    "page": 12,
+    "name": "Equation (26)"
+  },
+  "eq:regime-rem": {
+    "page": 4,
+    "name": "Equation (5)"
+  },
+  "eq:tmle-est": {
+    "page": 8,
+    "name": "Equation (18)"
+  },
+  "eq:tmle-root": {
+    "page": 8,
+    "name": "Equation (17)"
+  },
+  "lem:regime-diff": {
+    "page": 4,
+    "name": "Lemma 2.1"
+  },
+  "prop:projection": {
+    "page": 7,
+    "name": "Proposition 3.1"
+  },
+  "prop:seir-coercivity": {
+    "page": 12,
+    "name": "Proposition 4.1"
+  },
+  "sec:adjoint": {
+    "page": 4,
+    "name": "Section 2.3"
+  },
+  "thm:adjoint": {
+    "page": 5,
+    "name": "Theorem 2.2"
+  },
+  "thm:main-asymp": {
+    "page": 10,
+    "name": "Theorem 3.2"
+  },
+  "thm:resolution": {
+    "page": 11,
+    "name": "Theorem 3.3"
+  }
+}

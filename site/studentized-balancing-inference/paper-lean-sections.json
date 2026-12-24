@@ -1,0 +1,411 @@
+[
+  {
+    "file": "studentized-balancing-inference-paper-lean/studentized-balancing-inference-p3.html",
+    "width": 800,
+    "height": 228,
+    "page": 3,
+    "target": "studentized-balancing-inference",
+    "entries": [
+      {
+        "target": "studentized-balancing-inference",
+        "label": "eq:one-step"
+      }
+    ]
+  },
+  {
+    "file": "studentized-balancing-inference-paper-lean/studentized-balancing-inference-p7.html",
+    "width": 800,
+    "height": 168,
+    "page": 7,
+    "target": "studentized-balancing-inference",
+    "entries": [
+      {
+        "target": "studentized-balancing-inference",
+        "label": "prop:duality"
+      }
+    ]
+  },
+  {
+    "file": "studentized-balancing-inference-paper-lean/studentized-balancing-inference-p14.html",
+    "width": 800,
+    "height": 132,
+    "page": 14,
+    "target": "studentized-balancing-inference",
+    "entries": [
+      {
+        "target": "studentized-balancing-inference",
+        "label": "eq:variance-estimate"
+      }
+    ]
+  },
+  {
+    "file": "studentized-balancing-inference-paper-lean/studentized-balancing-inference-p16.html",
+    "width": 800,
+    "height": 10188,
+    "page": 16,
+    "target": "studentized-balancing-inference",
+    "entries": [
+      {
+        "target": "studentized-balancing-inference",
+        "label": "thm:main-clt"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:Bregman.CLT.studentized_statement"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lem:variance-equiv"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:Bregman.CLT.kl_variance"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "cond:an-inf-weights"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "cond:variance-equiv"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "eq:gamma-sq-ftc"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "eq:variance-equiv-bound"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "eq:kl-tail-split"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lem:variance-equiv-l2"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:Bregman.CLT.empirical_transfer"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "thm:asymptotic-normality"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:Bregman.CLT.shifted_normality"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "cond:linearization"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "cond:an-balance"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "cond:stability"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lem:hall-heyde"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "eq:uniform-integrability"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "eq:design-row-lindeberg"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "eq:an-leading"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "prop:variance-consistency"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:Bregman.CLT.variance_statement"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "cond:coherence"
+      }
+    ]
+  },
+  {
+    "file": "studentized-balancing-inference-paper-lean/studentized-balancing-inference-p19.html",
+    "width": 800,
+    "height": 252,
+    "page": 19,
+    "target": "studentized-balancing-inference",
+    "entries": [
+      {
+        "target": "studentized-balancing-inference",
+        "label": "cor:baseline-recipe"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "eq:decomposition"
+      }
+    ]
+  },
+  {
+    "file": "studentized-balancing-inference-paper-lean/studentized-balancing-inference-p25.html",
+    "width": 800,
+    "height": 132,
+    "page": 25,
+    "target": "studentized-balancing-inference",
+    "entries": [
+      {
+        "target": "studentized-balancing-inference",
+        "label": "eq:regression-outcome"
+      }
+    ]
+  },
+  {
+    "file": "studentized-balancing-inference-paper-lean/studentized-balancing-inference-p26.html",
+    "width": 800,
+    "height": 1760,
+    "page": 26,
+    "target": "studentized-balancing-inference",
+    "entries": [
+      {
+        "target": "studentized-balancing-inference",
+        "label": "cor:regression"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lem:gram"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:Studentized.Reader.curvature"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "cor:efficient-variance"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "eq:row-mean-homogeneity"
+      }
+    ]
+  },
+  {
+    "file": "studentized-balancing-inference-paper-lean/studentized-balancing-inference-p27.html",
+    "width": 800,
+    "height": 396,
+    "page": 27,
+    "target": "studentized-balancing-inference",
+    "entries": [
+      {
+        "target": "studentized-balancing-inference",
+        "label": "thm:jackknife-two-half"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "rem:en-divergence"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "eq:cubic-shift"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "eq:regularized-influence"
+      }
+    ]
+  },
+  {
+    "file": "studentized-balancing-inference-paper-lean/studentized-balancing-inference-preamble.html",
+    "width": 800,
+    "height": 13748,
+    "page": null,
+    "target": "studentized-balancing-inference",
+    "entries": [
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:Bregman.CLT.empirical_l2"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:Bregman.CLT.reverseKL"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:Bregman.CLT.klTail"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:Bregman.CLT.reverseKL_tail_split"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:Bregman.CLT.klRow"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:Bregman.CLT.klTight"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:Bregman.CLT.reverseKL_variance"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:Bregman.CLT.shifted_clt"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:Bregman.CLT.studentized"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:Bregman.CLT.variance_assembled"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:Fin"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:id"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:Max.max"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:Nat"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:LinearMap.range"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:Real.exp"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:InnerProductSpace"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:ContinuousLinearMap.IsPositive"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:NormedAddCommGroup"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:Real.sqrt"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:Complex"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:Real"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:Module.rank"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:borel"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:MeasureTheory.Measure.pi"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:MeasureTheory.TendstoInDistribution"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:MeasureTheory.Integrable"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:MeasureTheory.MemLp"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:MeasureTheory.AEStronglyMeasurable"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:Measurable"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:MeasurableSpace"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:AEMeasurable"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:MeasureTheory.Measure"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:MeasureTheory.Measure.real"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:MeasureTheory.IsProbabilityMeasure"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:Filter.atTop"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:Filter.Tendsto"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:ProbabilityTheory.gaussianReal"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:ProbabilityTheory.iIndepFun"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:ProbabilityTheory.IsMarkovKernel"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:ProbabilityTheory.Kernel"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:ProbabilityTheory.variance"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:TopologicalSpace.SeparableSpace"
+      },
+      {
+        "target": "studentized-balancing-inference",
+        "label": "lean:CompleteSpace"
+      }
+    ]
+  }
+]

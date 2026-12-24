@@ -1,0 +1,844 @@
+{
+  "version": 1,
+  "kind": "tlda-document",
+  "pages": [
+    {
+      "file": "coupled-phase-bandits-page-1.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc8",
+          0.8425984954873547,
+          0.7789747573102873
+        ]
+      ]
+    },
+    {
+      "file": "coupled-phase-bandits-page-2.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc16",
+          0.7423093528069362,
+          0.8329394044563055
+        ],
+        [
+          "loc4",
+          0.33278535773718887,
+          0.8329394044563055
+        ]
+      ]
+    },
+    {
+      "file": "coupled-phase-bandits-page-3.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "coupled-phase-bandits-page-4.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc44",
+          0.5513295524157772,
+          0.8286679397559082
+        ],
+        [
+          "loc45",
+          0.6639154124231744,
+          0.8286679397559082
+        ],
+        [
+          "loc46",
+          0.763276524788845,
+          0.8286679397559082
+        ],
+        [
+          "loc47",
+          0.8110947072107917,
+          0.8286679397559082
+        ]
+      ]
+    },
+    {
+      "file": "coupled-phase-bandits-page-5.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc21",
+          0.6775037964331289,
+          0.8294330912807207
+        ],
+        [
+          "loc53",
+          0.8525871319771102,
+          0.8294330912807207
+        ],
+        [
+          "loc49",
+          0.26190025583207394,
+          0.8294330912807207
+        ]
+      ]
+    },
+    {
+      "file": "coupled-phase-bandits-page-6.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc62",
+          0.8629431927139292,
+          0.832531576168328
+        ],
+        [
+          "loc56",
+          0.19513270448399878,
+          0.832531576168328
+        ],
+        [
+          "loc58",
+          0.3998699545438125,
+          0.832531576168328
+        ],
+        [
+          "loc60",
+          0.4883320768728798,
+          0.832531576168328
+        ],
+        [
+          "loc61",
+          0.6952891501930448,
+          0.832531576168328
+        ]
+      ]
+    },
+    {
+      "file": "coupled-phase-bandits-page-7.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc18",
+          0.8978876375995913,
+          0.8286679397559082
+        ],
+        [
+          "loc69",
+          0.8330618792053267,
+          0.8286679397559082
+        ],
+        [
+          "loc66",
+          0.539873744190325,
+          0.8286679397559082
+        ]
+      ]
+    },
+    {
+      "file": "coupled-phase-bandits-page-8.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc14",
+          0.6045063207639687,
+          0.8294330912807207
+        ]
+      ]
+    },
+    {
+      "file": "coupled-phase-bandits-page-9.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc85",
+          0.7983623838177069,
+          0.832303040811907
+        ],
+        [
+          "loc77",
+          0.13633181990317955,
+          0.832303040811907
+        ],
+        [
+          "loc84",
+          0.6806161702098001,
+          0.832303040811907
+        ]
+      ]
+    },
+    {
+      "file": "coupled-phase-bandits-page-10.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc22",
+          0.3067979836716917,
+          0.8310896569582027
+        ],
+        [
+          "loc24",
+          0.5582803100792968,
+          0.8310896569582027
+        ],
+        [
+          "loc90",
+          0.4419217227515369,
+          0.8310896569582027
+        ]
+      ]
+    },
+    {
+      "file": "coupled-phase-bandits-page-11.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc25",
+          0.6726565741497043,
+          0.8294330912807207
+        ],
+        [
+          "loc23",
+          0.442357328817643,
+          0.8294330912807207
+        ],
+        [
+          "loc93",
+          0.2890328319322327,
+          0.8294330912807207
+        ],
+        [
+          "loc92",
+          0.20129558334969172,
+          0.8294330912807207
+        ]
+      ]
+    },
+    {
+      "file": "coupled-phase-bandits-page-12.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc96",
+          0.3416262669397256,
+          0.8329394044563055
+        ]
+      ]
+    },
+    {
+      "file": "coupled-phase-bandits-page-13.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc98",
+          0.10427929424595068,
+          0.8203598588429275
+        ]
+      ]
+    },
+    {
+      "file": "coupled-phase-bandits-page-14.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc101",
+          0.5359179360595698,
+          0.8329394044563055
+        ]
+      ]
+    },
+    {
+      "file": "coupled-phase-bandits-page-15.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "coupled-phase-bandits-page-16.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc105",
+          0.4189949547852898,
+          0.7790896563016371
+        ],
+        [
+          "loc106",
+          0.6363005130846024,
+          0.7790896563016371
+        ]
+      ]
+    },
+    {
+      "file": "coupled-phase-bandits-page-17.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc103",
+          0.09924243812174795,
+          0.8316818286828513
+        ]
+      ]
+    },
+    {
+      "file": "coupled-phase-bandits-page-18.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc59",
+          0.1707296738728494,
+          0.8310896569582027
+        ]
+      ]
+    },
+    {
+      "file": "coupled-phase-bandits-page-19.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc122",
+          0.14444520384400508,
+          0.832531576168328
+        ]
+      ]
+    },
+    {
+      "file": "coupled-phase-bandits-page-20.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc67",
+          0.2913548016585202,
+          0.829584606434149
+        ]
+      ]
+    },
+    {
+      "file": "coupled-phase-bandits-page-21.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc78",
+          0.4782853595743101,
+          0.8286679397559082
+        ]
+      ]
+    },
+    {
+      "file": "coupled-phase-bandits-page-22.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "coupled-phase-bandits-page-23.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "coupled-phase-bandits-page-24.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc144",
+          0.8525517784413104,
+          0.8316818286828513
+        ],
+        [
+          "loc137",
+          0.09924243812174795,
+          0.8316818286828513
+        ],
+        [
+          "loc141",
+          0.5780088456819299,
+          0.8316818286828513
+        ]
+      ]
+    },
+    {
+      "file": "coupled-phase-bandits-page-25.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc149",
+          0.589935613509288,
+          0.8305858690730539
+        ],
+        [
+          "loc148",
+          0.5220972288143589,
+          0.8305858690730539
+        ],
+        [
+          "loc147",
+          0.3915328332264246,
+          0.8305858690730539
+        ],
+        [
+          "loc146",
+          0.16611919401665648,
+          0.8305858690730539
+        ]
+      ]
+    },
+    {
+      "file": "coupled-phase-bandits-page-26.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc153",
+          0.30245833715225173,
+          0.8286679397559082
+        ]
+      ]
+    },
+    {
+      "file": "coupled-phase-bandits-page-27.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "coupled-phase-bandits-page-28.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc159",
+          0.766834605641851,
+          0.8310896569582027
+        ]
+      ]
+    },
+    {
+      "file": "coupled-phase-bandits-page-29.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "coupled-phase-bandits-page-30.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc162",
+          0.3288914182940835,
+          0.8316477377733299
+        ]
+      ]
+    },
+    {
+      "file": "coupled-phase-bandits-page-31.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "coupled-phase-bandits-page-32.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "coupled-phase-bandits-page-33.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "coupled-phase-bandits-page-34.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "coupled-phase-bandits-page-35.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "coupled-phase-bandits-page-36.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "coupled-phase-bandits-page-37.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "coupled-phase-bandits-page-38.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc73",
+          0.5009078346074222,
+          0.8309772832194101
+        ]
+      ]
+    },
+    {
+      "file": "coupled-phase-bandits-page-39.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc174",
+          0.44672727836776865,
+          0.8286679397559082
+        ]
+      ]
+    },
+    {
+      "file": "coupled-phase-bandits-page-40.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "coupled-phase-bandits-page-41.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc40",
+          0.5569356130926214,
+          0.8294330912807207
+        ],
+        [
+          "loc12",
+          0.260823235616455,
+          0.8294330912807207
+        ],
+        [
+          "loc7",
+          0.36900379253792664,
+          0.8294330912807207
+        ],
+        [
+          "loc33",
+          0.8530467279425092,
+          0.8294330912807207
+        ],
+        [
+          "loc5",
+          0.790402787757611,
+          0.8294330912807207
+        ],
+        [
+          "loc27",
+          0.49429167290772313,
+          0.8294330912807207
+        ],
+        [
+          "loc38",
+          0.6195795532775196,
+          0.8294330912807207
+        ],
+        [
+          "loc65",
+          0.32346717580135326,
+          0.8294330912807207
+        ],
+        [
+          "loc112",
+          0.4316477327228249,
+          0.8294330912807207
+        ],
+        [
+          "loc116",
+          0.6822234934624178,
+          0.8294330912807207
+        ],
+        [
+          "loc117",
+          0.7277588475727127,
+          0.8294330912807207
+        ]
+      ]
+    },
+    {
+      "file": "coupled-phase-bandits-page-42.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc82",
+          0.7990138989774481,
+          0.8286679397559082
+        ],
+        [
+          "loc30",
+          0.2552941951426035,
+          0.8286679397559082
+        ],
+        [
+          "loc31",
+          0.31650884238016214,
+          0.8286679397559082
+        ],
+        [
+          "loc28",
+          0.4659393998224672,
+          0.8286679397559082
+        ],
+        [
+          "loc32",
+          0.4218320760332333,
+          0.8286679397559082
+        ],
+        [
+          "loc34",
+          0.5883686942975845,
+          0.8286679397559082
+        ],
+        [
+          "loc37",
+          0.09597185727237192,
+          0.8286679397559082
+        ],
+        [
+          "loc39",
+          0.16707916877625215,
+          0.8286679397559082
+        ],
+        [
+          "loc41",
+          0.632477280713097,
+          0.8286679397559082
+        ],
+        [
+          "loc13",
+          0.360616166169396,
+          0.8286679397559082
+        ],
+        [
+          "loc81",
+          0.843121222766682,
+          0.8286679397559082
+        ],
+        [
+          "loc80",
+          0.7206919282915647,
+          0.8286679397559082
+        ],
+        [
+          "loc17",
+          0.12297171872439037,
+          0.8286679397559082
+        ],
+        [
+          "loc94",
+          0.5271540470600258,
+          0.8286679397559082
+        ],
+        [
+          "loc11",
+          0.6765846045023308,
+          0.8286679397559082
+        ],
+        [
+          "loc118",
+          0.21118674509074176,
+          0.8286679397559082
+        ]
+      ]
+    },
+    {
+      "file": "coupled-phase-bandits-page-43.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc131",
+          0.2952247512023327,
+          0.8286679397559082
+        ],
+        [
+          "loc6",
+          0.4660492483087026,
+          0.8286679397559082
+        ],
+        [
+          "loc113",
+          0.09597185727237192,
+          0.8286679397559082
+        ],
+        [
+          "loc29",
+          0.5913371286784991,
+          0.8286679397559082
+        ],
+        [
+          "loc35",
+          0.24968813446575924,
+          0.8286679397559082
+        ],
+        [
+          "loc10",
+          0.3407613679389062,
+          0.8286679397559082
+        ],
+        [
+          "loc169",
+          0.14150820885742688,
+          0.8286679397559082
+        ],
+        [
+          "loc111",
+          0.4034053081238044,
+          0.8286679397559082
+        ],
+        [
+          "loc114",
+          0.5458005119419257,
+          0.8286679397559082
+        ],
+        [
+          "loc115",
+          0.18704457306874459,
+          0.8286679397559082
+        ]
+      ]
+    }
+  ],
+  "view": {
+    "kind": "svg-pages"
+  },
+  "contents": [
+    {
+      "title": "Introduction",
+      "level": "section",
+      "page": 1,
+      "y": 345.2
+    },
+    {
+      "title": "Coupled-Phase Retrospective Balancing",
+      "level": "section",
+      "page": 4,
+      "y": 215.3
+    },
+    {
+      "title": "Coupled-phase estimators and the effect of one pull",
+      "level": "subsection",
+      "page": 4,
+      "y": 377.9
+    },
+    {
+      "title": "Realized-weight studentization and calibration near ties",
+      "level": "subsection",
+      "page": 6,
+      "y": 489.8
+    },
+    {
+      "title": "How bandit exploration breaks ordinary ridge on uniform covariates",
+      "level": "subsection",
+      "page": 7,
+      "y": 543.1
+    },
+    {
+      "title": "Rate-Free Donsker Pooling and Super-Donsker Efficiency",
+      "level": "section",
+      "page": 8,
+      "y": 319.8
+    },
+    {
+      "title": "Rate-free linearization for Donsker working regressions",
+      "level": "subsection",
+      "page": 8,
+      "y": 344.7
+    },
+    {
+      "title": "Super-Donsker efficiency of coupled-phase retrospective balancing",
+      "level": "subsection",
+      "page": 9,
+      "y": 221.3
+    },
+    {
+      "title": "Monte Carlo Experiments",
+      "level": "section",
+      "page": 11,
+      "y": 478.3
+    },
+    {
+      "title": "Discussion",
+      "level": "section",
+      "page": 17,
+      "y": 17.6
+    },
+    {
+      "title": "The ridge update and localized calibration",
+      "level": "section",
+      "page": 18,
+      "y": 79.3
+    },
+    {
+      "title": "Algebra of the coupled scores",
+      "level": "subsection",
+      "page": 18,
+      "y": 104.2
+    },
+    {
+      "title": "Coverage of the ideal inversion",
+      "level": "subsection",
+      "page": 20,
+      "y": 17.6
+    },
+    {
+      "title": "Gaussian batch simulation in Experiment 3",
+      "level": "subsection",
+      "page": 20,
+      "y": 171.2
+    },
+    {
+      "title": "Proof of Theorem 4",
+      "level": "section",
+      "page": 21,
+      "y": 297.1
+    },
+    {
+      "title": "Proofs for batched policies",
+      "level": "section",
+      "page": 24,
+      "y": 17.6
+    },
+    {
+      "title": "Reduction lemmas",
+      "level": "subsection",
+      "page": 24,
+      "y": 350.8
+    },
+    {
+      "title": "Proofs of the main results",
+      "level": "subsection",
+      "page": 26,
+      "y": 444.5
+    },
+    {
+      "title": "Proofs of the super-Donsker lemmas",
+      "level": "subsection",
+      "page": 34,
+      "y": 17.6
+    },
+    {
+      "title": "Proof of Proposition 3",
+      "level": "section",
+      "page": 38,
+      "y": 341.8
+    }
+  ]
+}

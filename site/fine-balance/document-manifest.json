@@ -1,0 +1,360 @@
+{
+  "version": 1,
+  "kind": "tlda-document",
+  "pages": [
+    {
+      "file": "spinoff1-page-1.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "spinoff1-page-2.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc14",
+          0.8670088493309198,
+          0.8157121315115168
+        ],
+        [
+          "loc9",
+          0.30085353915219115,
+          0.8157121315115168
+        ],
+        [
+          "loc7",
+          0.10909065794306386,
+          0.8157121315115168
+        ],
+        [
+          "loc13",
+          0.6734343519373024,
+          0.8157121315115168
+        ]
+      ]
+    },
+    {
+      "file": "spinoff1-page-3.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "spinoff1-page-4.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc21",
+          0.8550593542305474,
+          0.8157121315115168
+        ]
+      ]
+    },
+    {
+      "file": "spinoff1-page-5.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc17",
+          0.48388258186720434,
+          0.8157121315115168
+        ],
+        [
+          "loc25",
+          0.33674621637305824,
+          0.8157121315115168
+        ]
+      ]
+    },
+    {
+      "file": "spinoff1-page-6.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc31",
+          0.8669368796330414,
+          0.8157121315115168
+        ]
+      ]
+    },
+    {
+      "file": "spinoff1-page-7.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc19",
+          0.16129659294566404,
+          0.759803039896503
+        ]
+      ]
+    },
+    {
+      "file": "spinoff1-page-8.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc36",
+          0.2680328316670812,
+          0.8195555659034793
+        ],
+        [
+          "loc39",
+          0.7179394030042853,
+          0.8195555659034793
+        ],
+        [
+          "loc37",
+          0.7879482422720737,
+          0.8195555659034793
+        ],
+        [
+          "loc38",
+          0.6265391493249892,
+          0.8195555659034793
+        ]
+      ]
+    },
+    {
+      "file": "spinoff1-page-9.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc42",
+          0.5873080882235869,
+          0.817215919409292
+        ],
+        [
+          "loc41",
+          0.5493649059263245,
+          0.817215919409292
+        ],
+        [
+          "loc44",
+          0.7273800596891422,
+          0.817215919409292
+        ]
+      ]
+    },
+    {
+      "file": "spinoff1-page-10.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc43",
+          0.10154318310029271,
+          0.8195555659034793
+        ]
+      ]
+    },
+    {
+      "file": "spinoff1-page-11.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "spinoff1-page-12.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc53",
+          0.10154318310029271,
+          0.8195555659034793
+        ]
+      ]
+    },
+    {
+      "file": "spinoff1-page-13.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc57",
+          0.10154318310029271,
+          0.8195555659034793
+        ]
+      ]
+    },
+    {
+      "file": "spinoff1-page-14.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "spinoff1-page-15.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc61",
+          0.17744911840213531,
+          0.743650261914776
+        ]
+      ]
+    },
+    {
+      "file": "spinoff1-page-16.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "spinoff1-page-17.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc24",
+          0.10909065794306386,
+          0.8195555659034793
+        ],
+        [
+          "loc50",
+          0.3623989944747347,
+          0.8195555659034793
+        ],
+        [
+          "loc45",
+          0.7472222316568463,
+          0.8195555659034793
+        ],
+        [
+          "loc49",
+          0.4061212172490053,
+          0.8195555659034793
+        ]
+      ]
+    },
+    {
+      "file": "spinoff1-page-18.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc73",
+          0.6339255130546151,
+          0.817215919409292
+        ]
+      ]
+    }
+  ],
+  "view": {
+    "kind": "svg-pages"
+  },
+  "contents": [
+    {
+      "title": "Introduction",
+      "level": "section",
+      "page": 1,
+      "y": 423.7
+    },
+    {
+      "title": "Estimation by weighting",
+      "level": "subsection",
+      "page": 1,
+      "y": 447.6
+    },
+    {
+      "title": "Example: Estimating a Treatment-Specific Mean",
+      "level": "subsubsection",
+      "page": 2,
+      "y": 24.5
+    },
+    {
+      "title": "Example: Average Treatment Effect in One Piece",
+      "level": "subsubsection",
+      "page": 2,
+      "y": 177
+    },
+    {
+      "title": "Estimating Riesz representers",
+      "level": "subsection",
+      "page": 2,
+      "y": 366
+    },
+    {
+      "title": "Equivariance and fine balance",
+      "level": "section",
+      "page": 3,
+      "y": 105.5
+    },
+    {
+      "title": "The statistical cost of the kernel",
+      "level": "section",
+      "page": 8,
+      "y": 24.362422
+    },
+    {
+      "title": "A sequence model for the cost of exact balance",
+      "level": "subsection",
+      "page": 8,
+      "y": 86.3
+    },
+    {
+      "title": "Polynomial kernels in the Gaussian Sobolev space",
+      "level": "subsection",
+      "page": 9,
+      "y": 517.5
+    },
+    {
+      "title": "How many directions can you afford?",
+      "level": "subsection",
+      "page": 11,
+      "y": 172.4
+    },
+    {
+      "title": "Illustration: Smoking and birthweight",
+      "level": "section",
+      "page": 12,
+      "y": 420.6
+    },
+    {
+      "title": "Simulation: the payoff of kernel flexibility",
+      "level": "section",
+      "page": 13,
+      "y": 494.1
+    },
+    {
+      "title": "Reading the figure",
+      "level": "subsection",
+      "page": 14,
+      "y": 124.4
+    },
+    {
+      "title": "Discussion",
+      "level": "section",
+      "page": 16,
+      "y": 24.362422
+    },
+    {
+      "title": "Equivariance of one-step estimators",
+      "level": "section",
+      "page": 17,
+      "y": 24.5
+    },
+    {
+      "title": "Alignment robustness across covariate distributions",
+      "level": "section",
+      "page": 17,
+      "y": 231.9
+    },
+    {
+      "title": "The Gaussian Sobolev eigenbasis",
+      "level": "section",
+      "page": 17,
+      "y": 536.9
+    },
+    {
+      "title": "The periodic Sobolev eigenbasis",
+      "level": "subsection",
+      "page": 18,
+      "y": 443.7
+    }
+  ]
+}

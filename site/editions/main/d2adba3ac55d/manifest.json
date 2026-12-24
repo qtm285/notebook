@@ -1,0 +1,25 @@
+{
+  "documents": {
+    "balancing-act": {
+      "pages": 48,
+      "name": "balancing-act",
+      "title": "The Balancing Act in Causal Inference, Part I: Weighting",
+      "format": "svg",
+      "sourceFormat": "tex",
+      "renderer": "latex",
+      "documentFormat": "paged",
+      "targets": [
+        {
+          "texBase": "main",
+          "pages": 23
+        },
+        {
+          "texBase": "supplement",
+          "pages": 25
+        }
+      ],
+      "sourceRevision": "d2adba3ac55d86435f16eada01b1692f84a21511",
+      "leanSections": "paper-lean-sections.json"
+    }
+  }
+}

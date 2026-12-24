@@ -1,0 +1,21 @@
+{
+  "documents": {
+    "riesz-sharp-radius": {
+      "pages": 37,
+      "name": "riesz-sharp-radius",
+      "title": "A Trivial Generalization of Chatterjee’s Offset Method and Its Nontrivial Consequences",
+      "format": "svg",
+      "sourceFormat": "tex",
+      "renderer": "latex",
+      "documentFormat": "paged",
+      "targets": [
+        {
+          "texBase": "main",
+          "pages": 37
+        }
+      ],
+      "sourceRevision": "fa1bae3ca462907da75f5aae25911d4013c1f0fa",
+      "leanSections": "paper-lean-sections.json"
+    }
+  }
+}

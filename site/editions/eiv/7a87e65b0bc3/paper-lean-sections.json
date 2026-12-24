@@ -1,0 +1,1555 @@
+[
+  {
+    "file": "least-squares-paper-lean/least-squares-p6.html",
+    "width": 800,
+    "height": 228,
+    "page": 6,
+    "target": "least-squares",
+    "entries": [
+      {
+        "target": "least-squares",
+        "label": "eq:sc-synthdid-model"
+      },
+      {
+        "target": "least-squares",
+        "label": "eq:sc-weights"
+      }
+    ]
+  },
+  {
+    "file": "least-squares-paper-lean/least-squares-p7.html",
+    "width": 800,
+    "height": 744,
+    "page": 7,
+    "target": "least-squares",
+    "entries": [
+      {
+        "target": "least-squares",
+        "label": "setting:sc"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.SettingSC"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.SettingSC.commonRegime"
+      }
+    ]
+  },
+  {
+    "file": "least-squares-paper-lean/least-squares-p8.html",
+    "width": 800,
+    "height": 9088,
+    "page": 8,
+    "target": "least-squares",
+    "entries": [
+      {
+        "target": "least-squares",
+        "label": "eq:strong-factor-parameters"
+      },
+      {
+        "target": "least-squares",
+        "label": "assu:simple-sc"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.AssumptionSimpleSC"
+      },
+      {
+        "target": "least-squares",
+        "label": "eq:no-run-up"
+      },
+      {
+        "target": "least-squares",
+        "label": "theorem:summary-strong-factors"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.DaSq_le_strongFactors"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Da_lesssim_of_strongFactors"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.statementA"
+      },
+      {
+        "target": "least-squares",
+        "label": "theorem:summary-typicality"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.statementC"
+      },
+      {
+        "target": "least-squares",
+        "label": "assu:general-sc"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.AssumptionGeneralSC"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.AssumptionGeneralSC.approxLowRank"
+      },
+      {
+        "target": "least-squares",
+        "label": "eq:intro-typicality"
+      },
+      {
+        "target": "least-squares",
+        "label": "eq:intro-linearity"
+      },
+      {
+        "target": "least-squares",
+        "label": "eq:approx-low-rank"
+      },
+      {
+        "target": "least-squares",
+        "label": "prop:decoupling-krylov-relaxed"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.statementRelaxed"
+      },
+      {
+        "target": "least-squares",
+        "label": "eq:dof-scale"
+      },
+      {
+        "target": "least-squares",
+        "label": "lem:step2-l2"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Rate.stepTwoL2OfRateTail"
+      },
+      {
+        "target": "least-squares",
+        "label": "eq:step2-l2-main"
+      },
+      {
+        "target": "least-squares",
+        "label": "lem:simplex-rate"
+      },
+      {
+        "target": "least-squares",
+        "label": "theorem:rate-general"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Rate.rateGeneralDeterministic"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Rate.theoremRateGeneral"
+      },
+      {
+        "target": "least-squares",
+        "label": "lem:global-trace"
+      },
+      {
+        "target": "least-squares",
+        "label": "lem:stein-identities"
+      },
+      {
+        "target": "least-squares",
+        "label": "lem:stampacchia"
+      },
+      {
+        "target": "least-squares",
+        "label": "lem:hanson-wright-gauss"
+      },
+      {
+        "target": "least-squares",
+        "label": "eq:global-trace-weighted"
+      },
+      {
+        "target": "least-squares",
+        "label": "lem:gaussian-poincare-lip"
+      },
+      {
+        "target": "least-squares",
+        "label": "eq:global-trace-unweighted"
+      },
+      {
+        "target": "least-squares",
+        "label": "eq:krylov-recursion"
+      },
+      {
+        "target": "least-squares",
+        "label": "eq:psicol-norm-bound"
+      },
+      {
+        "target": "least-squares",
+        "label": "eq:t1-l2-bound"
+      },
+      {
+        "target": "least-squares",
+        "label": "lem:krylov-span"
+      },
+      {
+        "target": "least-squares",
+        "label": "eq:unrolled-krylov"
+      },
+      {
+        "target": "least-squares",
+        "label": "lem:signal-direction"
+      },
+      {
+        "target": "least-squares",
+        "label": "lem:post-noise"
+      },
+      {
+        "target": "least-squares",
+        "label": "thm:decoupling-krylov"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.statementB"
+      },
+      {
+        "target": "least-squares",
+        "label": "eq:sc-dev-3term"
+      },
+      {
+        "target": "least-squares",
+        "label": "eq:inference-prediction-transfer"
+      },
+      {
+        "target": "least-squares",
+        "label": "proposition:sc-strong-factors-bias"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.strongFactorBias"
+      },
+      {
+        "target": "least-squares",
+        "label": "lemma:ridge-approx"
+      }
+    ]
+  },
+  {
+    "file": "least-squares-paper-lean/least-squares-p13.html",
+    "width": 800,
+    "height": 132,
+    "page": 13,
+    "target": "least-squares",
+    "entries": [
+      {
+        "target": "least-squares",
+        "label": "eq:krylov-typicality"
+      }
+    ]
+  },
+  {
+    "file": "least-squares-paper-lean/least-squares-p15.html",
+    "width": 800,
+    "height": 6516,
+    "page": 15,
+    "target": "least-squares",
+    "entries": [
+      {
+        "target": "least-squares",
+        "label": "thm:qp-coupling"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.qpCoupling"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.qpCouplingLocalized"
+      },
+      {
+        "target": "least-squares",
+        "label": "lem:qp-score"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.steinW1Chi2Bound"
+      },
+      {
+        "target": "least-squares",
+        "label": "lem:stein-sum"
+      },
+      {
+        "target": "least-squares",
+        "label": "lem:stein-w1"
+      },
+      {
+        "target": "least-squares",
+        "label": "lem:quantile-coupling"
+      },
+      {
+        "target": "least-squares",
+        "label": "eq:hessian-rel-rate"
+      },
+      {
+        "target": "least-squares",
+        "label": "eq:qp-coupling-bound"
+      },
+      {
+        "target": "least-squares",
+        "label": "eq:localized-hessian-sup"
+      },
+      {
+        "target": "least-squares",
+        "label": "eq:qp-coupling-bound-highdim"
+      }
+    ]
+  },
+  {
+    "file": "least-squares-paper-lean/least-squares-p25.html",
+    "width": 800,
+    "height": 780,
+    "page": 25,
+    "target": "least-squares",
+    "entries": [
+      {
+        "target": "least-squares",
+        "label": "theorem:rate-simplified"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Rate.satisfiesFPOfSimplified"
+      }
+    ]
+  },
+  {
+    "file": "least-squares-paper-lean/least-squares-p38.html",
+    "width": 800,
+    "height": 168,
+    "page": 38,
+    "target": "least-squares",
+    "entries": [
+      {
+        "target": "least-squares",
+        "label": "lem:ard-facts"
+      }
+    ]
+  },
+  {
+    "file": "least-squares-paper-lean/least-squares-p49.html",
+    "width": 800,
+    "height": 192,
+    "page": 49,
+    "target": "least-squares",
+    "entries": [
+      {
+        "target": "least-squares",
+        "label": "lem:ard-krylov-tail"
+      }
+    ]
+  },
+  {
+    "file": "least-squares-paper-lean/least-squares-p51.html",
+    "width": 800,
+    "height": 992,
+    "page": 51,
+    "target": "least-squares",
+    "entries": [
+      {
+        "target": "least-squares",
+        "label": "lem:oracle-pvalue-transfer"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.oraclePValueTransfer"
+      }
+    ]
+  },
+  {
+    "file": "least-squares-paper-lean/least-squares-p53.html",
+    "width": 800,
+    "height": 2836,
+    "page": 53,
+    "target": "least-squares",
+    "entries": [
+      {
+        "target": "least-squares",
+        "label": "prop:cwz-conformal"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.cwzConformalPrefit"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.cwzConformalAugmented"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.cwzConformalCalibration"
+      }
+    ]
+  },
+  {
+    "file": "least-squares-paper-lean/least-squares-p56.html",
+    "width": 800,
+    "height": 1444,
+    "page": 56,
+    "target": "least-squares",
+    "entries": [
+      {
+        "target": "least-squares",
+        "label": "prop:cwz-ttest"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.cwzTTest"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.cwzTTestNullLimit"
+      }
+    ]
+  },
+  {
+    "file": "least-squares-paper-lean/least-squares-p58.html",
+    "width": 800,
+    "height": 1832,
+    "page": 58,
+    "target": "least-squares",
+    "entries": [
+      {
+        "target": "least-squares",
+        "label": "prop:adh-permutation"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.adhPermutationRaw"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.adhPermutationRMSPE"
+      }
+    ]
+  },
+  {
+    "file": "least-squares-paper-lean/least-squares-p71.html",
+    "width": 800,
+    "height": 9124,
+    "page": 71,
+    "target": "least-squares",
+    "entries": [
+      {
+        "target": "least-squares",
+        "label": "cor:cft-eiv"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.cftSignal"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.cftJoint"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.cftIndependent"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.cftSignalLocalized"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.cftJointLocalized"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.cftIndependentLocalized"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.cftSmoothedCoverage"
+      }
+    ]
+  },
+  {
+    "file": "least-squares-paper-lean/least-squares-p79.html",
+    "width": 800,
+    "height": 1920,
+    "page": 79,
+    "target": "least-squares",
+    "entries": [
+      {
+        "target": "least-squares",
+        "label": "prop:cft-feasible"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.screenedCFTNesting"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.kktSlackLip"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.kktSandwichTheorem"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.kktBoundarySuperefficiency"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.screenedRayShrinkage"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.screenedSimultaneousCoverage"
+      }
+    ]
+  },
+  {
+    "file": "least-squares-paper-lean/least-squares-p107.html",
+    "width": 800,
+    "height": 2936,
+    "page": 107,
+    "target": "least-squares",
+    "entries": [
+      {
+        "target": "least-squares",
+        "label": "cor:norm-of-sum-bound"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Rate.corNormOfSumBound"
+      },
+      {
+        "target": "least-squares",
+        "label": "lemm:weighted-inner-product-bound"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Rate.lemmWeightedInnerProductBound"
+      }
+    ]
+  },
+  {
+    "file": "least-squares-paper-lean/least-squares-p108.html",
+    "width": 800,
+    "height": 2240,
+    "page": 108,
+    "target": "least-squares",
+    "entries": [
+      {
+        "target": "least-squares",
+        "label": "lemm:decoupling-quadratic"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Rate.lemmDecouplingQuadratic"
+      }
+    ]
+  },
+  {
+    "file": "least-squares-paper-lean/least-squares-preamble.html",
+    "width": 800,
+    "height": 61860,
+    "page": null,
+    "target": "least-squares",
+    "entries": [
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.SCSeq.στ_pos_of_regime"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.SCSeq.δ"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.SCSeq.Δr"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.SCSeq.scale"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.SCSeq.scaleR"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.SCSeq.WeightsMeasurable"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.SCSeq.StepTwoL2"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.LowRank.IsRankApprox"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.V"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.op"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.simplex"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.IsSCMin"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.SCData"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.SCData.σ2sq"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.SCData.L"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.SCData.ψ"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.SCData.σψsq"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.SCData.IsOracle"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.SCData.peffInv"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.SCData.DaSq"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.unitMap"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.unitLaw"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.treatedLaw"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.noiseLaw"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.NoiseVal"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.NoiseVal.eps"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.NoiseVal.epse"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.NoiseVal.nu"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.NoiseVal.nue"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.NoiseVal.X"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.NoiseVal.y"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.NoiseVal.τhat"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.gaussianPoincareDischarge"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.GaussianPoincarePremise"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.SCSeq"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.SCSeq.στ"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.SCSeq.peff"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.SCSeq.IsLittleOP"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.SCSeq.CommonRegime"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.SCSeq.RateCondition"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.SCSeq.sigTail"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.SCSeq.κbarR"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.SCSeq.RankApproxSeq"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.SCSeq.ApproxLowRank"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.SCSeq.KrylovTypicalSeqK"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.SCSeq.KrylovTypicalLevel"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.SCSeq.depTerm"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.SCSeq.remainder"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.SCSeq.standardized"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.SCSeq.ExpansionAndCLT"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.companion"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.maCoef"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.arAutocov"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.CausalAR"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.recipRootMax"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.ARCovariances"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.FullSignal"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.factorStrengthSq"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.relPostSizeSq"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.StrongFactorBiasPremise"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.scLoss"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Spec"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Spec.trace_bounds"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.sqrtSig"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.cHW"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.factorStrengthSq_nonneg"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.relPostSizeSq_nonneg'"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.ae_inner_sq_le"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.DaSq_le_of_inner"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.ExpectedNearTies"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.near_tie_probability"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.cdfOf"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.quantileOf"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.oracleUpper"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.oracleLower"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.padUpper"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.padLower"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.signal_interval"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.joint_prediction"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.independent_prediction"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.oracleUpperLoc"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.oracleLowerLoc"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.padUpperLoc"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.padLowerLoc"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.signal_interval_localized"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.joint_prediction_localized"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.independent_prediction_localized"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.kktSlack"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.kktSlack_lip"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.kktSandwich"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.kktBoundarySupereff"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.screenedPadSimplex"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.screenedUpper"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.screenedLower"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.screenedExtrema_mono"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.simultaneous_coverage_of_nested"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.screened_ray_shrinkage"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.cft_smoothed_interval"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.normal"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.iid"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.studentLaw"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.fixed_fold_limit"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.residualBudget"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.empirical_optimizer_rate"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.score_budget_rate"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.DaSqAt"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.blockAvg"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.conformalPValue"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.cwz_conformal_prefit"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.cwz_conformal_augmented"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.foldMean"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.foldSD"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.ttestStat"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.cwz_ttest"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.permPValue"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.adh_permutation_raw"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.adh_permutation_rmspe"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.blockOperator"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.blockOperator_apply"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.signedPre"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.signedPost"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.panel_near_ties"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.panelBlockMap"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.panel_calibration"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.jointGaussLaw"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.indepGaussProduct"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.GaussianKLPinskerPremise"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.steinW1"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.gaussianKLPinsker"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.Hn"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.Hhat"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.gpop"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.wZero"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.scoreW"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.qpObj"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.hessRem"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.diffSimplex"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.hNorm"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.hDualNorm"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.IsSymmPD"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.relHessUpper"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.thm_qp_coupling"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.locSlice"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.epsLoc"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.thm_qp_coupling_localized"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.IsLittleOP1"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.IsBigOP1"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.isLittleOP1_mono"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.isLittleOP1_sub"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.isLittleOP1_const_mul"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Decoupling.Inference.empPValue"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Rate.FixedPointParams"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Rate.FixedPointParams.ηRsq"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Rate.FixedPointParams.alpha"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Rate.FixedPointParams.alphaPrime"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Rate.FixedPointParams.SatisfiesFP"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Rate.EventAt"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Rate.r1Choice"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Rate.rate_general_deterministic"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Rate.V"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Rate.setRad"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Rate.gaussWidth"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Rate.HasPsi2Bound"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Rate.lpNorm"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Rate.rowLinComb"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Rate.opTrace"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Rate.IndepSubGaussianRows"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Rate.IndepGaussianRows"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Rate.RowNormBernstein"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Rate.QuadraticDecouplingPremise"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Rate.quadraticDecouplingDischarge"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Rate.DirksenChainingMomentPremise"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Rate.dirksenChainingMomentDischarge"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Rate.theorem_rate_general"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Classical.choose"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Iff.mpr"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Fin.succ"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Nat.min_le_right"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:NeZero"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:False"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Fin"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Fin.val"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:id"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Max.max"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Min.min"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Nat"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:sub_div"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:mul_div_assoc"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Submodule"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:abs_div"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:abs_nonneg"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:abs_of_pos"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:div_le_div_iff_of_pos_right"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:div_le_div_iff₀"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:div_le_iff₀"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:div_pos"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:mul_le_mul_of_nonneg_left"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:abs_mul"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Real.exp"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:ContinuousLinearMap.adjoint"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:innerSL"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:EuclideanSpace.single"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Real.sqrt"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Real.log"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:ENNReal.ofReal"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Real"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Finset.card"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Finset"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Finset.erase"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Finset.sup'"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Set"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Set.Nonempty"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Matrix"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Matrix.IsSymm"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:MeasureTheory.TendstoInDistribution"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:MeasureTheory.Integrable"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:MeasureTheory.MemLp"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Measurable.div"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Measurable.div_const"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Measurable"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:MeasurableSet"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:MeasurableSpace"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:MeasureTheory.Measure.map"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:AEMeasurable"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:MeasureTheory.Measure"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:MeasureTheory.Measure.real"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:MeasureTheory.Measure.prod"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:MeasureTheory.NoAtoms"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:MeasureTheory.IsProbabilityMeasure"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:BddAbove"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:SupSet.sSup"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:min_eq_left"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:le_trans"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:tendsto_natCast_atTop_atTop"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Filter.atTop"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Filter.eventually_ge_atTop"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Filter.Tendsto"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Filter.Tendsto.congr'"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:ProbabilityTheory.stdGaussian"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:ProbabilityTheory.gaussianReal"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:ProbabilityTheory.HasLaw"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:ProbabilityTheory.IdentDistrib"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:ProbabilityTheory.IndepFun"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:ContinuousLinearMap.id"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:ContinuousLinearMap.smulRight"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:Filter.Tendsto.div_atTop"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:LipschitzWith"
+      },
+      {
+        "target": "least-squares",
+        "label": "lean:tendsto_const_nhds"
+      }
+    ]
+  }
+]

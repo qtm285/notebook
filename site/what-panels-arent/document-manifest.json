@@ -1,0 +1,258 @@
+{
+  "version": 1,
+  "kind": "tlda-document",
+  "pages": [
+    {
+      "file": "what-panels-arent-page-1.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "what-panels-arent-page-2.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "what-panels-arent-page-3.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "what-panels-arent-page-4.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "what-panels-arent-page-5.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc19",
+          0.15344810799808217,
+          0.8513068289306418
+        ],
+        [
+          "loc22",
+          0.6516919274203525,
+          0.8513068289306418
+        ]
+      ]
+    },
+    {
+      "file": "what-panels-arent-page-6.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "what-panels-arent-page-7.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "what-panels-arent-page-8.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc17",
+          0.4670063190278576,
+          0.8559192027262525
+        ],
+        [
+          "loc29",
+          0.08178925608319768,
+          0.8559192027262525
+        ]
+      ]
+    },
+    {
+      "file": "what-panels-arent-page-9.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc31",
+          0.08178925608319768,
+          0.8559192027262525
+        ],
+        [
+          "loc18",
+          0.6031048055947577,
+          0.8559192027262525
+        ]
+      ]
+    },
+    {
+      "file": "what-panels-arent-page-10.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc35",
+          0.7185366252340483,
+          0.8559192027262525
+        ]
+      ]
+    },
+    {
+      "file": "what-panels-arent-page-11.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc38",
+          0.2815871247675142,
+          0.8513068289306418
+        ]
+      ]
+    },
+    {
+      "file": "what-panels-arent-page-12.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "what-panels-arent-page-13.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc6",
+          0.25156565974199063,
+          0.8559192027262525
+        ],
+        [
+          "loc28",
+          0.3071224786252838,
+          0.8559192027262525
+        ],
+        [
+          "loc13",
+          0.5807184416757378,
+          0.8559192027262525
+        ],
+        [
+          "loc49",
+          0.48909975365024944,
+          0.8559192027262525
+        ],
+        [
+          "loc10",
+          0.16036666869149835,
+          0.8559192027262525
+        ],
+        [
+          "loc11",
+          0.12095214799182005,
+          0.8559192027262525
+        ],
+        [
+          "loc12",
+          0.3427638932167158,
+          0.8559192027262525
+        ],
+        [
+          "loc7",
+          0.21508573503896128,
+          0.8559192027262525
+        ],
+        [
+          "loc5",
+          0.5251603601661662,
+          0.8559192027262525
+        ],
+        [
+          "loc46",
+          0.43396212669144096,
+          0.8559192027262525
+        ],
+        [
+          "loc36",
+          0.6536767759302623,
+          0.8559192027262525
+        ],
+        [
+          "loc14",
+          0.37924242903083877,
+          0.8559192027262525
+        ],
+        [
+          "loc45",
+          0.5620593505310524,
+          0.8559192027262525
+        ],
+        [
+          "loc48",
+          0.6316628867634203,
+          0.8559192027262525
+        ]
+      ]
+    }
+  ],
+  "view": {
+    "kind": "svg-pages"
+  },
+  "contents": [
+    {
+      "title": "Introduction",
+      "level": "section",
+      "page": 1,
+      "y": 419.3
+    },
+    {
+      "title": "Setup and the high-dimensional framing",
+      "level": "section",
+      "page": 3,
+      "y": 153.4
+    },
+    {
+      "title": "A continuous-time panel model",
+      "level": "section",
+      "page": 3,
+      "y": 545.6
+    },
+    {
+      "title": "Grid refinement on a fixed observation window",
+      "level": "subsection",
+      "page": 5,
+      "y": 381.9
+    },
+    {
+      "title": "Simulations",
+      "level": "section",
+      "page": 7,
+      "y": 172.2
+    },
+    {
+      "title": "Refining the grid on a fixed history",
+      "level": "subsection",
+      "page": 7,
+      "y": 349.4
+    },
+    {
+      "title": "Extending the history for a fixed post-treatment year",
+      "level": "subsection",
+      "page": 8,
+      "y": 311
+    },
+    {
+      "title": "Loading drift and noise persistence",
+      "level": "subsection",
+      "page": 9,
+      "y": 425.2
+    },
+    {
+      "title": "A real-data check: state unemployment across frequencies",
+      "level": "subsection",
+      "page": 10,
+      "y": 514.6
+    },
+    {
+      "title": "Discussion",
+      "level": "section",
+      "page": 12,
+      "y": 12
+    }
+  ]
+}

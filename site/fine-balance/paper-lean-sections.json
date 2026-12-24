@@ -1,0 +1,242 @@
+[
+  {
+    "file": "spinoff1-paper-lean/spinoff1-p2.html",
+    "width": 800,
+    "height": 228,
+    "page": 2,
+    "target": "spinoff1",
+    "entries": [
+      {
+        "target": "spinoff1",
+        "label": "eq:primal-moment-matching"
+      }
+    ]
+  },
+  {
+    "file": "spinoff1-paper-lean/spinoff1-p5.html",
+    "width": 800,
+    "height": 1696,
+    "page": 5,
+    "target": "spinoff1",
+    "entries": [
+      {
+        "target": "spinoff1",
+        "label": "prop:ipw-shift"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:FineBalance.MainStatements.exactKernelBalance"
+      },
+      {
+        "target": "spinoff1",
+        "label": "prop:fine-balance-offset"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:FineBalance.MainStatements.quadraticOffsetConcentration"
+      }
+    ]
+  },
+  {
+    "file": "spinoff1-paper-lean/spinoff1-p8.html",
+    "width": 800,
+    "height": 892,
+    "page": 8,
+    "target": "spinoff1",
+    "entries": [
+      {
+        "target": "spinoff1",
+        "label": "eq:seq-model"
+      },
+      {
+        "target": "spinoff1",
+        "label": "prop:cost"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:FineBalance.MainStatements.gaussianCost"
+      },
+      {
+        "target": "spinoff1",
+        "label": "eq:minimax-risk"
+      },
+      {
+        "target": "spinoff1",
+        "label": "eq:cost-formula"
+      }
+    ]
+  },
+  {
+    "file": "spinoff1-paper-lean/spinoff1-preamble.html",
+    "width": 800,
+    "height": 11344,
+    "page": null,
+    "target": "spinoff1",
+    "entries": [
+      {
+        "target": "spinoff1",
+        "label": "lean:FineBalance.Offset.Atom"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:FineBalance.Offset.label"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:FineBalance.Offset.value"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:FineBalance.Offset.onto"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:FineBalance.Offset.law"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:FineBalance.Offset.eval"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:FineBalance.Offset.primal"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:FineBalance.Offset.squaredDispersion"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:FineBalance.Offset.Design"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:FineBalance.Offset.existsFit"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:FineBalance.Offset.fit"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:FineBalance.Offset.ipw"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:FineBalance.Offset.PopulationProblem"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:FineBalance.Offset.populationLoss"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:FineBalance.Offset.Reference"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:FineBalance.Offset.existsReference"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:FineBalance.Offset.populationReference"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:FineBalance.Offset.radius"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:FineBalance.Offset.OffsetConditions"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:FineBalance.shrink"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:FineBalance.mse"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:FineBalance.attainedRisks"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:NeZero"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:Fin"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:Nat"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:AddCommGroup"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:Module"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:NormedAddCommGroup"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:NormedSpace"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:Seminorm"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:NNReal"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:Real"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:Finset"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:Fintype"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:MeasureTheory.Measure.pi"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:MeasurableSpace"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:MeasureTheory.Measure"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:MeasureTheory.Measure.real"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:MeasureTheory.Measure.IsComplete"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:MeasureTheory.IsProbabilityMeasure"
+      },
+      {
+        "target": "spinoff1",
+        "label": "lean:IsLeast"
+      }
+    ]
+  }
+]

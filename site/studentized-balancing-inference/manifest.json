@@ -1,0 +1,21 @@
+{
+  "documents": {
+    "studentized-balancing-inference": {
+      "pages": 45,
+      "name": "studentized-balancing-inference",
+      "title": "A Balancing Handbook",
+      "format": "svg",
+      "sourceFormat": "tex",
+      "renderer": "latex",
+      "documentFormat": "paged",
+      "targets": [
+        {
+          "texBase": "studentized-balancing-inference",
+          "pages": 45
+        }
+      ],
+      "sourceRevision": "b124e83216f36057cb720a2fff9abd3e63d11892",
+      "leanSections": "paper-lean-sections.json"
+    }
+  }
+}

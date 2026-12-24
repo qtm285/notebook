@@ -1,0 +1,21 @@
+{
+  "documents": {
+    "bregman-duality": {
+      "pages": 48,
+      "name": "bregman-duality",
+      "title": "The Deterministic Behavior of Balancing Weights",
+      "format": "svg",
+      "sourceFormat": "tex",
+      "renderer": "latex",
+      "documentFormat": "paged",
+      "targets": [
+        {
+          "texBase": "main",
+          "pages": 48
+        }
+      ],
+      "sourceRevision": "fbac30943e79c95e6c7f0086b5476bb61f9747d9",
+      "leanSections": "paper-lean-sections.json"
+    }
+  }
+}

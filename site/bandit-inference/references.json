@@ -1,0 +1,66 @@
+{
+  "assu:policy": {
+    "page": 7,
+    "name": "Assumption 1"
+  },
+  "eq:euler-gaussian": {
+    "page": 7,
+    "name": "Equation (8)"
+  },
+  "eq:stopped-ci": {
+    "page": 12,
+    "name": "Equation (11)"
+  },
+  "lem:batch-lin-dr-equivariance": {
+    "page": 34,
+    "name": "Lemma A.5"
+  },
+  "lem:batch-lin-dr-moments": {
+    "page": 34,
+    "name": "Lemma A.6"
+  },
+  "lem:hybrid-lindeberg-batch": {
+    "page": 29,
+    "name": "Lemma A.4"
+  },
+  "lem:seq-dr-equivariance": {
+    "page": 5,
+    "name": "Lemma 2.1"
+  },
+  "lem:seq-dr-moments": {
+    "page": 5,
+    "name": "Lemma 2.2"
+  },
+  "prop:location-invariance": {
+    "page": 7,
+    "name": "Proposition 3.1"
+  },
+  "prop:stopped-pinning": {
+    "page": 11,
+    "name": "Proposition 3.5"
+  },
+  "sec:setup": {
+    "page": 3,
+    "name": "Section 2"
+  },
+  "subsec:gaussian-experiment": {
+    "page": 6,
+    "name": "Section 3.1"
+  },
+  "thm:boundary-pinning": {
+    "page": 9,
+    "name": "Theorem 3.3"
+  },
+  "thm:gaussian-coupling": {
+    "page": 8,
+    "name": "Theorem 3.2"
+  },
+  "thm:localized-validity": {
+    "page": 10,
+    "name": "Theorem 3.4"
+  },
+  "thm:stopped-validity": {
+    "page": 12,
+    "name": "Theorem 3.6"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "ass:slope-stability": {
+    "page": 6,
+    "name": "Definition 3.1"
+  },
+  "ass:unconfoundedness": {
+    "page": 4,
+    "name": "Assumption 2.1"
+  },
+  "cor:forecast": {
+    "page": 13,
+    "name": "Corollary 4.3"
+  },
+  "cor:inf-diff": {
+    "page": 14,
+    "name": "Corollary 4.6"
+  },
+  "eq:add-shift-ct": {
+    "page": 7
+  },
+  "eq:add-shift-dt": {
+    "page": 7
+  },
+  "eq:bellman-Q": {
+    "page": 4
+  },
+  "eq:chained-weights": {
+    "page": 30
+  },
+  "eq:dynamic-bias-bound": {
+    "page": 30
+  },
+  "eq:extended-oracle": {
+    "page": 6
+  },
+  "eq:inf-main": {
+    "page": 12
+  },
+  "eq:norm": {
+    "page": 11
+  },
+  "eq:pop-balance": {
+    "page": 6
+  },
+  "eq:rb-onestep": {
+    "page": 25
+  },
+  "eq:stability": {
+    "page": 13
+  },
+  "eq:stage-balance": {
+    "page": 30
+  },
+  "eq:volterra": {
+    "page": 9
+  },
+  "eq:volterra-score": {
+    "page": 9
+  },
+  "lem:bregman-comparison": {
+    "page": 27,
+    "name": "Lemma A.4"
+  },
+  "lem:inf-decomp": {
+    "page": 33,
+    "name": "Lemma B.1"
+  },
+  "lem:mass": {
+    "page": 9,
+    "name": "Lemma 3.5"
+  },
+  "prop:clock-witness": {
+    "page": 8,
+    "name": "Proposition 3.3"
+  },
+  "prop:proportional-bias-decomp": {
+    "page": 25,
+    "name": "Proposition A.2"
+  },
+  "thm:additive-orthogonality": {
+    "page": 7,
+    "name": "Theorem 3.2"
+  },
+  "thm:dynamic-never-adopt": {
+    "page": 30,
+    "name": "Theorem A.7"
+  },
+  "thm:inf-boot": {
+    "page": 14,
+    "name": "Theorem 4.5"
+  },
+  "thm:inf-chain": {
+    "page": 13,
+    "name": "Theorem 4.2"
+  },
+  "thm:inf-main": {
+    "page": 12,
+    "name": "Theorem 4.1"
+  },
+  "thm:inf-ratio": {
+    "page": 14,
+    "name": "Theorem 4.4"
+  },
+  "thm:proportional-nonid": {
+    "page": 25,
+    "name": "Theorem A.1"
+  },
+  "thm:volterra": {
+    "page": 9,
+    "name": "Theorem 3.6"
+  }
+}

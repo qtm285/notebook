@@ -1,0 +1,21 @@
+{
+  "documents": {
+    "coupled-phase-bandits": {
+      "pages": 43,
+      "name": "coupled-phase-bandits",
+      "title": "Coupled-Phase Retrospective Balancing for Adaptive Contextual Bandits",
+      "format": "svg",
+      "sourceFormat": "tex",
+      "renderer": "latex",
+      "documentFormat": "paged",
+      "targets": [
+        {
+          "texBase": "coupled-phase-bandits",
+          "pages": 43
+        }
+      ],
+      "sourceRevision": "2c356532e3fb6ad2304795819587880103e6da00",
+      "leanSections": "paper-lean-sections.json"
+    }
+  }
+}

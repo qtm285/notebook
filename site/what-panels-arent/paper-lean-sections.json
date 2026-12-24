@@ -1,0 +1,56 @@
+[
+  {
+    "file": "what-panels-arent-paper-lean/what-panels-arent-p5.html",
+    "width": 800,
+    "height": 892,
+    "page": 5,
+    "target": "what-panels-arent",
+    "entries": [
+      {
+        "target": "what-panels-arent",
+        "label": "prop:grid-invariance"
+      },
+      {
+        "target": "what-panels-arent",
+        "label": "lean:WhatPanelsArent.grid_invariance"
+      }
+    ]
+  },
+  {
+    "file": "what-panels-arent-paper-lean/what-panels-arent-preamble.html",
+    "width": 800,
+    "height": 1792,
+    "page": null,
+    "target": "what-panels-arent",
+    "entries": [
+      {
+        "target": "what-panels-arent",
+        "label": "lean:Nat"
+      },
+      {
+        "target": "what-panels-arent",
+        "label": "lean:Real"
+      },
+      {
+        "target": "what-panels-arent",
+        "label": "lean:Finset.range"
+      },
+      {
+        "target": "what-panels-arent",
+        "label": "lean:Filter.atTop"
+      },
+      {
+        "target": "what-panels-arent",
+        "label": "lean:Filter.Tendsto"
+      },
+      {
+        "target": "what-panels-arent",
+        "label": "lean:Set.Icc"
+      },
+      {
+        "target": "what-panels-arent",
+        "label": "lean:ContinuousOn"
+      }
+    ]
+  }
+]

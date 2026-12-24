@@ -1,0 +1,1338 @@
+[
+  {
+    "file": "coupled-phase-bandits-paper-lean/coupled-phase-bandits-p1.html",
+    "width": 800,
+    "height": 228,
+    "page": 1,
+    "target": "coupled-phase-bandits",
+    "entries": [
+      {
+        "target": "coupled-phase-bandits",
+        "label": "eq:retro-ar"
+      }
+    ]
+  },
+  {
+    "file": "coupled-phase-bandits-paper-lean/coupled-phase-bandits-p5.html",
+    "width": 800,
+    "height": 5160,
+    "page": 5,
+    "target": "coupled-phase-bandits",
+    "entries": [
+      {
+        "target": "coupled-phase-bandits",
+        "label": "eq:cp-estimators"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "prop:algebra"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.Reader.prop_algebra_part1"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.Reader.prop_algebra_part2"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.Reader.prop_algebra_part3_cp1"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.Reader.prop_algebra_part3_cp4"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "eq:finite-solve"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "eq:complex-krr"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "eq:score-cp-ar"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "eq:score-cp-bal"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "eq:single-sample-loo"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "eq:mu-loo-step"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "eq:cauchy-residue"
+      }
+    ]
+  },
+  {
+    "file": "coupled-phase-bandits-paper-lean/coupled-phase-bandits-p7.html",
+    "width": 800,
+    "height": 192,
+    "page": 7,
+    "target": "coupled-phase-bandits",
+    "entries": [
+      {
+        "target": "coupled-phase-bandits",
+        "label": "prop:berger-boos"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "eq:periodic-kernel"
+      }
+    ]
+  },
+  {
+    "file": "coupled-phase-bandits-paper-lean/coupled-phase-bandits-p8.html",
+    "width": 800,
+    "height": 21432,
+    "page": 8,
+    "target": "coupled-phase-bandits",
+    "entries": [
+      {
+        "target": "coupled-phase-bandits",
+        "label": "prop:bandit-failure"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.Reader.prop_bandit_failure_part1_clt"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.Reader.bandit_failure_part2"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lem:section-approx"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "eq:leverage-cap"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "eq:weighted-pop-approx"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lem:guard-swap"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.Reader.lem_guard_swap_part1"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.Reader.lem_guard_swap_guard_pass"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.Reader.lem_guard_swap_part2"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "thm:super-donsker"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.Reader.thm_super_donsker_part1a_cp4"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "assump:batched-policy"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "eq:cp-ar-expansion"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lem:truncation-reduction"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.Reader.lem_truncation_reduction_part1"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.Reader.lem_truncation_reduction_part2"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "eq:weight-se"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lem:2q-tree"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.Reader.lem_2q_tree_cp4"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.Reader.lem_2q_tree_cp1"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lem:policy-grid"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.Reader.lem_policy_grid"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "eq:grid-coupling"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "eq:failure-diagonal"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "thm:donsker"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.Reader.thm_donsker"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "eq:donsker-linearization"
+      }
+    ]
+  },
+  {
+    "file": "coupled-phase-bandits-paper-lean/coupled-phase-bandits-p10.html",
+    "width": 800,
+    "height": 7604,
+    "page": 10,
+    "target": "coupled-phase-bandits",
+    "entries": [
+      {
+        "target": "coupled-phase-bandits",
+        "label": "thm:cp-balance"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.Reader.thm_super_donsker_part2_interp_strict"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.Reader.thm_super_donsker_part2_interp"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.Reader.thm_super_donsker_part2_approx"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "eq:balance-comparison"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "eq:residual-family"
+      }
+    ]
+  },
+  {
+    "file": "coupled-phase-bandits-paper-lean/coupled-phase-bandits-p11.html",
+    "width": 800,
+    "height": 312,
+    "page": 11,
+    "target": "coupled-phase-bandits",
+    "entries": [
+      {
+        "target": "coupled-phase-bandits",
+        "label": "prop:var-consistency"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "eq:var-consistency"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "cor:matern"
+      }
+    ]
+  },
+  {
+    "file": "coupled-phase-bandits-paper-lean/coupled-phase-bandits-p21.html",
+    "width": 800,
+    "height": 2288,
+    "page": 21,
+    "target": "coupled-phase-bandits",
+    "entries": [
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lem:convex-hull-entropy"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.Reader.lem_convex_hull_entropy_part1"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.Reader.lem_convex_hull_entropy_part2"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.Reader.lem_convex_hull_entropy_dudley"
+      }
+    ]
+  },
+  {
+    "file": "coupled-phase-bandits-paper-lean/coupled-phase-bandits-preamble.html",
+    "width": 800,
+    "height": 58596,
+    "page": null,
+    "target": "coupled-phase-bandits",
+    "entries": [
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.Reader.signIdentities"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.Reader.sphereIdentities"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.Reader.banditPhaseLaw"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.Reader.banditPhaseError"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.Arm"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.ind"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.solveB"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.solveA"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.PSDKernel"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.Mmat"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.uvec"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.YS"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.bhat"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.ahat"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.fhat"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.muhat"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.TAR"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.TBal"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.cvec"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.qvec"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.what"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.solver"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.thetaAR"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.thetaBal"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.wbarAR"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.wbarBal"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.Hhat"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.Guard"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.muCP"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.atilde"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.etilde"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.tauCP"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.Vhat"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.rankOne"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.Aop"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.rhs"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.lev"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.hhat"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.Aug"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.augPair"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.augK"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.augΩ"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.kerKf"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.rademacher"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.approxSq"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.ApproxRate"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.unif01"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.unitLaw"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.tableMeasure"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.arm1Ind"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.psi"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.periodicEig"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.periodicKernel"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.dyadicFreq"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.modeAmp"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.modeFun"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.multiScaleF"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.gramMatrixFull"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.arKRRFit"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.arKRREst"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.arKRRUnif"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.batch1Size"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.sampleSizeSeq"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.realSign"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.empFourierCoeff"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.fourierThreshold"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.adaptiveBanditProp"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.adaptiveCumProp"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.arKRRAdaptive"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.CP4Bridge.reQ"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.CP4Bridge.opGuard"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.CP4Bridge.cpGuard"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.CP4Full.errSlot"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.CP4Full.projRow"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.CP4Full.projT"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.CP4GuardUnion.realArm"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.CPIntegrableEntropy.IsFiniteProb"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.CPIntegrableEntropy.UniformEntropyFin"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.CPIntegrableEntropy.CoveredFin"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.CPIntegrableEntropy.eCoverNum"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.CPIntegrableEntropy.eSupLogCover"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.CPIntegrableEntropy.HasIntegrableSupEntropy"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.CP4NoiseGrid.memLp_retroWeight"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.CP4Part2Full.obsFromRow"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.CP4Part2Full.obsRow"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.CP4Part2Full.obsHist"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.CP4Part2Full.obsMeasurable"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.AcceptedColumn"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.GuardSwap.pass"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.GuardSwap.CloseScores"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.GuardSwap.empirical_coercive"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.GuardSwap.empiricalRoot"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.GuardSwap.empiricalLeverage"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.GuardSwap.LeverageBound"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.GuardSwap.empiricalRow"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.hullSharpConst"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.hullPowerConst"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.cut"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.armInd"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.frob"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.policyAt"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.retroWeight"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.prefixGamma"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.arPrefix"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.arInfluence"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.thirdMomentCutoff"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.policyAtTau"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.retroWeightTau"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.flipsTau"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.whitenedOp"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.guardBernsteinConst"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.CP4Part2Full.allSeen"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.CP4Part2Full.tauHat"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.exists_posInvSqrt"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.posInvSqrt"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.AugH"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.AugH.mk"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.AugH.fst"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.AugH.snd"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.AugH.ext"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.AugH.norm_sq"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.AugH.penaltyOp"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.augSection"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.feature_memLp_of_bound"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.rkhsInclusion"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.popCov"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.popReg"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.popReg_symm"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.popReg_coercive"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.popInvSqrt"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.leverageCap"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.weightedAugFeature"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.weightedAugFeature_memLp"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.weightedAugInclusion"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.weightedAugCov"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.weightedAugReg"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.weightedAugReg_symm"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.augCoerciveConst"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.augCoerciveConst_pos"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.weightedAugReg_coercive"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.weightedAugInvSqrt"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.weightedAugResolvent"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.whitenedSection"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.sqrt_pi_mul_memLp"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.weightedPopParam"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.weightedPopFit"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.HasInterpDecomp"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.MemInterpSpace"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.interpNorm"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.avgPropensity"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.measurable_avgPropensity"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.avgPropensity_lo"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.avgPropensity_hi"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.vtPopStepOp"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.DRow"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.VTRow"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.VTTable"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.vtRowLaw"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.vtTableLaw"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.realRankOne"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.vtInvProp"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.vtResidual"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.vtWMean"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.vtVVecZ"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.vtDeltaZ"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.vtZVecZ"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.vtFj"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.CP4Instance.armLaw"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.CP4Instance.intervalArm"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.CP4Instance.policy_le_one"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.CP4Instance.truncPart"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.CP4Instance.truncMean"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.CP4Instance.truncErr"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.CP1Instance.radLaw"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.CP1Instance.radPhase"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.CP4Trunc.realEmp"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.CP4Trunc.realEmp_symm"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CoupledPhaseBandits.CP4Whiten.vtEmpOp"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:AdaptiveChaining.Past"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:AdaptiveChaining.Entropy"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:AdaptiveChaining.Causal"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:AdaptiveChaining.L2sq"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:BanditInference.sampleLaw"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Fin.last"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Function.uncurry"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:NeZero"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:DecidablePred"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Fin"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Fin.isLt"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Fin.val"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:id"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Max.max"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Min.min"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Nat"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Prod.fst"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:IsUnit"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Function.Periodic"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Real.exp"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:convexHull"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:ContinuousLinearMap.adjoint"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:InnerProductSpace"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:HilbertBasis"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:NormedAddCommGroup"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Real.norm_eq_abs"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Real.sqrt"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Real.log"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Complex"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Complex.I"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Complex.re"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:NNReal"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Real.toNNReal"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Real"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Finset.card"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Finset"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Finset.sup'"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Finset.nonempty_range_add_one"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Finset.range"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Fintype.card"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Fintype"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Set"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Matrix.det"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Matrix.PosSemidef"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Function.update"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:MeasureTheory.Measure.pi"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:MeasureTheory.TendstoInDistribution"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:MeasureTheory.Integrable"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:MeasureTheory.MemLp.of_bound"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:MeasureTheory.MemLp"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:MeasureTheory.Lp"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:MeasureTheory.MemLp.toLp"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Measurable.aestronglyMeasurable"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:MeasureTheory.AEStronglyMeasurable"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:MeasureTheory.StronglyMeasurable"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Measurable"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:MeasurableSpace"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:MeasureTheory.Measure.map"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:MeasureTheory.Measure"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:MeasureTheory.Measure.real"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:MeasureTheory.MeasureSpace.volume"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:MeasureTheory.Measure.prod"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:MeasureTheory.Measure.restrict"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:MeasureTheory.IsProbabilityMeasure"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:MeasureTheory.ae_of_all"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:lt_trans"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Filter.atTop"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Filter"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Filter.Tendsto"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Finset.Icc"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Set.Icc"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Monotone"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:ProbabilityTheory.iIndepFun"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:ProbabilityTheory.IndepFun"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:ProbabilityTheory.IsMarkovKernel"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:ProbabilityTheory.Kernel"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:ContinuousLinearMap.id"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Continuous"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:LipschitzWith"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:Metric.externalCoveringNumber"
+      },
+      {
+        "target": "coupled-phase-bandits",
+        "label": "lean:CompleteSpace"
+      }
+    ]
+  }
+]

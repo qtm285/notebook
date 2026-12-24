@@ -1,0 +1,24 @@
+{
+  "documents": {
+    "balancing-act": {
+      "pages": 61,
+      "name": "balancing-act",
+      "title": "balancing-act",
+      "format": "svg",
+      "sourceFormat": "tex",
+      "renderer": "latex",
+      "documentFormat": "paged",
+      "targets": [
+        {
+          "texBase": "part2",
+          "pages": 12
+        },
+        {
+          "texBase": "part2-supplement",
+          "pages": 49
+        }
+      ],
+      "sourceRevision": "6a3650e94dd7784ebd952daf55330c72843cd92b"
+    }
+  }
+}

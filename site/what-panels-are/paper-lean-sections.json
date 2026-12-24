@@ -1,0 +1,386 @@
+[
+  {
+    "file": "what-panels-are-paper-lean/what-panels-are-p3.html",
+    "width": 800,
+    "height": 324,
+    "page": 3,
+    "target": "what-panels-are",
+    "entries": [
+      {
+        "target": "what-panels-are",
+        "label": "assump:dgp"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "assump:space"
+      }
+    ]
+  },
+  {
+    "file": "what-panels-are-paper-lean/what-panels-are-p4.html",
+    "width": 800,
+    "height": 300,
+    "page": 4,
+    "target": "what-panels-are",
+    "entries": [
+      {
+        "target": "what-panels-are",
+        "label": "eq:dual-obj"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "prop:duality"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "thm:weierstrass"
+      }
+    ]
+  },
+  {
+    "file": "what-panels-are-paper-lean/what-panels-are-p5.html",
+    "width": 800,
+    "height": 1120,
+    "page": 5,
+    "target": "what-panels-are",
+    "entries": [
+      {
+        "target": "what-panels-are",
+        "label": "eq:decomp"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "prop:bias"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "lean:WhatPanelsAre.conditionalBias"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "prop:re-vs-fe"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "eq:re-expansion"
+      }
+    ]
+  },
+  {
+    "file": "what-panels-are-paper-lean/what-panels-are-p6.html",
+    "width": 800,
+    "height": 620,
+    "page": 6,
+    "target": "what-panels-are",
+    "entries": [
+      {
+        "target": "what-panels-are",
+        "label": "lem:pinning"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "lean:WhatPanelsAre.pinning"
+      }
+    ]
+  },
+  {
+    "file": "what-panels-are-paper-lean/what-panels-are-p7.html",
+    "width": 800,
+    "height": 4608,
+    "page": 7,
+    "target": "what-panels-are",
+    "entries": [
+      {
+        "target": "what-panels-are",
+        "label": "lem:upper-gram"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "thm:matrix-bernstein"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "thm:matrix-chernoff"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "eq:marked"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "def:local"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "thm:ppq-master"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "lean:WhatPanelsAre.PanelsReader.thm_ppq_master_case1_prob"
+      }
+    ]
+  },
+  {
+    "file": "what-panels-are-paper-lean/what-panels-are-p8.html",
+    "width": 800,
+    "height": 3908,
+    "page": 8,
+    "target": "what-panels-are",
+    "entries": [
+      {
+        "target": "what-panels-are",
+        "label": "eq:linear"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "cor:resample"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "thm:lindeberg"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "thm:entropy"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "lean:WhatPanelsAre.PanelsReader.thm_entropy_prob"
+      }
+    ]
+  },
+  {
+    "file": "what-panels-are-paper-lean/what-panels-are-p9.html",
+    "width": 800,
+    "height": 276,
+    "page": 9,
+    "target": "what-panels-are",
+    "entries": [
+      {
+        "target": "what-panels-are",
+        "label": "eq:sde"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "prop:ou-linear-fail"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "eq:tn-lin-o1"
+      }
+    ]
+  },
+  {
+    "file": "what-panels-are-paper-lean/what-panels-are-p10.html",
+    "width": 800,
+    "height": 4092,
+    "page": 10,
+    "target": "what-panels-are",
+    "entries": [
+      {
+        "target": "what-panels-are",
+        "label": "eq:occ-def"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "thm:diffusion-tn"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "lean:WhatPanelsAre.PanelsReader.thm_diffusion_tn_case2_horizon"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "eq:tilde-mu"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "prop:ou-positive"
+      }
+    ]
+  },
+  {
+    "file": "what-panels-are-paper-lean/what-panels-are-p11.html",
+    "width": 800,
+    "height": 916,
+    "page": 11,
+    "target": "what-panels-are",
+    "entries": [
+      {
+        "target": "what-panels-are",
+        "label": "prop:panels-grid-invariance"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "lean:WhatPanelsAre.increments"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "eq:quad-c2"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "cor:irregular"
+      }
+    ]
+  },
+  {
+    "file": "what-panels-are-paper-lean/what-panels-are-p15.html",
+    "width": 800,
+    "height": 168,
+    "page": 15,
+    "target": "what-panels-are",
+    "entries": [
+      {
+        "target": "what-panels-are",
+        "label": "def:symm"
+      }
+    ]
+  },
+  {
+    "file": "what-panels-are-paper-lean/what-panels-are-p20.html",
+    "width": 800,
+    "height": 252,
+    "page": 20,
+    "target": "what-panels-are",
+    "entries": [
+      {
+        "target": "what-panels-are",
+        "label": "lem:kv"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "thm:bdg"
+      }
+    ]
+  },
+  {
+    "file": "what-panels-are-paper-lean/what-panels-are-preamble.html",
+    "width": 800,
+    "height": 11544,
+    "page": null,
+    "target": "what-panels-are",
+    "entries": [
+      {
+        "target": "what-panels-are",
+        "label": "lean:PanelsDiffusion.interpConst"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "lean:PanelsDiffusion.effectiveHorizon"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "lean:WhatPanelsAre.conditional_proof"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "lean:WhatPanelsAre.decomposition_proof"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "lean:WhatPanelsAre.ppq"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "lean:WhatPanelsAre.empirical"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "lean:WhatPanelsAre.pinning_proof"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "lean:WhatPanelsAre.increments_proof"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "lean:WhatPanelsAre.quadrature_proof"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "lean:Function.uncurry"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "lean:Fin"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "lean:Max.max"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "lean:Nat"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "lean:Real.exp"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "lean:Real.sqrt"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "lean:Real"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "lean:Set"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "lean:Set.univ"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "lean:MeasureTheory.Integrable"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "lean:MeasureTheory.IntegrableOn"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "lean:Measurable"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "lean:MeasurableSpace"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "lean:MeasureTheory.Measure"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "lean:MeasureTheory.Measure.real"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "lean:MeasureTheory.IsFiniteMeasure"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "lean:MeasureTheory.IsProbabilityMeasure"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "lean:Filter"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "lean:Filter.Tendsto"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "lean:Set.Icc"
+      },
+      {
+        "target": "what-panels-are",
+        "label": "lean:Set.Ioc"
+      }
+    ]
+  }
+]

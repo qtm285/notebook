@@ -1,0 +1,21 @@
+{
+  "documents": {
+    "fine-balance": {
+      "pages": 18,
+      "name": "fine-balance",
+      "title": "Fine Balance, Equivariance, and the Kernels of Seminorms",
+      "format": "svg",
+      "sourceFormat": "tex",
+      "renderer": "latex",
+      "documentFormat": "paged",
+      "targets": [
+        {
+          "texBase": "spinoff1",
+          "pages": 18
+        }
+      ],
+      "sourceRevision": "2acaad16385d533bcf978db029d1dad32d933b05",
+      "leanSections": "paper-lean-sections.json"
+    }
+  }
+}

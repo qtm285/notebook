@@ -1,9 +1,9 @@
 {
   "documents": {
-    "balancing-act": {
-      "pages": 61,
-      "name": "balancing-act",
-      "title": "balancing-act",
+    "balancing-act-part2": {
+      "pages": 62,
+      "name": "balancing-act-part2",
+      "title": "The Balancing Act in Causal Inference, Part II: Matching and Selective Outcome Follow-Up",
       "format": "svg",
       "sourceFormat": "tex",
       "renderer": "latex",
@@ -11,14 +11,11 @@
       "targets": [
         {
           "texBase": "part2",
-          "pages": 12
-        },
-        {
-          "texBase": "part2-supplement",
-          "pages": 49
+          "pages": 62
         }
       ],
-      "sourceRevision": "6a3650e94dd7784ebd952daf55330c72843cd92b"
+      "sourceRevision": "9ffb3cbacafa4a284db42b37ecc740c77bd2f01b",
+      "leanSections": "paper-lean-sections.json"
     }
   }
 }

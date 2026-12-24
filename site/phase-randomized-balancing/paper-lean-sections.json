@@ -1,0 +1,912 @@
+[
+  {
+    "file": "main-paper-lean/main-p6.html",
+    "width": 800,
+    "height": 7784,
+    "page": 6,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "thm:phase"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.joint_efficiency"
+      },
+      {
+        "target": "main",
+        "label": "eq:efficient"
+      },
+      {
+        "target": "main",
+        "label": "cor:matern"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.from_local_and_embedding"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.capped_exponents"
+      },
+      {
+        "target": "main",
+        "label": "lem:matern"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.leverage_scale"
+      },
+      {
+        "target": "main",
+        "label": "lem:population"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.full_population"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.integrated_trace"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.uniform_weight"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.inclusion_rates"
+      },
+      {
+        "target": "main",
+        "label": "eq:eta"
+      },
+      {
+        "target": "main",
+        "label": "eq:rates"
+      },
+      {
+        "target": "main",
+        "label": "eq:objective"
+      },
+      {
+        "target": "main",
+        "label": "eq:approx"
+      },
+      {
+        "target": "main",
+        "label": "eq:local"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p7.html",
+    "width": 800,
+    "height": 2968,
+    "page": 7,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "thm:boundary"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.boundary_sobolev"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.boundary_on_ball"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.boundary_from_bumps"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.fixed_alternative"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.second_moment"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p14.html",
+    "width": 800,
+    "height": 1448,
+    "page": 14,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "lem:count"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.paper_count"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p20.html",
+    "width": 800,
+    "height": 3068,
+    "page": 20,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "lem:concentration"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.kernel_concentration"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.operator_tails"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.normal_solution"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.gram_inverse"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-p21.html",
+    "width": 800,
+    "height": 1336,
+    "page": 21,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "prop:failure"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.periodic_phase"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.unit_phase"
+      }
+    ]
+  },
+  {
+    "file": "main-paper-lean/main-preamble.html",
+    "width": 800,
+    "height": 37896,
+    "page": null,
+    "target": "main",
+    "entries": [
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.opError"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.oneEstimate"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.fourEstimate"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.BumpFamily"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.localBumps"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.signScore"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.boundaryRem"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.nearbyTests"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.centeredTotal"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.perturb"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.cubeFamilies"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.unif01"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.psi"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.periodicEig"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.H_per"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.memℓp_kernelSection"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.kernelSection"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.modeAmp"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.modeFun"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.multiScaleF"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.densityMode"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.densityWave"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.densityChange"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.circleLaw"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.clipped"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.clipRisk"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.rk"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.Cint"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.memLp_eval"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.Jop"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.embedReal"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.extendsReal"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.eL"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.orthonormal_eL"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.orthogonal_eL"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.eB"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.Fj"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.phased"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.unphased"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.delta"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.bracket"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.angular"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.pairedDraws"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.scaleFactor"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.Eig"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.vanishes"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.Slot"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.Fterm"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.weightedCov"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.weightedRHS"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.unitPenalty"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.wave"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.correction"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.spectralImage"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.experiment"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.mix"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.branch"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.oneLaw"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.outer"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.sampleLaw"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.SignData"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.signExperiment"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.signRemainder"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.penalty"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.Normal"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.weightSize"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.power_image"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.powerMap"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.ridge"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.record"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.prove_paper_count"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.prove_ridge_objective"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.prove_product_inequality"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.prove_three_rates"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.prove_four_conclusion"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.prove_full_population"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.prove_kernel_concentration"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.prove_joint_efficiency"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.prove_from_local_and_embedding"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.prove_periodic_phase"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.prove_boundary_sobolev"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.prove_leverage_scale"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.fittedTarget"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.singularSystem"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.PhaseSample"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.sampleTarget"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.excursion"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.efficient"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.reportFour"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.section_measurable"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.bumpSign"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.signMean"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.coin"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.coin_meas"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.Admissible"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.shiftLaw"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.signedFn"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.refLaw"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.shift_prob"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.drawCross"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.mixtureDensity"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.ref_prob"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.BoundaryLaw"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.Rd"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.sobolevWeight"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.sobolevMeasure"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.unifMeasure"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.unifMeasure_prob"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.InSobolevWhole"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.InSobolevDomain"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.columnData"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.radius"
+      },
+      {
+        "target": "main",
+        "label": "lean:ShortPhase.PhaseLaw"
+      },
+      {
+        "target": "main",
+        "label": "lean:Iff.mpr"
+      },
+      {
+        "target": "main",
+        "label": "lean:Function.Injective"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bool"
+      },
+      {
+        "target": "main",
+        "label": "lean:Fin"
+      },
+      {
+        "target": "main",
+        "label": "lean:id"
+      },
+      {
+        "target": "main",
+        "label": "lean:inferInstance"
+      },
+      {
+        "target": "main",
+        "label": "lean:Min.min"
+      },
+      {
+        "target": "main",
+        "label": "lean:Nat"
+      },
+      {
+        "target": "main",
+        "label": "lean:AddCommGroup"
+      },
+      {
+        "target": "main",
+        "label": "lean:IsUnit"
+      },
+      {
+        "target": "main",
+        "label": "lean:Module"
+      },
+      {
+        "target": "main",
+        "label": "lean:LinearEquiv.symm"
+      },
+      {
+        "target": "main",
+        "label": "lean:div_nonneg"
+      },
+      {
+        "target": "main",
+        "label": "lean:zero_le_two"
+      },
+      {
+        "target": "main",
+        "label": "lean:Real.exp"
+      },
+      {
+        "target": "main",
+        "label": "lean:ContinuousLinearMap.adjoint"
+      },
+      {
+        "target": "main",
+        "label": "lean:InnerProductSpace"
+      },
+      {
+        "target": "main",
+        "label": "lean:HilbertBasis"
+      },
+      {
+        "target": "main",
+        "label": "lean:HilbertBasis.repr"
+      },
+      {
+        "target": "main",
+        "label": "lean:NormedAddCommGroup"
+      },
+      {
+        "target": "main",
+        "label": "lean:NormedSpace"
+      },
+      {
+        "target": "main",
+        "label": "lean:Real.log"
+      },
+      {
+        "target": "main",
+        "label": "lean:Complex"
+      },
+      {
+        "target": "main",
+        "label": "lean:Complex.I"
+      },
+      {
+        "target": "main",
+        "label": "lean:Complex.im"
+      },
+      {
+        "target": "main",
+        "label": "lean:Complex.re"
+      },
+      {
+        "target": "main",
+        "label": "lean:Countable"
+      },
+      {
+        "target": "main",
+        "label": "lean:ENNReal.ofReal"
+      },
+      {
+        "target": "main",
+        "label": "lean:Real"
+      },
+      {
+        "target": "main",
+        "label": "lean:Set"
+      },
+      {
+        "target": "main",
+        "label": "lean:Set.Nonempty"
+      },
+      {
+        "target": "main",
+        "label": "lean:Set.range"
+      },
+      {
+        "target": "main",
+        "label": "lean:FiniteDimensional"
+      },
+      {
+        "target": "main",
+        "label": "lean:Function.Bijective"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.Measure.pi"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.Integrable"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.MemLp"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.Lp"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.MemLp.toLp"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.AEStronglyMeasurable"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.StronglyMeasurable.aestronglyMeasurable"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.StronglyMeasurable"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasurableSpace.comap"
+      },
+      {
+        "target": "main",
+        "label": "lean:measurable_fst"
+      },
+      {
+        "target": "main",
+        "label": "lean:measurable_snd"
+      },
+      {
+        "target": "main",
+        "label": "lean:Measurable.prodMk"
+      },
+      {
+        "target": "main",
+        "label": "lean:Measurable"
+      },
+      {
+        "target": "main",
+        "label": "lean:Measurable.comp"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasurableSpace"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.Measure.map"
+      },
+      {
+        "target": "main",
+        "label": "lean:Measurable.aemeasurable"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.Measure"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.Measure.real"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.Measure.prod"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.Measure.sum"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.IsProbabilityMeasure"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.Measure.isProbabilityMeasure_map_iff"
+      },
+      {
+        "target": "main",
+        "label": "lean:MeasureTheory.Measure.withDensity"
+      },
+      {
+        "target": "main",
+        "label": "lean:Filter.atTop"
+      },
+      {
+        "target": "main",
+        "label": "lean:Filter.Tendsto"
+      },
+      {
+        "target": "main",
+        "label": "lean:Bornology.IsBounded"
+      },
+      {
+        "target": "main",
+        "label": "lean:BaireSpace"
+      },
+      {
+        "target": "main",
+        "label": "lean:Continuous"
+      },
+      {
+        "target": "main",
+        "label": "lean:DenseRange"
+      },
+      {
+        "target": "main",
+        "label": "lean:IsOpen"
+      },
+      {
+        "target": "main",
+        "label": "lean:MetricSpace"
+      },
+      {
+        "target": "main",
+        "label": "lean:CompleteSpace"
+      }
+    ]
+  }
+]

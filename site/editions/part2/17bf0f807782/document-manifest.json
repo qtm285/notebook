@@ -1,0 +1,1217 @@
+{
+  "version": 1,
+  "kind": "tlda-document",
+  "pages": [
+    {
+      "file": "part2-page-1.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "part2-page-2.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "part2-page-3.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc16",
+          0.3133434382997909,
+          0.805349757643305
+        ],
+        [
+          "loc26",
+          0.4977638951737865,
+          0.805349757643305
+        ],
+        [
+          "loc27",
+          0.5409267745066512,
+          0.805349757643305
+        ]
+      ]
+    },
+    {
+      "file": "part2-page-4.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc31",
+          0.8510883945844494,
+          0.7725063228851808
+        ]
+      ]
+    },
+    {
+      "file": "part2-page-5.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc17",
+          0.4807613697065829,
+          0.805349757643305
+        ],
+        [
+          "loc33",
+          0.3578459641142167,
+          0.805349757643305
+        ]
+      ]
+    },
+    {
+      "file": "part2-page-6.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc39",
+          0.4170580860739657,
+          0.8061149091681175
+        ]
+      ]
+    },
+    {
+      "file": "part2-page-7.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc18",
+          0.5619709666915527,
+          0.805349757643305
+        ],
+        [
+          "loc44",
+          0.3052828321374095,
+          0.805349757643305
+        ],
+        [
+          "loc43",
+          0.19926060857652284,
+          0.805349757643305
+        ],
+        [
+          "loc46",
+          0.7817096058296668,
+          0.805349757643305
+        ],
+        [
+          "loc47",
+          0.8077702122193209,
+          0.805349757643305
+        ]
+      ]
+    },
+    {
+      "file": "part2-page-8.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "part2-page-9.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc19",
+          0.5340277845205528,
+          0.8061149091681175
+        ],
+        [
+          "loc52",
+          0.6487424324336165,
+          0.8061149091681175
+        ],
+        [
+          "loc55",
+          0.7887424342012933,
+          0.8061149091681175
+        ]
+      ]
+    },
+    {
+      "file": "part2-page-10.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc62",
+          0.4555909148433196,
+          0.8051881414796481
+        ],
+        [
+          "loc61",
+          0.38733586347646287,
+          0.8051881414796481
+        ],
+        [
+          "loc65",
+          0.7541048075013232,
+          0.8051881414796481
+        ],
+        [
+          "loc56",
+          0.843516424791874,
+          0.8051881414796481
+        ],
+        [
+          "loc58",
+          0.12111464799387181,
+          0.8051881414796481
+        ],
+        [
+          "loc60",
+          0.3124053069748145,
+          0.8051881414796481
+        ],
+        [
+          "loc63",
+          0.548599754401512,
+          0.8051881414796481
+        ]
+      ]
+    },
+    {
+      "file": "part2-page-11.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc54",
+          0.833122485266698,
+          0.8061149091681175
+        ],
+        [
+          "loc68",
+          0.14870770389782453,
+          0.8061149091681175
+        ]
+      ]
+    },
+    {
+      "file": "part2-page-12.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc20",
+          0.48631692533228443,
+          0.8061149091681175
+        ]
+      ]
+    },
+    {
+      "file": "part2-page-13.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc21",
+          0.40669192432691825,
+          0.8066944546299805
+        ]
+      ]
+    },
+    {
+      "file": "part2-page-14.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc10",
+          0.5459103604281611,
+          0.557583340373527
+        ],
+        [
+          "loc5",
+          0.4955947032272059,
+          0.557583340373527
+        ],
+        [
+          "loc6",
+          0.18111692147874897,
+          0.557583340373527
+        ],
+        [
+          "loc8",
+          0.5710681890286388,
+          0.557583340373527
+        ],
+        [
+          "loc25",
+          0.4201199547994944,
+          0.557583340373527
+        ],
+        [
+          "loc9",
+          0.20627500260448234,
+          0.557583340373527
+        ],
+        [
+          "loc13",
+          0.3446452063717829,
+          0.557583340373527
+        ],
+        [
+          "loc66",
+          0.5207525318276834,
+          0.557583340373527
+        ],
+        [
+          "loc14",
+          0.3698030349722605,
+          0.557583340373527
+        ],
+        [
+          "loc22",
+          0.39496086357273813,
+          0.557583340373527
+        ],
+        [
+          "loc12",
+          0.24401262934359377,
+          0.557583340373527
+        ],
+        [
+          "loc11",
+          0.2691704579440714,
+          0.557583340373527
+        ],
+        [
+          "loc7",
+          0.31948737777130526,
+          0.557583340373527
+        ],
+        [
+          "loc23",
+          0.44527778339997204,
+          0.557583340373527
+        ],
+        [
+          "loc24",
+          0.4704356120004496,
+          0.557583340373527
+        ],
+        [
+          "loc29",
+          0.29432828654454907,
+          0.557583340373527
+        ],
+        [
+          "loc53",
+          0.596227280255395,
+          0.557583340373527
+        ]
+      ]
+    },
+    {
+      "file": "part2-supplement-page-1.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc7",
+          0.743597231611076,
+          0.8432676874149961
+        ],
+        [
+          "loc3",
+          0.4410340964777032,
+          0.8432676874149961
+        ]
+      ]
+    },
+    {
+      "file": "part2-supplement-page-2.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc11",
+          0.7072500089299244,
+          0.7907702120046743
+        ],
+        [
+          "loc13",
+          0.869352283703943,
+          0.7907702120046743
+        ],
+        [
+          "loc10",
+          0.34101641844717706,
+          0.7907702120046743
+        ]
+      ]
+    },
+    {
+      "file": "part2-supplement-page-3.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc18",
+          0.7809002623851042,
+          0.8046287980382423
+        ],
+        [
+          "loc16",
+          0.8686742533923517,
+          0.8046287980382423
+        ],
+        [
+          "loc17",
+          0.5412436937025719,
+          0.8046287980382423
+        ]
+      ]
+    },
+    {
+      "file": "part2-supplement-page-4.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "part2-supplement-page-5.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "part2-supplement-page-6.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "part2-supplement-page-7.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "part2-supplement-page-8.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc31",
+          0.6661692003304192,
+          0.8051174344080484
+        ]
+      ]
+    },
+    {
+      "file": "part2-supplement-page-9.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc33",
+          0.1478303048968473,
+          0.8064457172531025
+        ],
+        [
+          "loc41",
+          0.8550909198875115,
+          0.8064457172531025
+        ]
+      ]
+    },
+    {
+      "file": "part2-supplement-page-10.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc43",
+          0.22383964929090466,
+          0.8058169293663754
+        ],
+        [
+          "loc44",
+          0.6461527859362726,
+          0.8058169293663754
+        ],
+        [
+          "loc45",
+          0.8843977384393653,
+          0.8058169293663754
+        ]
+      ]
+    },
+    {
+      "file": "part2-supplement-page-11.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc47",
+          0.2406275282907516,
+          0.8051174344080484
+        ],
+        [
+          "loc48",
+          0.36316414599954727,
+          0.8051174344080484
+        ]
+      ]
+    },
+    {
+      "file": "part2-supplement-page-12.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "part2-supplement-page-13.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "part2-supplement-page-14.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc60",
+          0.826532838718849,
+          0.8062714748266601
+        ],
+        [
+          "loc58",
+          0.4619709654289263,
+          0.8062714748266601
+        ],
+        [
+          "loc59",
+          0.5264798046272702,
+          0.8062714748266601
+        ]
+      ]
+    },
+    {
+      "file": "part2-supplement-page-15.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc62",
+          0.12224545608895777,
+          0.7911439493831307
+        ],
+        [
+          "loc63",
+          0.3079608624742533,
+          0.7911439493831307
+        ],
+        [
+          "loc37",
+          0.6562651598013277,
+          0.7911439493831307
+        ],
+        [
+          "loc36",
+          0.4602828340944802,
+          0.7911439493831307
+        ]
+      ]
+    },
+    {
+      "file": "part2-supplement-page-16.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "part2-supplement-page-17.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc70",
+          0.642880058622223,
+          0.8062714748266601
+        ]
+      ]
+    },
+    {
+      "file": "part2-supplement-page-18.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "part2-supplement-page-19.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "part2-supplement-page-20.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "part2-supplement-page-21.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc76",
+          0.8420681924503559,
+          0.8058169293663754
+        ]
+      ]
+    },
+    {
+      "file": "part2-supplement-page-22.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc38",
+          0.7660580904805314,
+          0.8058169293663754
+        ]
+      ]
+    },
+    {
+      "file": "part2-supplement-page-23.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc79",
+          0.445857328861835,
+          0.8064128889698596
+        ],
+        [
+          "loc78",
+          0.367867428887215,
+          0.8064128889698596
+        ],
+        [
+          "loc80",
+          0.55011869381463,
+          0.8064128889698596
+        ],
+        [
+          "loc83",
+          0.30655429679992796,
+          0.8064128889698596
+        ],
+        [
+          "loc39",
+          0.7389229891278155,
+          0.8064128889698596
+        ]
+      ]
+    },
+    {
+      "file": "part2-supplement-page-24.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "part2-supplement-page-25.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "part2-supplement-page-26.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "part2-supplement-page-27.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "part2-supplement-page-28.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "part2-supplement-page-29.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "part2-supplement-page-30.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "part2-supplement-page-31.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc109",
+          0.3817588432040258,
+          0.8077032930265567
+        ]
+      ]
+    },
+    {
+      "file": "part2-supplement-page-32.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc112",
+          0.22166161896037395,
+          0.8051174344080484
+        ],
+        [
+          "loc111",
+          0.12613055714811308,
+          0.8051174344080484
+        ],
+        [
+          "loc114",
+          0.7518131408057215,
+          0.8051174344080484
+        ]
+      ]
+    },
+    {
+      "file": "part2-supplement-page-33.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "part2-supplement-page-34.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc119",
+          0.7317512718655463,
+          0.8064457172531025
+        ],
+        [
+          "loc118",
+          0.40061111616933226,
+          0.8064457172531025
+        ]
+      ]
+    },
+    {
+      "file": "part2-supplement-page-35.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc122",
+          0.2832424278187175,
+          0.7940833433596381
+        ]
+      ]
+    },
+    {
+      "file": "part2-supplement-page-36.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc126",
+          0.5082146528814981,
+          0.8064457172531025
+        ],
+        [
+          "loc127",
+          0.6412575838542623,
+          0.8064457172531025
+        ]
+      ]
+    },
+    {
+      "file": "part2-supplement-page-37.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc130",
+          0.25502273049271124,
+          0.8058169293663754
+        ]
+      ]
+    },
+    {
+      "file": "part2-supplement-page-38.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc125",
+          0.2292474776420136,
+          0.8061856162397174
+        ]
+      ]
+    },
+    {
+      "file": "part2-supplement-page-39.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "part2-supplement-page-40.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc89",
+          0.8068623839250301,
+          0.8051174344080484
+        ],
+        [
+          "loc91",
+          0.823319454839892,
+          0.8051174344080484
+        ]
+      ]
+    },
+    {
+      "file": "part2-supplement-page-41.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc90",
+          0.4100997526527746,
+          0.8058169293663754
+        ]
+      ]
+    },
+    {
+      "file": "part2-supplement-page-42.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc141",
+          0.4539128845191021,
+          0.8051174344080484
+        ],
+        [
+          "loc139",
+          0.268056821566374,
+          0.8051174344080484
+        ],
+        [
+          "loc148",
+          0.7888851109707716,
+          0.8051174344080484
+        ],
+        [
+          "loc140",
+          0.3440037922222701,
+          0.8051174344080484
+        ]
+      ]
+    },
+    {
+      "file": "part2-supplement-page-43.svg",
+      "width": 614.295,
+      "height": 794.96999
+    },
+    {
+      "file": "part2-supplement-page-44.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc155",
+          0.19059861351765922,
+          0.8046287980382423
+        ],
+        [
+          "loc157",
+          0.4611931876413281,
+          0.8046287980382423
+        ],
+        [
+          "loc88",
+          0.6262474826546399,
+          0.8046287980382423
+        ],
+        [
+          "loc154",
+          0.8290000104671718,
+          0.8046287980382423
+        ],
+        [
+          "loc156",
+          0.8560947077789736,
+          0.8046287980382423
+        ]
+      ]
+    },
+    {
+      "file": "part2-supplement-page-45.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc160",
+          0.8909002637739931,
+          0.8047714748077206
+        ]
+      ]
+    },
+    {
+      "file": "part2-supplement-page-46.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc92",
+          0.33602146888915996,
+          0.8064457172531025
+        ],
+        [
+          "loc162",
+          0.27033333674663307,
+          0.8064457172531025
+        ]
+      ]
+    },
+    {
+      "file": "part2-supplement-page-47.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc167",
+          0.13046351174827667,
+          0.8058169293663754
+        ],
+        [
+          "loc64",
+          0.1698343455787165,
+          0.8058169293663754
+        ],
+        [
+          "loc168",
+          0.36418687328518784,
+          0.8058169293663754
+        ]
+      ]
+    },
+    {
+      "file": "part2-supplement-page-48.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc30",
+          0.843516424791874,
+          0.8048737475362847
+        ],
+        [
+          "loc34",
+          0.8560947077789736,
+          0.8048737475362847
+        ]
+      ]
+    },
+    {
+      "file": "part2-supplement-page-49.svg",
+      "width": 614.295,
+      "height": 794.96999,
+      "views": [
+        [
+          "loc6",
+          0.19971818433987606,
+          0.19881313382339816
+        ],
+        [
+          "loc81",
+          0.250034094066087,
+          0.19881313382339816
+        ],
+        [
+          "loc86",
+          0.11166452161192578,
+          0.19881313382339816
+        ],
+        [
+          "loc12",
+          0.2248762654656094,
+          0.19881313382339816
+        ],
+        [
+          "loc35",
+          0.17455997695151484,
+          0.19881313382339816
+        ],
+        [
+          "loc87",
+          0.1242436884374203,
+          0.19881313382339816
+        ],
+        [
+          "loc171",
+          0.09908548104905911,
+          0.19881313382339816
+        ],
+        [
+          "loc165",
+          0.1494018958257815,
+          0.19881313382339816
+        ]
+      ]
+    }
+  ],
+  "view": {
+    "kind": "svg-pages"
+  },
+  "destinations": {
+    "part2-supplement:appendix.Alph1": {
+      "page": 15,
+      "top": 0.4410340909090909
+    },
+    "part2-supplement:lemma.12": {
+      "page": 46,
+      "top": 0.7518131313131313
+    },
+    "part2-supplement:lemma.13": {
+      "page": 48,
+      "top": 0.4006111111111111
+    },
+    "part2-supplement:proposition.1": {
+      "page": 43,
+      "top": 0.31494318181818176
+    },
+    "part2-supplement:proposition.5": {
+      "page": 61,
+      "top": 0.169834595959596
+    },
+    "part2-supplement:remark.2": {
+      "page": 51,
+      "top": 0.7755896464646466
+    },
+    "part2-supplement:remark.3": {
+      "page": 54,
+      "top": 0.44935101010101014
+    },
+    "part2-supplement:subsection.Alph1.{2}": {
+      "page": 22,
+      "top": 0.6661691919191919
+    },
+    "part2-supplement:subsection.Alph1.{3}": {
+      "page": 45,
+      "top": 0.3817588383838384
+    },
+    "part2:assumption.2": {
+      "page": 3,
+      "top": 0.5409267676767676
+    },
+    "part2:definition.1": {
+      "page": 4,
+      "top": 0.8510883838383838
+    },
+    "part2:definition.2": {
+      "page": 5,
+      "top": 0.3578459595959596
+    },
+    "part2:equation.{0}.{2}.{1}": {
+      "page": 4,
+      "top": 0.4597929292929293
+    },
+    "part2:equation.{0}.{4}.{7}": {
+      "page": 7,
+      "top": 0.781709595959596
+    },
+    "part2:proposition.1": {
+      "page": 6,
+      "top": 0.4170580808080808
+    },
+    "part2:proposition.4": {
+      "page": 10,
+      "top": 0.7541047979797979
+    },
+    "part2:section.{0}.{4}": {
+      "page": 7,
+      "top": 0.5619709595959597
+    },
+    "part2:section.{0}.{6}": {
+      "page": 12,
+      "top": 0.4863169191919192
+    },
+    "part2:theorem.{0}.{5}.{1}": {
+      "page": 9,
+      "top": 0.7887424242424242
+    }
+  },
+  "contents": [
+    {
+      "title": "Introduction",
+      "level": "section",
+      "page": 1,
+      "y": 599.3
+    },
+    {
+      "title": "Setup and balancing preliminaries",
+      "level": "section",
+      "page": 3,
+      "y": 187.7
+    },
+    {
+      "title": "The efficiency floors of matching and selective follow-up",
+      "level": "section",
+      "page": 5,
+      "y": 320.2
+    },
+    {
+      "title": "Independent Bernoulli rounding",
+      "level": "subsection",
+      "page": 5,
+      "y": 336.2
+    },
+    {
+      "title": "Lower bound for integer matching",
+      "level": "subsection",
+      "page": 6,
+      "y": 202.5
+    },
+    {
+      "title": "Lower bound for selective follow-up",
+      "level": "subsection",
+      "page": 6,
+      "y": 535.3
+    },
+    {
+      "title": "Why balanced discrete weights exist: coloring and hereditary discrepancy",
+      "level": "section",
+      "page": 7,
+      "y": 384.7
+    },
+    {
+      "title": "Direct integer and sparse balancing",
+      "level": "section",
+      "page": 9,
+      "y": 362.5
+    },
+    {
+      "title": "Constrained and penalized integer balancing",
+      "level": "subsection",
+      "page": 9,
+      "y": 378.5
+    },
+    {
+      "title": "$L_0+L_2$ penalized sparse follow-up balancing",
+      "level": "subsection",
+      "page": 10,
+      "y": 458.1
+    },
+    {
+      "title": "Why matching leaves the outcome variance out",
+      "level": "subsection",
+      "page": 11,
+      "y": 600.3
+    },
+    {
+      "title": "Equal-cost efficiency comparisons",
+      "level": "section",
+      "page": 12,
+      "y": 324.6
+    },
+    {
+      "title": "Discussion",
+      "level": "section",
+      "page": 13,
+      "y": 261.3
+    },
+    {
+      "title": "Rounding",
+      "level": "section",
+      "page": 15,
+      "y": 288.2
+    },
+    {
+      "title": "Rounding and imbalance",
+      "level": "subsection",
+      "page": 15,
+      "y": 303.2
+    },
+    {
+      "title": "Rounding and optimal integer matching",
+      "level": "subsection",
+      "page": 22,
+      "y": 467.4
+    },
+    {
+      "title": "Proof of the lower bound",
+      "level": "subsubsection",
+      "page": 23,
+      "y": 312.8
+    },
+    {
+      "title": "Reductions",
+      "level": "subsubsection",
+      "page": 28,
+      "y": 47.7
+    },
+    {
+      "title": "Satisfiability of the reduction conditions",
+      "level": "subsubsection",
+      "page": 35,
+      "y": 511.2
+    },
+    {
+      "title": "General non-convex per-unit costs and sparse follow-up weighting",
+      "level": "subsection",
+      "page": 45,
+      "y": 241.3
+    },
+    {
+      "title": "Setup: convex envelopes and supporting chords",
+      "level": "subsubsection",
+      "page": 45,
+      "y": 356.7
+    },
+    {
+      "title": "Convex-envelope lower bound",
+      "level": "subsubsection",
+      "page": 46,
+      "y": 102
+    },
+    {
+      "title": "Weighted hereditary discrepancy and general achievability",
+      "level": "subsubsection",
+      "page": 46,
+      "y": 487.5
+    },
+    {
+      "title": "Penalized minimax balancing",
+      "level": "subsubsection",
+      "page": 50,
+      "y": 259.7
+    },
+    {
+      "title": "Special cases",
+      "level": "subsubsection",
+      "page": 52,
+      "y": 96
+    },
+    {
+      "title": "Supporting lemmas for the real balancing weights",
+      "level": "subsection",
+      "page": 54,
+      "y": 578.3
+    },
+    {
+      "title": "Borrowed results",
+      "level": "subsection",
+      "page": 56,
+      "y": 112.3
+    },
+    {
+      "title": "Asymptotics",
+      "level": "section",
+      "page": 60,
+      "y": 485.2
+    }
+  ]
+}

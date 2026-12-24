@@ -1,0 +1,20 @@
+{
+  "documents": {
+    "should-we-love-love-plots": {
+      "pages": 5,
+      "name": "should-we-love-love-plots",
+      "title": "Should We Love Love Plots?",
+      "format": "svg",
+      "sourceFormat": "tex",
+      "renderer": "latex",
+      "documentFormat": "paged",
+      "targets": [
+        {
+          "texBase": "main",
+          "pages": 5
+        }
+      ],
+      "sourceRevision": "c2e96fee6a01a79aa3523591e3e2f6e06d921c82"
+    }
+  }
+}

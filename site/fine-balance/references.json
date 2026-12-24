@@ -1,0 +1,14 @@
+{
+  "prop:cost": {
+    "page": 8,
+    "name": "Proposition 3.1"
+  },
+  "prop:fine-balance-offset": {
+    "page": 5,
+    "name": "Proposition 2.2"
+  },
+  "prop:ipw-shift": {
+    "page": 5,
+    "name": "Proposition 2.1"
+  }
+}

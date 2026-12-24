@@ -1,0 +1,21 @@
+{
+  "documents": {
+    "sdid-covars": {
+      "pages": 50,
+      "name": "sdid-covars",
+      "title": "Synthetic Difference-in-Differences with Covariates",
+      "format": "svg",
+      "sourceFormat": "tex",
+      "renderer": "latex",
+      "documentFormat": "paged",
+      "targets": [
+        {
+          "texBase": "main",
+          "pages": 50
+        }
+      ],
+      "sourceRevision": "d3d9b121b2ca48924c27779f3e5cdf8a23a31d4c",
+      "leanSections": "paper-lean-sections.json"
+    }
+  }
+}

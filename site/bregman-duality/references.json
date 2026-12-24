@@ -1,0 +1,50 @@
+{
+  "cor:population-reference": {
+    "page": 31,
+    "name": "Proposition D.2"
+  },
+  "eq:exact-slack": {
+    "page": 9,
+    "name": "Equation (12)"
+  },
+  "eq:fit-le-budget": {
+    "page": 7,
+    "name": "Equation (7)"
+  },
+  "lem:duality-general": {
+    "page": 29,
+    "name": "Lemma D.1"
+  },
+  "lem:population-scalar": {
+    "page": 25,
+    "name": "Lemma C.1"
+  },
+  "lem:radius-comparison": {
+    "page": 27,
+    "name": "Lemma C.4"
+  },
+  "prop:kkt-dual-norm": {
+    "page": 12,
+    "name": "Proposition 3.2"
+  },
+  "prop:offset-localization": {
+    "page": 12,
+    "name": "Proposition 3.3"
+  },
+  "prop:riesz-existence": {
+    "page": 3,
+    "name": "Proposition 1.1"
+  },
+  "prop:sample-specialization": {
+    "page": 35,
+    "name": "Proposition D.3"
+  },
+  "thm:bias-decomp-restate": {
+    "page": 7,
+    "name": "Theorem 3.1"
+  },
+  "thm:strong-duality": {
+    "page": 4,
+    "name": "Theorem 2.1"
+  }
+}

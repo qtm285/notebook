@@ -1,0 +1,46 @@
+{
+  "cond:an-inf-weights": {
+    "page": 33,
+    "name": "Equation (50)"
+  },
+  "cond:variance-equiv": {
+    "page": 33,
+    "name": "Equation (51)"
+  },
+  "eq:kl-tail-split": {
+    "page": 34,
+    "name": "Equation (56)"
+  },
+  "eq:variance-equiv-bound": {
+    "page": 33,
+    "name": "Equation (55)"
+  },
+  "eq:variance-estimate": {
+    "page": 14,
+    "name": "Equation (30)"
+  },
+  "lem:gram": {
+    "page": 40,
+    "name": "Lemma B.2"
+  },
+  "lem:variance-equiv": {
+    "page": 33,
+    "name": "Lemma A.2"
+  },
+  "lem:variance-equiv-l2": {
+    "page": 34,
+    "name": "Lemma A.3"
+  },
+  "prop:variance-consistency": {
+    "page": 34,
+    "name": "Proposition A.4"
+  },
+  "thm:asymptotic-normality": {
+    "page": 33,
+    "name": "Theorem A.1"
+  },
+  "thm:main-clt": {
+    "page": 16,
+    "name": "Theorem 4.1"
+  }
+}

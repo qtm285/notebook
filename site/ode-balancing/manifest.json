@@ -1,0 +1,21 @@
+{
+  "documents": {
+    "ode-balancing": {
+      "pages": 35,
+      "name": "ode-balancing",
+      "title": "Dynamic Treatment Regimes in Partially Observed Diffusions",
+      "format": "svg",
+      "sourceFormat": "tex",
+      "renderer": "latex",
+      "documentFormat": "paged",
+      "targets": [
+        {
+          "texBase": "main",
+          "pages": 35
+        }
+      ],
+      "sourceRevision": "b9bf61083240fbbe6c8338380b38450193e0caf0",
+      "leanSections": "paper-lean-sections.json"
+    }
+  }
+}
